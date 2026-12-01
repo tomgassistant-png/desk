@@ -52,7 +52,9 @@
     },
     {
       "id": "quebec",
-      "name": "Quebec"
+      "name": "Quebec (archived)",
+      "archived": true,
+      "archive_note": "This watch was discontinued on 1 Dec 2026."
     },
     {
       "id": "israeli-data-centers",
