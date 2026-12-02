@@ -4,6 +4,348 @@
  "latest_count": 27,
  "items": [
   {
+   "id": "2026-12-02-attacks-church-attacks",
+   "section": "attacks",
+   "headline": "Two churches and a monastery attacked overnight in Binyamin; police and Shin Bet form a special team; no arrests yet",
+   "summary": "<b>What happened.</b> Overnight from Monday to Tuesday (30 Nov to 1 Dec), the army says troops were sent to Taybeh and Aboud after reports of graffiti and an attempt to set fire to churches and a vehicle. The suspects fled before the troops arrived, and police forensic teams went to both sites (<a href=\"https://x.com/idfonline/status/2127650997220557160\">IDF Spokesperson</a>). Kan's Itay Blumental reported a third site, the Faran monastery at Ein Prat, where the door was broken and the inside was vandalized (<a href=\"https://x.com/ItayBlumental/status/2127774188052042114\">Blumental</a>). The Hebrew graffiti included \"We will burn houses of prayer,\" \"Regards from Benny Lau,\" \"Christians get out of our land\" and \"The Maccabees were terrorists too.\" Other graffiti said security forces had burned tefillin. The army called that claim a total lie. The army and the Yesha Council call it an attempted arson. Palestinian radio Raya says the Taybeh church burned almost completely, and that at Aboud the attackers failed to burn the church but burned the pastor's car (<a href=\"https://www.raya.ps/news/1229909.html\">Raya</a>). PA President Mahmoud Abbas named the Taybeh church as the Melkite (Greek Catholic) church of St. George and ordered it repaired. Civil Administration teams began repairs on Tuesday (<a href=\"https://x.com/manniefabian/status/2127786556341571687\">Emanuel Fabian</a>). The Times of Israel feed reported that Israel will give NIS 1 million to repair the Taybeh church. We could not open that article.<br><b>The investigation.</b> Moshe Pinchi, the police commander for Judea and Samaria, set up a special team together with the Shin Bet (<a href=\"https://www.srugim.co.il/101017623-%D7%9E%D7%AA%D7%A7%D7%A4%D7%AA-%D7%94%D7%9B%D7%A0%D7%A1%D7%99%D7%95%D7%AA-%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94-%D7%95%D7%94%D7%A9%D7%91%D7%9B-%D7%91%D7%A6%D7%A2%D7%93-%D7%97%D7%A8%D7%99%D7%92\">Srugim</a>). Kan reported that security officials believe three cells acted at the same time, in what a source called a \"managed and timed attack\" (<a href=\"https://www.kan.org.il/content/kan-news/defense/1125309/\">Kan</a>). Ynet reported that there was no advance intelligence warning (<a href=\"https://www.ynet.co.il/news/article/by64iz31xx\">Ynet</a>). Channel 14 said it is still not clear who did it (<a href=\"https://x.com/c14english/status/2127755723274641918\">C14 English</a>).<br><b>The false-flag claim.</b> Some right-wing accounts, reposted by Moran Tal, argued that spelling mistakes in the graffiti show it was not written by native Hebrew speakers and that Palestinians staged the attack (<a href=\"https://x.com/TheDemSlayer/status/2127795045927674359\">@TheDemSlayer</a>, <a href=\"https://x.com/HamasAtrocities/status/2127870145670598783\">@HamasAtrocities</a>). Emanuel Fabian of the Times of Israel rejected this (<a href=\"https://x.com/manniefabian/status/2127847888659321251\">Fabian</a>). <b>What the evidence supports:</b> No published evidence supports the false-flag claim. The graffiti refers to disputes inside Israeli religious society. Rabbi Benny Lau told Israel Hayom that his new book criticizes Taybeh's priest, Father Jack, which explains the use of his name (<a href=\"https://www.israelhayom.co.il/news/local/article/21972265\">Israel Hayom</a>). The tefillin claim is about Israeli security forces. These points, and the security assessment, point to Jewish attackers. No one has been arrested or charged, and the extent of the damage is disputed.<br><b>What came before.</b> In July 2025 there was a claim that settlers set fire to the St. George church in Taybeh. Israel Police found that claim \"factually incorrect\" because the church was not damaged (<a href=\"https://tomgassistant-png.github.io/desk/taybeh/\">Desk backgrounder on Taybeh</a>). This time the army, the police and the Yesha Council all confirm that the attacks took place. Dror Etkes, an anti-settlement researcher, claims the state gave 1,460 dunams of grazing land on 9 Sep 2026 to the founder of an outpost near Aboud (<a href=\"https://x.com/dror_etkes/status/2127687624802340877\">Etkes</a>). That is his claim only.<br><b>Reactions abroad.</b> US Ambassador Mike Huckabee called the attacks \"despicable\" and asked Israel to \"find, arrest, & consequence those responsible\" (<a href=\"https://x.com/GovMikeHuckabee/status/2127670466772938999\">Huckabee</a>). Secretary of State Rubio also commented (<a href=\"https://www.ynet.co.il/news/article/hkqa1o2jql\">Ynet</a>). Italian Foreign Minister Tajani wrote that the situation amounts to \"open persecution\" of Palestinian civilians (<a href=\"https://x.com/palestineultra/status/2127695908527899054\">Ultra Palestine, a pro-Palestinian outlet</a>). The church heads in Jerusalem called Judea and Samaria \"lawless\" and asked for international intervention (Blumental, above).",
+   "source": "IDF / Kan / Srugim / Ynet / Israel Hayom / Raya / C14 / X",
+   "date": "2026-12-01",
+   "url": "https://x.com/idfonline/status/2127650997220557160",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "lead": true,
+   "highlight": true,
+   "places": [
+    {
+     "name": "Taybeh (Ramallah area)",
+     "lat": 31.9533018,
+     "lon": 35.3005991,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Aboud",
+     "lat": 32.01555,
+     "lon": 35.06906,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Faran monastery, Ein Prat (Wadi Qelt)",
+     "lat": 31.8333803,
+     "lon": 35.3012881,
+     "note": "Nominatim (מנזר פרן)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-attacks-this-is-not-our-way",
+   "section": "attacks",
+   "headline": "\"This is not our way\": the Yesha Council head, the chief rabbis, the Binyamin rabbis and settlement figures condemn the church attacks",
+   "summary": "Yisrael Ganz, head of the Binyamin council and of the Yesha Council: \"Trying to set fire to a house of prayer is a criminal act that harms a whole community. This is not our way. The criminals who did this do not represent the people of Binyamin or the settlements\" (<a href=\"https://x.com/JSR_HEB/status/2127751773955752297\">JSR, Hebrew</a>). Israel Hayom reported that the chief rabbis condemned the attacks, and that Rabbi Yitzhak Yosef ruled that anyone who does such acts has the status of a \"rodef\" (a person who endangers others) (<a href=\"https://www.israelhayom.co.il/news/local/article/21975018\">Israel Hayom</a>). The Binyamin rabbis' committee wrote that the duty to act \"in ways of peace\" toward other religions is rooted in Jewish law, and warned that harm to houses of prayer goes far beyond Binyamin (<a href=\"https://x.com/Yotamdeshe97/status/2127763891295748440\">Yotam Deshe</a>). Finance Minister Bezalel Smotrich condemned the attacks in Hebrew and in English (<a href=\"https://x.com/Netanelfr/status/2127700945823748097\">Netanel Frankel</a>). Defense Minister Katz called the attacks a \"red line\" (<a href=\"https://www.okn.co.il/security/86325/\">Olam Katan</a>). Eliav Libi of the hilltop leadership wrote that some of the worst disasters of the Jewish people began when a group acted on its own without asking who would pay the price (<a href=\"https://x.com/eliavlibi1/status/2127823872192070019\">Libi</a>). He also asked the police to enforce firmly against those responsible, but to protect the young people as well, saying \"they are our brothers and our children\" (<a href=\"https://x.com/eliavlibi1/status/2127824023266746400\">Libi</a>). Kan reporter Yotam Deshe, who also reports Palestinian provocations and edited videos, wrote that in his view administrative detention against Jewish rioters should be brought back (<a href=\"https://x.com/Yotamdeshe97/status/2127823796321280078\">Deshe</a>).",
+   "source": "JSR / Israel Hayom / Olam Katan / X",
+   "date": "2026-12-01",
+   "url": "https://x.com/JSR_HEB/status/2127751773955752297",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "highlight": true
+  },
+  {
+   "id": "2026-12-02-attacks-tekoa-hikers",
+   "section": "attacks",
+   "headline": "Tekoa: Monday's alert was set off by masked Jews who shot at Jewish hikers they thought were Arabs, according to Kan",
+   "summary": "This corrects yesterday's item, which reported the Tekoa alert as an apparent false report. According to Kan's Roy Sharon, as reported by Arutz 7, masked rioters fired at Jewish hikers in Nahal Tekoa because they believed the hikers were Arabs. The hikers fled and reported an attempted attack, which set off the alert in the community (<a href=\"https://www.inn.co.il/news/712091\">Arutz 7</a>). The Tekoa committee condemned the shooting and rejected rumors that terrorists were involved (<a href=\"https://www.ynet.co.il/news/article/hkqa1o2jql\">Ynet</a>). No injuries were reported. The sources we read did not report any arrests.",
+   "source": "Arutz 7 (citing Kan) / Ynet",
+   "date": "2026-11-30",
+   "url": "https://www.inn.co.il/news/712091",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Tekoa",
+     "lat": 31.65328,
+     "lon": 35.2293265,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-land-binyamin-community-leaves-by-agreement",
+   "section": "land",
+   "headline": "New Binyamin community leaves by agreement after the Central Command chief asks it to, so that it can be set up again with full coordination",
+   "summary": "Channel 14's Eliya Aviv reported, as a first publication, that a new community went up in Binyamin last Friday (27 Nov). The founders were bereaved families and graduates of the Mitzpe Yericho yeshiva. The coordination with the authorities had not been completed properly. The head of Central Command, Maj. Gen. Avi Bluth, asked the group to leave on its own and promised that the community would be set up again later. After consulting Rabbi Shabtai Sabato, the group agreed. The buildings were moved to a temporary site. A senior enforcement official told the channel: \"There will be a community there. It is a matter of time\" (<a href=\"https://www.c14.co.il/article/1818623\">C14</a>; <a href=\"https://x.com/C14_news/status/2127723902147469446\">C14 video</a>). The report did not give the name or location of the community. It is from a single source.",
+   "source": "Channel 14 (Eliya Aviv)",
+   "date": "2026-12-01",
+   "url": "https://www.c14.co.il/article/1818623",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "highlight": true
+  },
+  {
+   "id": "2026-12-02-land-homesh-kindergarten",
+   "section": "land",
+   "headline": "Homesh opens a larger kindergarten for 28 children",
+   "summary": "Samaria council head Yossi Dagan dedicated a new kindergarten in Homesh: \"A year and a half ago we opened a first kindergarten here, and today we already need a bigger building.\" Today 28 children attend the kindergarten in the community, whose residents were expelled in the 2005 Disengagement. Rabbi Elishama Cohen, head of the Homesh yeshiva, said the yeshiva \"opened a way to all of northern Samaria.\" Benny Gal, one of the founders of the renewed Homesh and one of those expelled from it, and MK Almog Cohen also spoke (<a href=\"https://x.com/Netanelfr/status/2127675853395923255\">Netanel Frankel</a>; <a href=\"https://x.com/olam_katan/status/2127725925592941015\">Olam Katan</a>).",
+   "source": "Netanel Frankel / Olam Katan",
+   "date": "2026-12-01",
+   "url": "https://x.com/Netanelfr/status/2127675853395923255",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Homesh",
+     "lat": 32.3093084,
+     "lon": 35.1925982,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-land-hilltops-before-the-rain",
+   "section": "land",
+   "headline": "Hilltops before the rain: Malachei Avraham farm sows 100 dunams; Givat Tidhar cleans its cistern; a Kiryat Arba girl builds a menorah of settlement points",
+   "summary": "Elisha Yered posted that the Malachei Avraham farm in the Hebron Hills sowed 100 dunams just before the rain (<a href=\"https://x.com/ElishaYered/status/2127769948894236876\">Yered</a>). He also posted that at Givat Tidhar in Wadi Zarqa, western Binyamin, residents cleaned the hill's water cistern before the coming storm. Many new hilltops still have no water lines. Drinking water arrives in jerrycans, and cistern water is used for the flocks and for washing (<a href=\"https://x.com/ElishaYered/status/2127769580563054926\">Yered</a>). At a Hanukkah menorah contest at the Kiryat Arba girls' school, one student built a menorah from eight settlement points that create a continuous Jewish line between the Hebron Hills and Jerusalem (<a href=\"https://x.com/ElishaYered/status/2127695833172787351\">Yered</a>).",
+   "source": "Elisha Yered (X)",
+   "date": "2026-12-01",
+   "url": "https://x.com/ElishaYered/status/2127769948894236876",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Kiryat Arba",
+     "lat": 31.52776,
+     "lon": 35.11917,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-land-bashan-conference",
+   "section": "land",
+   "headline": "Bashan settlement group marks two years since \"Bashan Arrow\": \"There are families ready to settle tonight\"",
+   "summary": "At a conference marking two years since the army's \"Bashan Arrow\" operation in Syria, David Zvi Atiya of the Halutzei HaBashan families' group spoke about settlement that creates security, the \"plow line\" approach, and the group's preparations to move to the Bashan right away (<a href=\"https://x.com/HaluzeyHabashan/status/2127753911368818934\">Halutzei HaBashan</a>). The group's Telegram channel had no new posts since the last edition.",
+   "source": "Halutzei HaBashan (X)",
+   "date": "2026-12-01",
+   "url": "https://x.com/HaluzeyHabashan/status/2127753911368818934",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026"
+  },
+  {
+   "id": "2026-12-02-land-e1-road-contract",
+   "section": "land",
+   "headline": "E1: the state signed a contract in July for the al-Eizariya–a-Za'im road; the High Court injunction stays for now",
+   "summary": "Peace Now, an anti-settlement group that is a party to the case, reported from a High Court hearing that the Moriah company signed a contract in July to build the road between al-Eizariya and a-Za'im. The road would carry Palestinian traffic so that the E1 area can be built up. Peace Now says work would begin if the court lifts its injunction, and that the state told the court it is losing about NIS 2 million a month. According to Peace Now, the judges said this was a risk the state took on itself. A decision will follow (<a href=\"https://x.com/peacenowisrael/status/2127822550524973415\">Peace Now</a>; <a href=\"https://x.com/peacenowisrael/status/2127822551992717509\">2</a>; <a href=\"https://x.com/peacenowisrael/status/2127822555319042287\">3</a>). We did not find a second report of the hearing. The PA Civil Affairs office separately claims digging took place in the E1 area on 30 Nov (<a href=\"https://www.raya.ps/news/1229920.html\">Raya</a>). For planning background, see the <a href=\"https://tomgassistant-png.github.io/desk/khamaisi/\">Khamaisi backgrounder</a>.",
+   "source": "Peace Now (X) / Raya",
+   "date": "2026-12-01",
+   "url": "https://x.com/peacenowisrael/status/2127822550524973415",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "al-Eizariya",
+     "lat": 31.7731513,
+     "lon": 35.259589,
+     "note": "Nominatim"
+    },
+    {
+     "name": "a-Za'im",
+     "lat": 31.790869,
+     "lon": 35.261834,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-idf-enforcement-steps",
+   "section": "idf",
+   "headline": "Army and police add forces against Jewish extremists: a new 50-man unit, a doubled joint headquarters and a permanent guard at the Tubasi home in Jalud",
+   "summary": "Central Command chief Avi Bluth told commanders that terror in the command is at its lowest level in ten years. He said troops must not stand by when rioters break the law, and must detain them until police arrive (<a href=\"https://x.com/idfonline/status/2127829534275715236\">IDF</a>; <a href=\"https://www.maariv.co.il/breaking-news/article-1394366\">Maariv</a>). Ynet reported these steps: a special force of about 50 fighters starting in the coming weeks; several reserve Border Police companies; the inter-agency headquarters doubled and placed under the Border Police in Judea and Samaria, led by Ch. Supt. Nisso Guetta; about 300 enforcement actions since January, 70 of them in the last two months; about 45 administrative orders, such as house arrest or bans from the area; and more than 10 civil suits worth about NIS 168,000 against owners of illegal outposts. The bulldozer used in Jalud was confiscated (<a href=\"https://www.ynet.co.il/news/article/hkqa1o2jql\">Ynet</a>). The army says four illegal outposts were evacuated in the past week and eight vehicles seized (<a href=\"https://x.com/idfonline/status/2127629304909508704\">IDF</a>). In Jalud, the Chief of Staff ordered a permanent force placed near the Tubasi family home. The army's probe of the 26 Nov bulldozing found that a soldier on duty in a nearby community saw the engineering vehicle and reported it in the community's security group. Local security staff answered that it was probably an enforcement action, and the report did not reach commanders (<a href=\"https://x.com/ItayBlumental/status/2127669960088449360\">Blumental</a>; <a href=\"https://x.com/Yotamdeshe97/status/2127670532812210411\">Deshe</a>).",
+   "source": "IDF / Ynet / Maariv / Kan reporters (X)",
+   "date": "2026-12-01",
+   "url": "https://www.ynet.co.il/news/article/hkqa1o2jql",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Jalud",
+     "lat": 32.0677,
+     "lon": 35.3164,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-idf-hilltop-news-released",
+   "section": "idf",
+   "headline": "Court rejects police appeal: the \"Hilltop News\" administrators are released",
+   "summary": "Follow-up to yesterday's lead. The district court, Judge Elad Persky, rejected the police appeal and ordered all the detainees in the \"Hilltop News\" case released by 9 p.m. on Tuesday. The judge found no danger from them and no risk that they would interfere with the investigation. He gave the police a short time for one more investigative step. Attorney Asaf Gonen of Honenu, which represents some of them, called them \"show arrests\" with no connection to incitement. Police say the case concerns incitement and praise for extreme violence in a public group with tens of thousands of readers, and that the deputy state attorney approved it (<a href=\"https://www.srugim.co.il/101017601-%D7%94%D7%A2%D7%A8%D7%A2%D7%95%D7%A8-%D7%A0%D7%93%D7%97%D7%94-%D7%A2%D7%A6%D7%95%D7%A8%D7%99-%D7%94%D7%92%D7%91%D7%A2%D7%95%D7%AA-%D7%99%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%95-%D7%A2%D7%93-%D7%94%D7%A2%D7%A8%D7%91\">Srugim</a>). Olam Katan posted that they were released (<a href=\"https://x.com/olam_katan/status/2127851673406304282\">Olam Katan</a>).",
+   "source": "Srugim / Olam Katan",
+   "date": "2026-12-01",
+   "url": "https://www.srugim.co.il/101017601-%D7%94%D7%A2%D7%A8%D7%A2%D7%95%D7%A8-%D7%A0%D7%93%D7%97%D7%94-%D7%A2%D7%A6%D7%95%D7%A8%D7%99-%D7%94%D7%92%D7%91%D7%A2%D7%95%D7%AA-%D7%99%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%95-%D7%A2%D7%93-%D7%94%D7%A2%D7%A8%D7%91",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026"
+  },
+  {
+   "id": "2026-12-02-idf-security-in-brief",
+   "section": "idf",
+   "headline": "In brief: three Hamas men arrested in Jalazone; a driver breaks through a police roadblock near Ma'ale Adumim; Qadri Samara moved to the new death-row wing; police close case against Border Police officers",
+   "summary": "Border Police undercover officers arrested three wanted Hamas men in the Jalazone camp (<a href=\"https://www.jns.org/news/israel-news/israel-border-police-arrest-three-hamas-terrorists-in-binyamin\">JNS</a>). Ultra Palestine, a pro-Palestinian outlet, described a wide raid on the camp (<a href=\"https://x.com/palestineultra/status/2127766210779709801\">Ultra Palestine</a>), and Raya counted 45 arrests and detentions across the West Bank on Tuesday (<a href=\"https://www.raya.ps/news/1229935.html\">Raya</a>). On Route 417 near Ma'ale Adumim, a driver broke through a police roadblock, tried to hit a patrol car and fled toward al-Eizariya. Police fired at the car (<a href=\"https://www.inn.co.il/flashes/1143544\">Arutz 7</a>; <a href=\"https://www.ynet.co.il/news/article/skjtzetymx\">Ynet</a>). Qadri Samara was moved to the new death-row wing in a red uniform (<a href=\"https://www.ynet.co.il/news/article/rjrt64hyql\">Ynet</a>). The police investigations unit closed its case against three Border Police undercover officers over the killing of two Islamic Jihad men in Jenin in November 2025 (<a href=\"https://www.inn.co.il/news/712116\">Arutz 7</a>). Unconfirmed: Ayelet Lash posted a message from a reader saying five Arabs on ATVs tried to attack a Jewish couple walking under the Movil interchange, and the couple escaped and called the police (<a href=\"https://x.com/ayeletlash9/status/2127662193193709641\">Lash</a>). We found no second report.",
+   "source": "JNS / Arutz 7 / Ynet / Raya / X",
+   "date": "2026-12-01",
+   "url": "https://www.jns.org/news/israel-news/israel-border-police-arrest-three-hamas-terrorists-in-binyamin",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Jalazone camp",
+     "lat": 31.9514763,
+     "lon": 35.2115578,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Ma'ale Adumim",
+     "lat": 31.77062,
+     "lon": 35.29845,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-idf-right-wing-rally",
+   "section": "idf",
+   "headline": "Right-wing rally at the Knesset against a government that relies on Arab parties; Libi: it \"will prevent us from settling in Areas A and B\"",
+   "summary": "Olam Katan reported about 20,000 people at the rally. Minister Orit Strock said: \"Do not bring Hamas people into the government\" (<a href=\"https://x.com/olam_katan/status/2127864777149989110\">Olam Katan</a>). Itamar Ben Gvir also spoke (<a href=\"https://x.com/olam_katan/status/2127861636471914712\">Olam Katan</a>). Before the rally, Prime Minister Netanyahu called Rabbi Yigal Levinstein of the Bnei David pre-army academy and asked him to call on students to attend (<a href=\"https://x.com/olam_katan/status/2127689920072622087\">Olam Katan</a>). Eliav Libi: \"This government is an existential danger to the people of Israel. It will prevent us from settling in Areas A and B\" (<a href=\"https://x.com/eliavlibi1/status/2127856951723806859\">Libi</a>). Former US Ambassador David Friedman wrote that the forming coalition ran on a promise to form a government without Arabs or Haredim and is breaking it, and called this a \"deception\" (<a href=\"https://x.com/DavidM_Friedman/status/2127849852310573140\">Friedman</a>; <a href=\"https://x.com/DavidM_Friedman/status/2127834486444556593\">Friedman</a>).",
+   "source": "Olam Katan / X",
+   "date": "2026-12-01",
+   "url": "https://x.com/olam_katan/status/2127864777149989110",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026"
+  },
+  {
+   "id": "2026-12-02-land-channel18-friedman-hershkop",
+   "section": "land",
+   "headline": "Channel 18: Friedman and Hershkop on \"staged\" incidents; a Yisrael Ganz interview is coming",
+   "summary": "Channel 18 published a clip in which David Friedman and Saadia Hershkop discuss \"staged and manufactured incidents\" from Judea and Samaria: \"If you look through the footage, there's almost no olive picking equipment. It's outnumbered 1,000 to 1 by cameras and medics\" (<a href=\"https://x.com/channel18israel/status/2127727597253771408\">Channel 18</a>). In a second clip they discuss the Lubavitcher Rebbe's advice on Judea and Samaria (<a href=\"https://x.com/channel18israel/status/2127782105338032453\">Channel 18</a>). The channel says an interview with Yisrael Ganz is coming soon (<a href=\"https://x.com/channel18israel/status/2127840595850965043\">Channel 18</a>). Saadia Hershkop's own account had no new posts. Regavim posted a video with Moran Tal on what it calls \"civil jihad\" (<a href=\"https://x.com/Regavim_IL/status/2127751538844069955\">Regavim</a>).",
+   "source": "Channel 18 / Regavim (X)",
+   "date": "2026-12-01",
+   "url": "https://x.com/channel18israel/status/2127727597253771408",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026"
+  },
+  {
+   "id": "2026-12-02-negev-arab-sector-weapons",
+   "section": "negev",
+   "headline": "Police tell the Knesset their working assumption is weapons in 90% of Arab homes; soldier who fired an army rifle at a house in Ilut is dismissed; man badly wounded by gunfire at Nofit",
+   "summary": "At a Knesset committee chaired by Mansour Abbas, police said their \"working assumption\" is that 90% of homes in Arab society hold weapons. Police said Arab citizens, about 21% of the population, are involved in 94% of shootings and 79% of murders, and that an M16 costs about NIS 70,000 (<a href=\"https://www.hakolhayehudi.co.il/item/security/%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94_%D7%91%D7%9B%D7%A0%D7%A1%D7%AA___%D7%94%D7%A0%D7%97%D7%AA_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94_-_%D7%A0%D7%A9%D7%A7_%D7%91-90__%D7%9E%D7%94%D7%91%D7%AA%D7%99%D7%9D_%D7%91%D7%97%D7%91%D7%A8%D7%94_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%AA_\">HaKol HaYehudi</a>). Makor Rishon also reported the 90% figure in a headline. HaKol HaYehudi reported that the soldier Majd Abu Ras, who fired at least 28 bullets from his army rifle at a house in Ilut on 19 Sep, served in the Bedouin reconnaissance battalion and has been dismissed from the army (<a href=\"https://www.hakolhayehudi.co.il/item/security/%D7%97%D7%A9%D7%99%D7%A4%D7%94__%D7%94%D7%97%D7%99%D7%99%D7%9C_%D7%A9%D7%99%D7%A8%D7%94_%D7%91%D7%A0%D7%A9%D7%A7%D7%95_%D7%94%D7%A6%D7%91%D7%90%D7%99_%D7%91%D7%A2%D7%99%D7%9C%D7%95%D7%98_-_%D7%9E%D7%94%D7%92%D7%93%D7%A1_%D7%A8_%D7%94%D7%91%D7%93%D7%95%D7%90%D7%99\">HaKol HaYehudi</a>). At the entrance to Nofit in the Lower Galilee, a man of about 60 was seriously wounded by gunfire and taken to Rambam hospital. The report we read gave no motive and no details about the shooter (<a href=\"https://www.israelhayom.co.il/israelnow/article/21969381\">Israel Hayom</a>).",
+   "source": "HaKol HaYehudi / Israel Hayom",
+   "date": "2026-12-01",
+   "url": "https://www.hakolhayehudi.co.il/item/security/%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94_%D7%91%D7%9B%D7%A0%D7%A1%D7%AA___%D7%94%D7%A0%D7%97%D7%AA_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94_-_%D7%A0%D7%A9%D7%A7_%D7%91-90__%D7%9E%D7%94%D7%91%D7%AA%D7%99%D7%9D_%D7%91%D7%97%D7%91%D7%A8%D7%94_%D7%94%D7%A2%D7%A8%D7%91%D7%99%D7%AA_",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Ilut",
+     "lat": 32.718281,
+     "lon": 35.2612603,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Nofit",
+     "lat": 32.7586157,
+     "lon": 35.14735,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-negev-darawsheh-abbas",
+   "section": "negev",
+   "headline": "HaKol HaYehudi: new MK Ahmad Darawsheh asked in 2014 why clerics do not call for jihad in \"Palestine\"; Regavim threatens a petition if Negev enforcement is frozen",
+   "summary": "HaKol HaYehudi, a right-wing outlet, reported that on 9 July 2014, at the start of the Gaza war, Ahmad Darawsheh (now an MK, and formerly the office head of MK Ahmad Tibi) posted a cartoon on Facebook mocking a Kuwaiti cleric who called for funding fighters in Syria but only prayed for Gaza. He wrote: \"Is what is happening in Palestine not worthy of a call to jihad?\" (<a href=\"https://www.hakolhayehudi.co.il/item/security/%D7%97_%D7%9B_%D7%90%D7%97%D7%9E%D7%93_%D7%93%D7%A8%D7%90%D7%95%D7%A9%D7%94_%D7%AA%D7%94%D7%94__%D7%9E%D7%93%D7%95%D7%A2_%D7%9C%D7%90_%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D_%D7%9C%D7%92_%D7%99%D7%94%D7%90%D7%93_%D7%91%D7%A4%D7%9C%D7%A1%D7%98%D7%99%D7%9F_\">HaKol HaYehudi</a>). Omri Haim posted photos that he says show Mansour Abbas with Hamas figures (<a href=\"https://x.com/HaimOmri/status/2127815761120952415\">Omri Haim</a>). Regavim wrote to the parties forming the new coalition that it will petition the High Court if enforcement against illegal building in the Negev is frozen (<a href=\"https://www.be7.co.il/33171/\">Besheva</a>). For background on Arab-sector planning, see the <a href=\"https://tomgassistant-png.github.io/desk/khamaisi/\">Khamaisi backgrounder</a>.",
+   "source": "HaKol HaYehudi / Besheva / X",
+   "date": "2026-12-01",
+   "url": "https://www.hakolhayehudi.co.il/item/security/%D7%97_%D7%9B_%D7%90%D7%97%D7%9E%D7%93_%D7%93%D7%A8%D7%90%D7%95%D7%A9%D7%94_%D7%AA%D7%94%D7%94__%D7%9E%D7%93%D7%95%D7%A2_%D7%9C%D7%90_%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D_%D7%9C%D7%92_%D7%99%D7%94%D7%90%D7%93_%D7%91%D7%A4%D7%9C%D7%A1%D7%98%D7%99%D7%9F_",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026"
+  },
+  {
+   "id": "2026-12-02-negev-kafr-qasim-charges",
+   "section": "negev",
+   "headline": "Kafr Qasim ramming: prosecutors will file terror charges, including attempted murder, against the Jewish suspect",
+   "summary": "Follow-up to the 28 Nov item. Ynet reported that the prosecution will file an indictment by Friday on terror charges, including attempted murder, against the Jewish driver suspected of the ramming in Kafr Qasim, and that a nationalist motive is suspected. The defense says he has a mental illness (<a href=\"https://www.ynet.co.il/news/article/bkbs2ln1ql\">Ynet</a>).",
+   "source": "Ynet",
+   "date": "2026-12-01",
+   "url": "https://www.ynet.co.il/news/article/bkbs2ln1ql",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Kafr Qasim",
+     "lat": 32.1152014,
+     "lon": 34.9752609,
+     "note": "Nominatim"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-pa-jsr-christians-survey",
+   "section": "pa",
+   "headline": "JSR recalls a 2020 survey of Christians under the PA: most do not trust its police or courts, and 35% are thinking of emigrating",
+   "summary": "After the church attacks, JSR posted figures from a 2020 survey by Palestinian pollster Dr. Khalil Shikaki (PCPSR) of Christians in Judea and Samaria. In JSR's account, a large majority do not trust the PA government, police or courts, only 10% call the PA democratic, and 35% are thinking of emigrating, almost twice the rate among Muslims. JSR quotes Shikaki as saying that since the survey \"almost everything has become worse\" (<a href=\"https://t.me/JSR_HEB/609\">JSR, Hebrew</a>; <a href=\"https://t.me/JSR_EN/621\">JSR, English</a>). We did not check the original survey.",
+   "source": "JSR",
+   "date": "2026-12-01",
+   "url": "https://t.me/JSR_EN/621",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026"
+  },
+  {
+   "id": "2026-12-02-pa-pa-funds",
+   "section": "pa",
+   "headline": "PA says about $6 billion of its tax money is withheld; US official says the Board of Peace will not use PA taxes without the PA",
+   "summary": "Ultra Palestine, a pro-Palestinian outlet, reported that PA Finance Minister Stephan Salameh puts the withheld PA funds at about $6 billion, and that Israel has made repeated deductions from them in the last two years (<a href=\"https://x.com/palestineultra/status/2127802636632015265\">Ultra Palestine</a>). The Times of Israel feed reported that a US official said the Board of Peace will not use PA tax money without coordinating with the PA. We could not open that article.",
+   "source": "Ultra Palestine / Times of Israel (feed)",
+   "date": "2026-12-01",
+   "url": "https://x.com/palestineultra/status/2127802636632015265",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026"
+  },
+  {
+   "id": "2026-12-02-attacks-palestinian-side-claims-brief",
+   "section": "attacks",
+   "headline": "In brief, Palestinian-side claims: PA Civil Affairs lists 18 settler \"violations\" on 30 Nov; Abbas orders repair of a Mukhmas mosque he says settlers burned",
+   "summary": "These are claims by Palestinian sources, not confirmed by Israeli sources. The PA Civil Affairs office listed 18 settler \"violations\" on 30 Nov, including digging in the E1 area (<a href=\"https://www.raya.ps/news/1229920.html\">Raya</a>). Abbas ordered the repair of the Sultan Ibrahim mosque in Mukhmas, which he says settlers set on fire. The report did not give a date for the fire (<a href=\"https://www.raya.ps/news/1229909.html\">Raya</a>).",
+   "source": "Raya",
+   "date": "2026-12-01",
+   "url": "https://www.raya.ps/news/1229920.html",
+   "edition": "2026-12-02",
+   "published": "2026-12-02T05:00:00+02:00",
+   "letter": "PA security: 2 Dec 2026",
+   "places": [
+    {
+     "name": "Mukhmas",
+     "lat": 31.8722,
+     "lon": 35.2775,
+     "note": "earlier Desk item"
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-idf-hilltop-news-court-release",
    "section": "idf",
    "headline": "Court frees the \"Hilltop News\" WhatsApp admins, saying some posts were a year and a half old and that free speech is a basic right; police appeal",
