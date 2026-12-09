@@ -4,6 +4,227 @@
  "latest_count": 27,
  "items": [
   {
+   "id": "2026-12-09-land-jordan-border-farms-restricted",
+   "section": "land",
+   "lead": true,
+   "highlight": true,
+   "headline": "Army to stop the farmers living on the four security farms it set up east of the Jordan border fence: from January they must live inside the fence, will come off reserve pay, and children may not stay on the farms",
+   "summary": "<b>The report.</b> Army Radio's Judea and Samaria reporter Ayana Ben-Aderet reported on Tuesday evening that the army has decided to restrict the four farms that the army and the government set up in the past year in the security zone between the Jordan River and the border fence with Jordan. Army Radio first revealed the farms in June, describing them as \"security outposts,\" the first of their kind since the Nahal outposts of earlier decades, manned by armed couples who were taken into reserve duty as part of living there. According to her report, starting in January the farmers will no longer be allowed to live on the farms themselves; they will have to live west of the fence and may enter the farms only to farm and graze their flocks. They will also be taken off the reserve rolls, so they will stop getting army pay and will have to find other work. Children will not be allowed to stay on the farms; she wrote that when the project began none of the couples had children, and that has changed. The army's reason, as she gives it, is that in recent months it has seen \"settlement features\" that go beyond the security purpose, and it wants to make clear that the presence there is for security only and must not become civilian settlement across the border (<a href=\"https://x.com/Ayanabenaderet_/status/2130371588914589776\">Ayana Ben-Aderet, Army Radio</a>, <a href=\"https://x.com/Ayanabenaderet_/status/2130371604399943936\">details</a>, <a href=\"https://x.com/Ayanabenaderet_/status/2130371615276056771\">army position</a>). An Israel Hayom headline on Tuesday night said the same: that for fear of permanent settlement, the army will stop people living on the farms beyond the fence with Jordan (we could see only the headline). We found no army statement of our own.<br><b>Reaction.</b> Elchanan Groner of HaKol HaYehudi wrote that \"the left-wing government is already showing its signs on the ground,\" that one of these farm owners recently caught smuggled weapons, and that the army is \"going back to 6 October\" (<a href=\"https://x.com/elchanangr/status/2130381570616025188\">Elchanan Groner</a>). The writer Meir Ettinger wrote: \"The withdrawals are beginning\" (<a href=\"https://x.com/meiretingr/status/2130381236745146765\">Meir Ettinger</a>). Groner's claim that a farmer caught smuggled weapons was not described in the report, and we could not confirm it. The Jordan border has been the main route for weapons smuggled into Israel; the 8 Dec edition reported long sentences for a Bir Hadaj smuggling network.",
+   "source": "Army Radio (Ayana Ben-Aderet) / Israel Hayom headline / Elchanan Groner / Meir Ettinger",
+   "date": "2026-12-08",
+   "url": "https://x.com/Ayanabenaderet_/status/2130371588914589776",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-attacks-jiftlik-nine-arrested",
+   "section": "attacks",
+   "highlight": true,
+   "headline": "Jordan Valley: Palestinians with clubs throw stones at Israelis near al-Jiftlik, and troops and police arrest nine; minutes earlier, stones caused heavy damage to a car near Awarta in Samaria",
+   "summary": "The IDF said that on Tuesday it received a report of several Palestinian suspects with clubs throwing stones at Israeli civilians in the al-Jiftlik area of the Jordan Valley and Valleys Brigade. Soldiers and Judea and Samaria District police went to the spot and arrested nine suspects, who were taken for questioning at the police's Jordan Valley station (<a href=\"https://x.com/idfonline/status/2130342621700817325\">IDF Spokesperson, Hebrew</a>). Israel Hayom's Yotam Deshe posted the same statement (<a href=\"https://x.com/Yotamdeshe97/status/2130346908334129301\">Yotam Deshe</a>), and Kan ran it as a headline. JSR, the Yesha Council's Situation Room, posted video it said shows Palestinians throwing stones at the owner of the Almakeyes farm in the Jordan Valley, and said nine suspects were arrested; Olam Katan's Simcha Raz described the target as the Sartaba farm and wrote that the attackers used clubs and stones (<a href=\"https://x.com/JSR_EN/status/2130361042299715758\">JSR</a>, <a href=\"https://x.com/simkha0404/status/2130344305520763167\">Simcha Raz</a>). The farm names are as these sources give them; we could not place the farm on a map.<br>Earlier the same day, JSR reported two stone attacks within minutes: Palestinians threw stones at a car near Awarta in Samaria, in the Itamar area, causing heavy damage, and minutes later at the owner of the same Jordan Valley farm (<a href=\"https://t.me/JSR_HEB/639\">JSR, Hebrew</a>, <a href=\"https://x.com/simkha0404/status/2130263496101376372\">Simcha Raz</a>). Ayelet Lash, a Rachelim resident, asked whether the reporter Roy Sharon had covered the club attack and called the media \"a trash can in the service of the enemy\" (<a href=\"https://x.com/ayeletlash9/status/2130346000879370569\">Lash</a>).",
+   "source": "IDF / JSR / Yotam Deshe (Israel Hayom) / Simcha Raz (Olam Katan) / Ayelet Lash",
+   "date": "2026-12-08",
+   "url": "https://x.com/idfonline/status/2130342621700817325",
+   "places": [
+    {
+     "name": "al-Jiftlik",
+     "lat": 32.1438648,
+     "lon": 35.4970585,
+     "note": "Nominatim village point (approximate); the farm itself is not mapped"
+    },
+    {
+     "name": "Awarta",
+     "lat": 32.1616248,
+     "lon": 35.2857681,
+     "note": "Nominatim village point (approximate)"
+    }
+   ],
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-land-hanukkah-maoz-tzur-homesh-kedumim",
+   "section": "land",
+   "headline": "Hanukkah in the new communities: children of Maoz Tzur, the first new community in Binyamin in decades, light candles for the first time above Beit Horon; Homesh marks 20 years since its 2006 Hanukkah ascent; Kedumim plans a 500-seat culture hall",
+   "summary": "<b>Maoz Tzur.</b> The children of Maoz Tzur lit Hanukkah candles there for the first time, in a menorah decorated with pottery shards from a nearby ruin, Netanel Frankel of JNS Hebrew reported. The community, founded less than a year ago, overlooks the Beit Horon ascent, where Judah Maccabee fought the Seleucid army, and was the first of the past year's wave of new communities in Judea and Samaria. Binyamin council head Israel Gantz said: \"In the place where the Maccabees fought for the future of the people of Israel, their successors are building the future of the next generation today\" (<a href=\"https://x.com/Netanelfr/status/2130339064851071077\">Netanel Frankel</a>). Channel 14's English desk ran the same story and dated the shards to the Bar Kokhba revolt (<a href=\"https://x.com/c14english/status/2130365219566186920\">C14 English</a>); the two accounts differ on the age of the shards.<br><b>Homesh.</b> Elchanan Groner shared a note by Benny Gal of Homesh: on the fourth night of Hanukkah 2006, about a year and a half after the 2005 expulsion, more than 1,000 people went up to Homesh past army and police roadblocks and lit candles there. This Hanukkah, 20 years later, they lit four flames again on the Homesh water pool: \"The dream came true. Homesh is flowering, Sa-Nur, Ganim and Kadim are flowering, and more new communities have been founded\" (<a href=\"https://x.com/elchanangr/status/2130267552068600099\">Groner, quoting Benny Gal</a>). The crowd figure is his.<br><b>Kedumim and the Jordan Valley.</b> Olam Katan's Simcha Raz reported that a regional culture hall with 500 seats will be built in Kedumim, with a conservatory for music inside it, and posted architect's drawings (<a href=\"https://x.com/simkha0404/status/2130231321959993794\">Simcha Raz</a>); we found no council announcement, so the details are his report. A Makor Rishon headline on Tuesday spoke of a \"culture revolution\" in Judea and Samaria, with cinemas and performance halls; the 8 Dec edition reported the new cinema in Ma'ale Adumim. Eliav Libi, a farmer and Farms Association board member, posted that the Jordan Valley council's farmers and community security chiefs toured the Hasmonean palaces at Jericho for Hanukkah (<a href=\"https://x.com/eliavlibi1/status/2130279611019784248\">Eliav Libi</a>).",
+   "source": "Netanel Frankel (JNS Hebrew) / C14 English / Elchanan Groner / Simcha Raz (Olam Katan) / Eliav Libi",
+   "date": "2026-12-08",
+   "url": "https://x.com/Netanelfr/status/2130339064851071077",
+   "places": [
+    {
+     "name": "Maoz Tzur",
+     "lat": 31.8972824,
+     "lon": 35.121382,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Beit Horon",
+     "lat": 31.8782255,
+     "lon": 35.1267508,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Homesh",
+     "lat": 32.3093084,
+     "lon": 35.1925982,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kedumim",
+     "lat": 32.2119285,
+     "lon": 35.1510768,
+     "note": "Nominatim"
+    }
+   ],
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-idf-palumbo-binyamin-hill-demolition",
+   "section": "idf",
+   "headline": "The new evictions and demolitions command under Yaron Palumbo tears down structures on a hill in Binyamin; residents say officers opened packs of new socks and stirred them into the mud",
+   "summary": "HaKol HaYehudi reported that Border Police officers destroyed structures and equipment on a hill in Binyamin on Tuesday, in an operation of the new evictions and demolitions command in Central Command led by Yaron Palumbo, a retired police chief superintendent, which works with the Border Police, the army and the Civil Administration (headline and summary seen; HaKol HaYehudi, Hebrew). Ayelet Lash named the site as Givat Magen Tzuri and wrote that dozens of officers went through the site item by item, breaking and destroying it (<a href=\"https://x.com/ayeletlash9/status/2130311357442470007\">Ayelet Lash</a>). Elchanan Groner posted video and wrote that residents report the officers opened sealed packs of socks found on the hill, scattered them one by one in the mud and mixed them in so they could not be used; he called it \"persecution,\" not enforcement (<a href=\"https://x.com/elchanangr/status/2130297799245803849\">Groner</a>, <a href=\"https://x.com/elchanangr/status/2130297914815881228\">Groner on the socks</a>). We found no police or army statement about this operation, and we could not locate Givat Magen Tzuri, so it is not mapped.<br>Separately, Channel 18 Israel, the pro-settlement channel founded by David Friedman, posted a clip titled \"Why Hilltop Youth Initiate The Violence\" (<a href=\"https://x.com/channel18israel/status/2130254262919659940\">Channel 18 Israel</a>). We could not view the video, so we do not describe what is said in it.",
+   "source": "HaKol HaYehudi / Ayelet Lash / Elchanan Groner / Channel 18 Israel",
+   "date": "2026-12-08",
+   "url": "https://x.com/elchanangr/status/2130297799245803849",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-idf-ephraim-brigade-raids",
+   "section": "idf",
+   "headline": "Ephraim Brigade raids eight villages at once overnight, about 40 sites, and questions dozens of suspects, among them Hamas men and former prisoners; a 16-year-old car thief shot by police in June is caught again on Route 60",
+   "summary": "Israel Hayom's Yotam Deshe reported that Ephraim Brigade forces worked through the night across the brigade's area, in eight villages at the same time and at about 40 sites, and questioned dozens of suspects, among them Hamas operatives, former prisoners and people suspected of promoting terror. He wrote that the aim is both to catch cells already planning attacks and to make anyone thinking of joining one feel that the forces are on his trail (<a href=\"https://x.com/Yotamdeshe97/status/2130394641698799667\">Yotam Deshe</a>). The villages were not named, and we found no army statement on this operation.<br>Deshe also reported, citing the police, that a 16-year-old Palestinian who stole a car in June and was wounded by police fire while trying to escape at the Hashmonaim crossing, and who was then charged, was arrested again this week on Route 60 on suspicion of taking part in car thefts in the Jerusalem area (<a href=\"https://x.com/Yotamdeshe97/status/2130258719124734061\">Deshe</a>). HaKol HaYehudi carried the same story (headline seen).",
+   "source": "Yotam Deshe (Israel Hayom) / HaKol HaYehudi",
+   "date": "2026-12-08",
+   "url": "https://x.com/Yotamdeshe97/status/2130394641698799667",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-idf-bashan-pioneers-cross-into-syria",
+   "section": "idf",
+   "headline": "Halutzei HaBashan activists cross from the Golan into IDF-held Syria after Friday's attack attempt; troops bring them back and hand them to police; the group says \"the answer is settlement on the ground\"",
+   "summary": "<b>The crossing.</b> The IDF said several Israeli civilians reached the eastern Golan Heights on Tuesday and crossed the border into Syrian territory. Troops found them, brought them back to Israel and held them, and they were handed to the police. The army said it \"strongly condemns\" the incident as another serious disruption of operations and a danger to troops, and asked law enforcement to bring those involved to justice (<a href=\"https://x.com/idfonline/status/2130319561127833631\">IDF, Hebrew</a>, <a href=\"https://www.jns.org/news/israel-news/idf-detains-israelis-who-crossed-into-syria\">JNS</a>). Times of Israel's Emanuel Fabian wrote that they are members of Halutzei HaBashan (the Bashan Pioneers), that the group had not tried to cross for several months, and that no charges have been filed against its members in earlier cases (<a href=\"https://x.com/manniefabian/status/2130321664067998172\">Emanuel Fabian</a>). Srugim also reported the crossing.<br><b>The group's account.</b> Halutzei HaBashan said that after the Syrian attack attempt on the Golan over the weekend, its people are \"going back into the territory the IDF captured in the war,\" and that a group of families came to the border to back the activists: \"The answer the State of Israel must give to the attempt to harm it is settlement on the ground. That is the point that will hurt the enemy most\" (<a href=\"https://x.com/HaluzeyHabashan/status/2130324112367120415\">Halutzei HaBashan</a>). Shiloh Valley farmer Amishav Melet backed them: \"Only settlement in the Bashan will bring back justice and morality and ensure real security\" (<a href=\"https://x.com/amishav_/status/2130402388402168005\">Amishav Melet</a>).<br><b>Background.</b> Channel 14's military reporter Hallel Bitton Rosen marked two years since Operation Bashan Arrow, when the army destroyed most of the Syrian army's assets in under 70 hours and took strategic ground, and warned that any withdrawal from the areas the IDF holds would raise the danger to Israelis at once (<a href=\"https://x.com/BittonRosen/status/2130295827780321318\">Bitton Rosen</a>). Halutzei HaBashan posted video of Tuesday's \"liberation day\" rally at the Umayyad Mosque in Damascus, with the chant \"With spirit and blood we will redeem you, Al-Aqsa\" (<a href=\"https://x.com/HaluzeyHabashan/status/2130276883535216719\">Halutzei HaBashan</a>); a Makor Rishon headline quoted the same chant. Kan's Itay Blumental reported that the army's special directorate for the Druze in Syria, led by Maj. Gen. Ghassan Alian, a former head of COGAT, is to move from the army to the direct responsibility of the prime minister's office, with a final decision expected soon; he wrote that the chief of staff holds that the matter is political, not military (<a href=\"https://x.com/ItayBlumental/status/2130367772484055272\">Itay Blumental</a>, <a href=\"https://x.com/kann_news/status/2130367594481975554\">Kan</a>).",
+   "source": "IDF / JNS / Times of Israel (Emanuel Fabian) / Halutzei HaBashan / Amishav Melet / Channel 14 / Kan",
+   "date": "2026-12-08",
+   "url": "https://x.com/idfonline/status/2130319561127833631",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-land-huckabee-unequal-justice",
+   "section": "land",
+   "headline": "Ambassador Huckabee says Israel applies justice unequally to Jews and Palestinians in Judea and Samaria and must punish those behind the church attacks, while rejecting the term \"settler violence\"",
+   "summary": "Speaking with Yohanan Plesner, president of the Israel Democracy Institute, at its annual conference in Jerusalem on Tuesday, U.S. Ambassador Mike Huckabee said: \"If they're good enough to find someone who's hiding in a tunnel, logic would say they could probably find somebody who's hiding in Judea and Samaria.\" He contrasted the arrest of Palestinian teenagers who throw stones with the lack of arrests after the October beating of Washington Post photographer Heidi Levine in Samaria, and called that an \"unequal application of justice.\" He said the burning of churches in Taybeh, Aboud and East Jerusalem \"crossed a line for many people\" and that Israel's strongest supporters in both U.S. parties are \"appalled.\" JNS reported that Huckabee acknowledged the figures showing Palestinian attacks on Jews are far more common, and rejected the term \"settler violence,\" and that the embassy promoted his remarks in English and Arabic on its account for Palestinian audiences (<a href=\"https://www.jns.org/news/u-s-news/huckabee-accuses-israel-of-unequal-application-of-justice-for-jews-palestinians-in-judea-and-samaria\">JNS</a>, <a href=\"https://www.srugim.co.il/101018252-שגריר-ארהב-מזהיר-הצתת-הכנסיות-חצתה-קו-אדום\">Srugim, Hebrew</a>). Srugim added that he also stressed that the alliance between the two countries remains strong. Ynet and Israel Hayom headlined his call for the new government to enforce the law in Judea and Samaria (headlines only).<br>Context the reports leave out: the 8 Dec edition reported that a court freed the three young men from Samaria held over the Huwara car arson for lack of evidence, after which Central Command chief Avi Bluth signed orders barring them from Judea and Samaria; and West Bank Data's case file on the church incidents, which it labels \"disputed,\" said on 2 Dec that no one had been arrested and quoted Rabbi Shmuel Eliyahu: \"They did not burn a church, this is only graffiti\" (<a href=\"https://westbankdata.org/rabbi-shmuel-eliyahu-church-incident-was-only-graffiti-not-arson-mxa8b9b5\">West Bank Data</a>). JSR wrote that within a day of the Taybeh fire the Civil Administration was working to restore the church before Christmas and that Foreign and Interior Minister Gideon Sa'ar announced about NIS 1 million for the repairs (<a href=\"https://jsrcenter.org/en/articles/israels-effort-to-rapidly-restore-the-church-before-christmas/\">JSR</a>).",
+   "source": "JNS / Srugim / Ynet and Israel Hayom headlines / West Bank Data / JSR",
+   "date": "2026-12-08",
+   "url": "https://www.jns.org/news/u-s-news/huckabee-accuses-israel-of-unequal-application-of-justice-for-jews-palestinians-in-judea-and-samaria",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-pa-jsr-intifada-abu-ein-effeta",
+   "section": "pa",
+   "headline": "JSR: the PA's Al-Auda channel marks 39 years since the first intifada with a stone-thrower poster and invites the public to a memorial for Ziad Abu Ein, behind the 1979 Tiberias bombing; a Catholic school for the deaf in Bethlehem closes under Islamist pressure",
+   "summary": "JSR, the Yesha Council's Situation Room, reported that Al-Auda, the PA's official channel, posted on Facebook for the 39th anniversary of the first intifada a picture of an older woman throwing stones, with the words \"The intifada of the stones: the memory of a people does not die.\" JSR notes that 165 Israelis were killed in that intifada, from 1987 to 1993 (<a href=\"https://t.me/JSR_HEB/637\">JSR, Hebrew</a>). Israel Hayom's Yotam Deshe reported the same poster on the channel's Facebook and Telegram pages (<a href=\"https://x.com/Yotamdeshe97/status/2130256994720227766\">Yotam Deshe</a>).<br>JSR also reported that Al-Auda invited the public to an event marking 12 years since the death of Ziad Abu Ein. JSR writes that he planted the bomb in Tiberias in 1979 that killed Boaz Lavie and David Lankri and wounded 36, was freed in the 1985 Jibril prisoner exchange, became a senior Fatah figure, and died of a heart attack in 2014 during a protest against the army at Turmus Ayya (<a href=\"https://t.me/JSR_EN/653\">JSR</a>). These details are JSR's account; we did not check them against a second source today.<br>JSR further reported that the Italian Catholic Effeta school for deaf students in Bethlehem was forced to close after pressure from an Islamist group in the PA called the \"Mass Movement to Reject CEDAW.\" Palestinians claim the school sent away a student for wearing a hijab; the school says she broke the UN convention against discrimination against women (<a href=\"https://t.me/JSR_EN/654\">JSR</a>). We found no second report of the closure, so it is unconfirmed.<br>JSR's website also ran a piece by Moriah Shapira, content director of Ancient Shiloh, on the red heifers brought from Texas and kept at Ancient Shiloh, which has opened a visitor center for them (<a href=\"https://jsrcenter.org/articles/%d7%94%d7%aa%d7%a8%d7%92%d7%a9%d7%95%d7%aa-%d7%a2%d7%a6%d7%95%d7%9e%d7%94-%d7%a4%d7%a8%d7%95%d7%aa-%d7%90%d7%93%d7%95%d7%9e%d7%95%d7%aa-%d7%9e%d7%98%d7%a7%d7%a1%d7%a1-%d7%94%d7%92%d7%99%d7%a2%d7%95/\">JSR, Hebrew</a>).",
+   "source": "JSR / Yotam Deshe (Israel Hayom)",
+   "date": "2026-12-08",
+   "url": "https://t.me/JSR_HEB/637",
+   "places": [
+    {
+     "name": "Bethlehem",
+     "lat": 31.7071194,
+     "lon": 35.2066104,
+     "note": "Bethlehem city point (Nominatim), as in earlier desk items; the school is not mapped"
+    },
+    {
+     "name": "Ancient Shiloh",
+     "lat": 32.0552166,
+     "lon": 35.2994873,
+     "note": "Nominatim point for Shiloh (approximate)"
+    }
+   ],
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-negev-bedouin-authority-to-golan",
+   "section": "negev",
+   "headline": "Israel Hayom: the Bedouin Authority in the Negev will pass to Yair Golan at the Public Security Ministry; outgoing minister Amichai Chikli calls it \"a death blow to the Negev\"",
+   "summary": "Israel Hayom's political reporter Shirit Avitan Cohen reported first that the Authority for the Development and Settlement of the Bedouin in the Negev will move to Yair Golan, who is to head the Public Security Ministry, and wrote that given earlier demands by Ra'am and Mansour Abbas, the likely next step is a halt to the land settlement process in the Negev and to demolitions (<a href=\"https://x.com/Shiritc/status/2130381851902493013\">Shirit Avitan Cohen</a>). Olam Katan carried the report, noting that whoever controls the authority directly affects the pace of Bedouin land settlement and of demolitions of illegal buildings, and that some Negev residents fear a halt (<a href=\"https://www.okn.co.il/politics/89184/\">Olam Katan, Hebrew</a>); Arutz 7 also ran it. Minister Amichai Chikli, now responsible for the authority, said Golan \"has already promised in his own voice to stop enforcement against illegal buildings and to recognize the unrecognized villages that spread over tens of thousands of dunams,\" and called the move \"a death blow to the Negev\" that would put \"the keys of the Negev\" in the hands of the Islamic Movement (<a href=\"https://x.com/Shiritc/status/2130396069825495537\">Chikli, via Avitan Cohen</a>). Regavim, a group that tracks illegal building, had warned on 26 Nov that Golan had said before the election he would adopt a plan by left-wing groups to legalize what it calls 750,000 dunams of illegal takeover of state land (<a href=\"https://x.com/Shiritc/status/2130400255120204245\">Regavim, quoted by Avitan Cohen</a>).<br>The writer Meir Ettinger wrote that Golan had committed to the Regional Council for the Unrecognized Villages to adopt its \"regional councils plan\": setting up and widening three Bedouin regional councils over about 650,000 dunams, which he says is nine times their present area, and recognizing dozens of unrecognized villages without giving up ownership claims (<a href=\"https://x.com/meiretingr/status/2130427699277517055\">Meir Ettinger</a>). These figures are his and Regavim's; the two differ, and we did not check them against the plan itself. Moran Tal recommended a Regavim episode on \"the risks of civil jihad\" (<a href=\"https://x.com/MoranT555/status/2130335721449717976\">Moran Tal</a>). For the planning background see the <a href=\"https://tomgassistant-png.github.io/desk/khamaisi/\">Khamaisi Plan backgrounder</a>.",
+   "source": "Israel Hayom (Shirit Avitan Cohen) / Olam Katan / Amichai Chikli / Regavim / Meir Ettinger / Moran Tal",
+   "date": "2026-12-08",
+   "url": "https://x.com/Shiritc/status/2130381851902493013",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-negev-shfaram-kiryat-malachi-rahat",
+   "section": "negev",
+   "headline": "Galilee and the south: a 61-year-old woman shot dead at her door in Shfar'am; five Palestinians without permits caught in a car in Kiryat Malachi; the Rahat soldier who emptied an army rifle in a clan feud served in the Bedouin recon battalion",
+   "summary": "A 61-year-old woman, named by Kan as Asmahan Sawaed, was shot dead at close range at the door of her home in Shfar'am on Tuesday morning; Kan aired video of the gunman chasing her (Kan and Haaretz headlines; we could not open the articles). Police said they arrested five Palestinians staying in Israel illegally who were found in a car in Kiryat Malachi, as part of a Southern District campaign against illegal residents and those who employ, drive and house them, which police said \"could constitute an infrastructure for criminal and terrorist activity\"; the driver was held for questioning (<a href=\"https://www.jns.org/news/israel-news/five-palestinians-arrested-as-police-step-up-enforcement-against-infiltrators-in-israels-south\">JNS</a>).<br>Following up the 8 Dec edition, HaKol HaYehudi reported that Salem Abu Mdeim, the Gaza Division soldier charged with emptying a 30-round magazine from his army M-4 inside Rahat's Neighborhood 8 during a clan feud on 12 Nov, served in the Bedouin reconnaissance battalion. It said a second soldier from the same unit, Majd Abu Ras of Ilut, is charged with firing at least 28 bullets from his army weapon at a house in Ilut on 19 Sep while a family slept inside; the army told the outlet Abu Ras was removed from combat after the shooting and discharged after his second arrest (<a href=\"https://www.hakolhayehudi.co.il/item/security/פרסום_ראשון__החייל_שירה_ברהט_-_מהגדס_ר_הבדואי\">HaKol HaYehudi, Hebrew</a>). A Haaretz headline reported that Ra'am leader Mansour Abbas says \"less democratic tools\" must also be used against crime in Arab society.",
+   "source": "Kan and Haaretz headlines / Israel Police via JNS / HaKol HaYehudi",
+   "date": "2026-12-08",
+   "url": "https://www.jns.org/news/israel-news/five-palestinians-arrested-as-police-step-up-enforcement-against-infiltrators-in-israels-south",
+   "places": [
+    {
+     "name": "Shfar'am",
+     "lat": 32.8046,
+     "lon": 35.1724,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kiryat Malachi",
+     "lat": 31.7311777,
+     "lon": 34.7448072,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Rahat",
+     "lat": 31.3933637,
+     "lon": 34.7546784,
+     "note": "Nominatim"
+    }
+   ],
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-land-government-formation-tropper",
+   "section": "land",
+   "headline": "Before Thursday's vote on the Eisenkot government: MK Chili Tropper quits the Knesset rather than vote against it; the head of the VIP security advisory committee resigns, citing a government \"wholly dependent on the Arab parties\"; settlement-side voices warn",
+   "summary": "MK Chili Tropper of Yashar resigned from the Knesset on Tuesday rather than vote against the government Gadi Eisenkot is forming, saying there was a gap between his commitment to Eisenkot and his commitments to the public (<a href=\"https://x.com/c14english/status/2130374829245411792\">C14 English</a>); Srugim, Haaretz and the Times of Israel also reported it. Netanel Frankel of JNS Hebrew noted that MK Elisaf Peretz had not resigned as of Tuesday night and so would still be a lawmaker at the vote (<a href=\"https://x.com/Netanelfr/status/2130410871314866527\">Netanel Frankel</a>).<br>Frankel also reported that Col. (res.) Ronen Cohen, chairman of the advisory committee on VIP security, resigned in a letter to the prime minister and the heads of the Shin Bet, the Mossad and the police, writing that he has \"a complete lack of trust\" in the incoming prime minister, who he said is forming a government \"in complete dependence on the Arab parties\" (<a href=\"https://x.com/Netanelfr/status/2130407078715936806\">Frankel</a>). Channel 14 ran the same story as a first report.<br>Rabbi Elyakim Levanon, rabbi of Samaria and head of the Elon Moreh yeshiva, told students that \"those who can\" should \"stop the dangerous government in time\" (<a href=\"https://x.com/Netanelfr/status/2130208779471880461\">Frankel</a>). The Betzalmo group asked Eisenkot to make Yulia Malinovsky a senior minister with powers over settlement in Judea and Samaria, the Galilee and the Negev (<a href=\"https://x.com/Netanelfr/status/2130252081911001338\">Frankel</a>). Elchanan Groner wrote, \"They are selling us to the Ishmaelites, just like Joseph in this week's Torah portion\" (<a href=\"https://x.com/elchanangr/status/2130400541230403739\">Groner</a>). Former U.S. ambassador David Friedman, founder of Channel 18 Israel, said he wants an Israeli government that reflects \"the will of the Israeli people and not be a product of fraud and deception,\" and posted his interview with Mark Levin on the elections and the Arab parties (<a href=\"https://x.com/DavidM_Friedman/status/2130447246902837474\">Friedman</a>, <a href=\"https://x.com/DavidM_Friedman/status/2130381538315452906\">Friedman on Levin</a>). Hebron spokesman Yishai Fleisher debated the new government on Piers Morgan's show (<a href=\"https://x.com/YishaiFleisher/status/2130423370802205018\">Yishai Fleisher</a>).",
+   "source": "C14 English / Netanel Frankel (JNS Hebrew) / Elchanan Groner / David Friedman / Yishai Fleisher",
+   "date": "2026-12-08",
+   "url": "https://x.com/Netanelfr/status/2130407078715936806",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
+   "id": "2026-12-09-attacks-brief-palestinian-ngo-claims",
+   "section": "attacks",
+   "headline": "In brief, Palestinian-side and left-wing claims: Raya cites a PA official saying about 3,500 Palestinians are in administrative detention; the UN General Assembly adopts three resolutions on UNRWA, refugee property and settlements; Local Call on the detained Hebrew University student",
+   "summary": "Raya, the Ramallah radio station close to the PA mainstream, quoted Thaer Shreiteh, spokesman of the PA's Commission of Detainees' Affairs, as saying about 3,500 Palestinians, about a third of all prisoners, are held in administrative detention and that scabies and skin diseases are spreading in prisons, and reported that the UN General Assembly adopted three resolutions on UNRWA, refugee property and the settlements (<a href=\"https://www.raya.ps/news/1230370.html\">Raya, Arabic</a>, <a href=\"https://www.raya.ps/\">Raya headlines</a>). These are PA-side claims; we did not check the detention figure.<br>On Mahdi Tunisi, the Hebrew University student from Silwan held without charge since 8 Nov: Local Call, the left-wing Hebrew site, wrote that the case draws world attention while no one knows what he is suspected of (<a href=\"https://x.com/mekomit/status/2130269501841105302\">Local Call</a>). Netanel Frankel of JNS Hebrew reported that, according to a letter from the university's president and rector, the Jerusalem District Prosecutor's Office denied that the detention is political, said the order was issued at the Shin Bet's request after review by senior prosecutors, and said the secret material was shown in full to the judge, who on Sunday approved six months of administrative detention (<a href=\"https://x.com/Netanelfr/status/2130227739495944590\">Frankel</a>).",
+   "source": "Raya / Local Call / Netanel Frankel (JNS Hebrew)",
+   "date": "2026-12-08",
+   "url": "https://x.com/Netanelfr/status/2130227739495944590",
+   "edition": "2026-12-09",
+   "published": "2026-12-09T05:00:00+02:00",
+   "letter": "PA security: 9 Dec 2026"
+  },
+  {
    "id": "2026-12-08-idf-huwara-suspects-released-removal-orders",
    "section": "idf",
    "lead": true,
