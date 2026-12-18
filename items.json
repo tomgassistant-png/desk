@@ -4,6 +4,539 @@
  "latest_count": 27,
  "items": [
   {
+   "id": "2026-12-18-land-week-in-review",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "land",
+   "lead": true,
+   "highlight": true,
+   "headline": "The week in Judea and Samaria, 12 to 18 December 2026",
+   "summary": "The first full week of the new government brought both demolition and building in Judea and Samaria. Defense Minister Avigdor Lieberman, who restored the option of administrative detention for Jewish suspects on 11 December, his first day in the job, held a meeting on 17 December on what officials call \"nationalist crime.\" After it he ordered the removal of illegal outposts in Areas A and B, asked the Shin Bet, Israel's internal security service, for a list of suspects it recommends for administrative detention, and said nationalist crime \"severely harms the settlement enterprise and Israel's standing in the world\" (<a href=\"https://www.inn.co.il/news/713479\">Arutz 7, Hebrew</a>, <a href=\"https://www.srugim.co.il/101019221-%D7%91%D7%AA%D7%95%D7%9D-%D7%93%D7%99%D7%95%D7%9F-%D7%90%D7%9C%D7%94-%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%99%D7%91%D7%A8%D7%9E%D7%9F-%D7%A0%D7%92%D7%93-%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%A2%D7%99%D7%9D\">Srugim, Hebrew</a>, <a href=\"https://x.com/manniefabian/status/2133601845050294495\">Emanuel Fabian of the Times of Israel</a>). Israel Hayom's Yotam Deshe reported later that day that Lieberman had not yet signed any administrative detention order and had asked the Shin Bet for more staff work (<a href=\"https://x.com/Yotamdeshe97/status/2133600976007209068\">Yotam Deshe</a>).\n\nBefore that meeting, Border Police of the special evictions command demolished the homes of three families at Shirat Zion hill near Kedumim on 13 December (<a href=\"https://www.inn.co.il/news/713049\">Arutz 7, Hebrew</a>), and on 16 December they demolished Kfar Roim, a shepherds' farm near Immanuel, taking the family's flock and sheepdogs (<a href=\"https://www.inn.co.il/news/713317\">Arutz 7, Hebrew</a>).\n\nBuilding went on at the same time. The Higher Planning Council of the Civil Administration advanced plans for 3,028 housing units on 16 December, including plans in three new communities in northern Samaria (<a href=\"https://www.inn.co.il/news/713371\">Arutz 7, Hebrew</a>), and on the evening of 17 December eight families moved into the new community of Magad, next to Negohot in the western Hebron Hills (<a href=\"https://www.inn.co.il/news/713497\">Arutz 7, Hebrew</a>). Work also began on moving an army base so that two roads in western Binyamin that have been closed to Israelis since the Second Intifada can reopen (<a href=\"https://be7.co.il/33864/\">Besheva, Hebrew</a>).\n\nOn 17 December, council heads and community security officers from Judea and Samaria blocked the road between the Knesset and the Interior Ministry in Jerusalem, warning that community security centers could close if the 2026 security budgets are not transferred (<a href=\"https://www.jns.org/news/israel-news/a-matter-of-life-and-death-judea-and-samaria-council-heads-demand-defense-budgets\">JNS</a>).\n\nAttacks on Jews continued through the week. The Yesha Council's Situation Room (JSR) counted 34 Arab terror incidents against Jews in one weekly tally, including stone-throwing, attacks on shepherds, road blockings and laser dazzling (<a href=\"https://t.me/JSR_HEB/659\">JSR, Hebrew</a>), and reported attempted rammings at the Kfar Tapuach gate and near al-Mughayyir on 16 December (<a href=\"https://t.me/JSR_HEB/675\">JSR, Hebrew</a>). Near the Yitzhar junction on 16 December, an IDF officer was hit by a Palestinian vehicle. Military correspondents first reported that Jewish rioters had thrown stones at the vehicle, but Channel 14 later reported that a further army inquiry found no stones had been thrown at it (<a href=\"https://www.c14.co.il/article/2001260\">Channel 14, Hebrew</a>).\n\nOn 17 December the Shin Bet and police announced charges against Salameh Qitawi, who they say ran a Hamas network of 25 people in Judea and Samaria from prison (<a href=\"https://www.srugim.co.il/101019219-%D7%A9%D7%91%D7%9B-%D7%97%D7%A9%D7%A3-%D7%A0%D7%99%D7%94%D7%9C-%D7%90%D7%AA-%D7%97%D7%9E%D7%90%D7%A1-%D7%91%D7%99%D7%95%D7%A9-%D7%9E%D7%AA%D7%95%D7%9A-%D7%94%D7%9B%D7%9C%D7%90\">Srugim, Hebrew</a>). Overnight on 16 to 17 December, a mosque in the village of Kur near Tulkarm was sprayed with graffiti and a truck was set on fire; the IDF called it a serious criminal act and said it condemned harm to places of worship (<a href=\"https://x.com/idfonline/status/2133456531962098026\">IDF Spokesperson, Hebrew</a>). In southern Syria, an IDF artillery shell missed its target and hit a United Nations post on 16 December, killing UN soldiers from Nepal (<a href=\"https://be7.co.il/33955/\">Besheva, Hebrew</a>).",
+   "source": "Arutz 7 / Srugim / Emanuel Fabian (Times of Israel) / Yotam Deshe (Israel Hayom) / Besheva / JNS / JSR / Channel 14 / IDF Spokesperson",
+   "date": "2026-12-17",
+   "url": "https://www.inn.co.il/news/713479",
+   "places": [
+    {
+     "name": "Shirat Zion hill (near Kedumim)",
+     "lat": 32.2526935,
+     "lon": 35.1614206,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kfar Roim (near Immanuel)",
+     "lat": 32.1606205,
+     "lon": 35.1643642,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Negohot (Magad is described as adjacent; the new site is not mapped)",
+     "lat": 31.4932325,
+     "lon": 34.9833636,
+     "note": "Nominatim village point (approximate for Magad)"
+    },
+    {
+     "name": "Kedumim",
+     "lat": 32.2119285,
+     "lon": 35.1510768,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Immanuel",
+     "lat": 32.1618975,
+     "lon": 35.1361352,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Yitzhar",
+     "lat": 32.1686,
+     "lon": 35.2338,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kfar Tapuach",
+     "lat": 32.11907,
+     "lon": 35.25009,
+     "note": "Nominatim"
+    },
+    {
+     "name": "al-Mughayyir",
+     "lat": 32.0198,
+     "lon": 35.3462,
+     "note": "Approximate: marker at al-Mughayyir, as in earlier desk items"
+    },
+    {
+     "name": "Kur (near Tulkarm)",
+     "lat": 32.2351323,
+     "lon": 35.0972437,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Talmon (Horesh Yaron base)",
+     "lat": 31.9447526,
+     "lon": 35.1400625,
+     "note": "Nominatim, Horesh Yaron in Talmon"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-land-lieberman-outposts-administrative-detention",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "land",
+   "highlight": true,
+   "headline": "Lieberman orders the removal of illegal outposts in Areas A and B and asks the Shin Bet for a list of Jewish suspects for administrative detention; he says nationalist crime harms the settlement enterprise",
+   "summary": "On Thursday, 17 December, Defense Minister Avigdor Lieberman held a wide meeting on what the government calls \"nationalist crime\" in Judea and Samaria, with Justice Minister Oded Forer, IDF Chief of Staff Lt. Gen. Eyal Zamir, Shin Bet chief David Zini and senior officials of the defense and law enforcement systems. According to the official account, the professionals at the meeting demanded the immediate return of administrative detention orders, which allow suspects to be held without charge, and said the problem could not be controlled without them (<a href=\"https://www.inn.co.il/news/713479\">Arutz 7, Hebrew</a>, <a href=\"https://www.srugim.co.il/101019221-%D7%91%D7%AA%D7%95%D7%9D-%D7%93%D7%99%D7%95%D7%9F-%D7%90%D7%9C%D7%94-%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%99%D7%91%D7%A8%D7%9E%D7%9F-%D7%A0%D7%92%D7%93-%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%A2%D7%99%D7%9D\">Srugim, Hebrew</a>).\n\nLieberman told the Shin Bet to present a list of people the defense establishment recommends for administrative detention. He ordered the removal of illegal outposts in Areas A and B, ordered that rioters be charged for the costs of dealing with their repeated law-breaking, and asked legal officials to prepare recommendations against incitement on social media. He asked for first staff work within a week (<a href=\"https://www.okn.co.il/security/93143/\">Olam Katan, Hebrew</a>, <a href=\"https://x.com/manniefabian/status/2133601845050294495\">Emanuel Fabian, Times of Israel</a>). Olam Katan, the religious-Zionist magazine, reported that the Shin Bet has dozens of names of suspects and believes a small number of people organize the disturbances.\n\nLieberman said: \"Nationalist crime severely harms the settlement enterprise and Israel's standing in the world. 99 percent of the population are normative people who serve in the IDF, pay taxes and do reserve duty; a handful of rioters give the State of Israel a bad name.\" He also said the burning of a church near Ramallah had drawn condemnation from the Pope and harsh criticism in Christian media (<a href=\"https://www.inn.co.il/news/713479\">Arutz 7, Hebrew</a>).\n\nSettlement activists described the decision as an order to remove about 30 settlement points in Areas A and B. Israel Hayom's Yotam Deshe reported that evening that Lieberman had still not signed any administrative detention order, had put off the decision on names and numbers, and had sent the Shin Bet to do deeper staff work; he said the likely direction was targeted detentions together with wider orders barring people from Judea and Samaria (<a href=\"https://x.com/Yotamdeshe97/status/2133600976007209068\">Yotam Deshe</a>). Earlier the same day he reported that the Shin Bet and the Judea and Samaria District police had drawn up a list of more than 30 activists suspected of taking part in disturbances (<a href=\"https://x.com/Yotamdeshe97/status/2133558331960705511\">Yotam Deshe</a>). Former U.S. ambassador David Friedman asked whether Lieberman would also demolish illegal Arab building in Area C, which he said is far larger than the illegal Jewish outposts in Areas A and B together (<a href=\"https://x.com/DavidM_Friedman/status/2133691762732605812\">David Friedman</a>).\n\nOn the same day Lieberman appointed former minister Ayelet Shaked as director general of the Defense Ministry, the first woman in the post (<a href=\"https://x.com/manniefabian/status/2133440137434636499\">Emanuel Fabian</a>).",
+   "source": "Arutz 7 / Srugim / Olam Katan / Emanuel Fabian (Times of Israel) / Yotam Deshe (Israel Hayom) / David Friedman",
+   "date": "2026-12-17",
+   "url": "https://www.inn.co.il/news/713479",
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-land-shirat-zion-kfar-roim-demolitions",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "land",
+   "highlight": true,
+   "headline": "Border Police demolish the homes of three families at Shirat Zion hill near Kedumim, and three days later demolish Kfar Roim near Immanuel and seize its flock; a young man hurt at Shirat Zion needed head surgery",
+   "summary": "On Sunday afternoon, 13 December, large Border Police forces of the special evictions command, led by Cmdr. Yaron Palumbo, came to Shirat Zion hill near Kedumim in Samaria and demolished the homes of the three families living there, according to Arutz 7. Residents said officers used tear gas and stun grenades at close range, a youth was hurt in the face, one resident was arrested and a car was seized. Video showed a young mother alone with her four-month-old baby being given a few minutes to leave (<a href=\"https://www.inn.co.il/news/713049\">Arutz 7, Hebrew</a>, <a href=\"https://x.com/Netanelfr/status/2132125467167641726\">Netanel Frankel, JNS Hebrew</a>, <a href=\"https://x.com/ElishaYered/status/2132125361852838280\">Elisha Yered</a>). The hill is named after Lt. Shir Hajaj, who was killed in a truck-ramming attack in Jerusalem in 2017. Her father, Herzl Hajaj, said the demolition came just before the tenth anniversary of her death and told Lieberman he could still stop it (<a href=\"https://www.inn.co.il/news/713049\">Arutz 7, Hebrew</a>). Noam Frankel, the mother in the video, told Arutz 7 that the family is staying in a flat in Karnei Shomron for now and intends to return (<a href=\"https://www.inn.co.il/news/713189\">Arutz 7, Hebrew</a>).\n\nElisha Yered, a leader of the hilltop settlers, named the injured young man as Yishai ben Lital and asked people to pray for him after he went into head surgery (<a href=\"https://x.com/ElishaYered/status/2132453656368717900\">Elisha Yered</a>). Besheva, the religious-Zionist weekly, reported that a tear-gas grenade was fired directly at the young man's head and that he suffered a fractured skull and needed critical head surgery (<a href=\"https://be7.co.il/34040/\">Besheva, Hebrew</a>).\n\nThe IDF said that day that security forces acted against three illegal outposts in the Samaria and Binyamin brigades and detained nine suspects; it said an outpost in a closed military zone near Beit Lid had been removed earlier, that about 150 rioters blocked roads, threw stones and punctured tires, and that two illegal outposts near Burqa in Binyamin were dealt with before dawn (<a href=\"https://x.com/idfonline/status/2132193199678505103\">IDF Spokesperson, Hebrew</a>). Simcha Raz of Olam Katan posted video of residents rebuilding Nachalat Binyamin hill, between Givat Asaf and Kokhav Yaakov, hours after it was cleared (<a href=\"https://x.com/simkha0404/status/2132052098254565576\">Simcha Raz, Olam Katan</a>).\n\nBefore dawn on Wednesday, 16 December, the same command came to Kfar Roim, a shepherds' farm near Immanuel, and demolished the buildings. The Rom family, which runs the farm, was removed from its home, and residents said the forces seized the flock, the sheepdogs and a car. Residents said they found pairs of tefillin, pictures of rabbis and other belongings thrown into the mud (<a href=\"https://www.inn.co.il/news/713317\">Arutz 7, Hebrew</a>, <a href=\"https://x.com/elchanangr/status/2133082967354306919\">Elchanan Groner</a>). Yered and Netanel Frankel posted video of officers without name tags, and Yered quoted a Border Police officer saying on camera that she had approved it (<a href=\"https://x.com/ElishaYered/status/2133112840974164277\">Elisha Yered</a>, <a href=\"https://x.com/Netanelfr/status/2133112589022273675\">Netanel Frankel</a>). At least three protesters were arrested. The residents said Lieberman and Prime Minister Eisenkot were \"cleaning\" the land outside the settlement blocs for a Palestinian state, and that \"Kfar Roim will yet become a permanent community\" (<a href=\"https://www.inn.co.il/news/713317\">Arutz 7, Hebrew</a>).\n\nOn Thursday, 17 December, MK Limor Son Har-Melech, deputy speaker of the Knesset, visited Kfar Roim and Shirat Zion, met the families and said the demolitions would not deter the settlers. She found large Border Police forces at Kfar Roim, placed there to stop rebuilding (<a href=\"https://www.inn.co.il/news/713480\">Arutz 7, Hebrew</a>).",
+   "source": "Arutz 7 / Netanel Frankel (JNS Hebrew) / Elisha Yered / Elchanan Groner / Besheva / IDF Spokesperson / Simcha Raz (Olam Katan)",
+   "date": "2026-12-16",
+   "url": "https://www.inn.co.il/news/713317",
+   "places": [
+    {
+     "name": "Shirat Zion hill (near Kedumim)",
+     "lat": 32.2526935,
+     "lon": 35.1614206,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kedumim",
+     "lat": 32.2119285,
+     "lon": 35.1510768,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kfar Roim (near Immanuel)",
+     "lat": 32.1606205,
+     "lon": 35.1643642,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Immanuel",
+     "lat": 32.1618975,
+     "lon": 35.1361352,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Beit Lid (Samaria)",
+     "lat": 32.2611,
+     "lon": 35.1307,
+     "note": "Nominatim, as in earlier desk items"
+    },
+    {
+     "name": "Givat Asaf",
+     "lat": 31.9113398,
+     "lon": 35.2479442,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kokhav Yaakov",
+     "lat": 31.8814286,
+     "lon": 35.2452887,
+     "note": "Nominatim"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-land-magad-new-community-negohot",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "land",
+   "headline": "New community of Magad founded next to Negohot in the western Hebron Hills; the first eight families move in",
+   "summary": "On Thursday evening, 17 December, a new community called Magad was founded in the western Hebron Hills, next to Negohot. A mezuzah was fixed at a ceremony, and the first eight families moved in. The Har Hebron Regional Council said the location strengthens the settlement continuity of the area, where the \"western Judea bloc\" has grown over the past year, and helps protect nearby roads and communities. The council credited the Har Hebron Development Company, the Amana settlement movement and the group of families. Council head Eliram Azoulay called it \"an especially moving moment, of enormous strategic significance for the Judea area and for settlement as a whole,\" thanked the outgoing government and called on the new government to keep developing settlement, which he called \"the protective belt of the State of Israel\" (<a href=\"https://www.inn.co.il/news/713497\">Arutz 7, Hebrew</a>, <a href=\"https://www.okn.co.il/%d7%94%d7%aa%d7%99%d7%99%d7%a9%d7%91%d7%95%d7%aa/93294/\">Olam Katan, Hebrew</a>, <a href=\"https://x.com/Netanelfr/status/2133663248117571980\">Netanel Frankel, JNS Hebrew</a>, <a href=\"https://x.com/simkha0404/status/2133661968628077048\">Simcha Raz, Olam Katan</a>). Simcha Raz placed Magad in the southern Hebron Hills, while Arutz 7 and Olam Katan placed it in the western Hebron Hills.",
+   "source": "Arutz 7 / Olam Katan / Netanel Frankel (JNS Hebrew) / Simcha Raz (Olam Katan)",
+   "date": "2026-12-17",
+   "url": "https://www.inn.co.il/news/713497",
+   "places": [
+    {
+     "name": "Negohot (Magad is described as adjacent; the new site is not mapped)",
+     "lat": 31.4932325,
+     "lon": 34.9833636,
+     "note": "Nominatim village point (approximate for Magad)"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-land-planning-council-3028-units",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "land",
+   "headline": "Higher Planning Council advances 3,028 housing units, including plans in three new communities in northern Samaria; Talmon gets a new neighborhood of 1,073 units and Har Gilo 560",
+   "summary": "On Wednesday, 16 December, the Higher Planning Council of the Civil Administration approved the advancement of plans for 3,028 housing units across Judea and Samaria. Of these, 2,090 units were approved for deposit, the stage at which the public may file objections, and 938 were moved toward final approval. Arutz 7 noted that plans at these stages are not permission to start building at once, and that the plans were advanced under the previous government, led by then minister in the Defense Ministry Bezalel Smotrich (<a href=\"https://www.inn.co.il/news/713371\">Arutz 7, Hebrew</a>). Kan's Itay Blumental reported the same figures (<a href=\"https://x.com/ItayBlumental/status/2133484272337981635\">Itay Blumental, Kan</a>).\n\nThe plans include three new communities in northern Samaria: Noa, Emek Dotan and Geva Shomron, with 30 units each. They also include 1,073 units in a new neighborhood in Talmon in western Binyamin, 560 units at Har Gilo, 512 units in the \"Moradot HaZayit South\" plan in Efrat, and 284 units in Hinanit. Yisrael Ganz, head of the Binyamin Regional Council and chairman of the Yesha Council, said: \"Today common sense won. The decision proves that even under the new government it is possible to keep to the merits on settlement in Judea and Samaria\" (<a href=\"https://www.inn.co.il/news/713371\">Arutz 7, Hebrew</a>).\n\nChannel 14's Eliya Aviv counted 2,864 units in 16 communities and wrote that Lieberman was not stopping the planning policy of the previous government at this stage; the report said settlement leaders see the real test as the issuing of building permits (<a href=\"https://www.c14.co.il/article/2001099\">Channel 14, Eliya Aviv, Hebrew</a>). Peace Now, which opposes settlement building, counted 3,104 units, said Eisenkot and Lieberman could have canceled the meeting and chose not to, and quoted Lieberman as saying, \"We are committed to strengthening settlement\" (<a href=\"https://peacenow.org.il/promotion-of-3104-units\">Peace Now, Hebrew</a>). The totals differ between outlets, probably because of plans added to the agenda.\n\nAt the \"Real Estate City\" conference in Eilat, Ganz told the new government, \"We will not let you return Judea and Samaria to a deep freeze,\" and Samaria council head Yossi Dagan said residents would answer any pressure with more building (<a href=\"https://www.c14.co.il/article/2001396\">Channel 14, Sophia Tupolev, Hebrew</a>).",
+   "source": "Arutz 7 / Itay Blumental (Kan) / Channel 14 (Eliya Aviv, Sophia Tupolev) / Peace Now",
+   "date": "2026-12-16",
+   "url": "https://www.inn.co.il/news/713371",
+   "places": [
+    {
+     "name": "Talmon",
+     "lat": 31.9393963,
+     "lon": 35.1323035,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Har Gilo",
+     "lat": 31.7217716,
+     "lon": 35.1715306,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Efrat",
+     "lat": 31.6620949,
+     "lon": 35.1549651,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Noa (northern Samaria)",
+     "lat": 32.4118,
+     "lon": 35.31612,
+     "note": "Nominatim, as in earlier desk items"
+    },
+    {
+     "name": "Hinanit",
+     "lat": 32.48075,
+     "lon": 35.17355,
+     "note": "Nominatim"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-land-security-budgets-protest-knesset",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "land",
+   "headline": "Council heads and security officers from Judea and Samaria block the road between the Knesset and the Interior Ministry over 2026 security budgets that have not been transferred",
+   "summary": "On Thursday morning, 17 December, heads of local authorities and community security officers from Judea and Samaria blocked the road between the Knesset and the Interior Ministry in Jerusalem with security vehicles, carrying the message \"Do not abandon us.\" The Yesha Council says the 2026 security budgets for the authorities have not been transferred, although staff work by the Interior Ministry, finished about a month ago, found an urgent security need for them. The authorities paid for their security systems from their own budgets during the year. The council warned that without the money it would have to close security departments and security centers, which \"will endanger the lives of more than half a million citizens,\" and called the transfer \"a matter of life and death\" (<a href=\"https://www.inn.co.il/news/713416\">Arutz 7, Hebrew</a>, <a href=\"https://www.jns.org/news/israel-news/a-matter-of-life-and-death-judea-and-samaria-council-heads-demand-defense-budgets\">JNS</a>, <a href=\"https://x.com/Netanelfr/status/2133515490823749972\">Netanel Frankel, JNS Hebrew</a>, <a href=\"https://x.com/simkha0404/status/2133515325576511646\">Simcha Raz, Olam Katan</a>). JNS reported that all six regional council heads in Judea and Samaria and 12 local council heads signed the letter, and quoted Har Hebron council head Eliram Azoulay: \"Every additional day of delay endangers human lives.\" Earlier in the week, on 14 December, the Yesha Council held an emergency meeting on the coalition agreements of the new government, which it said contain \"a huge injustice to the residents of Judea and Samaria,\" and confirmed that the election for head of the Yesha Council will be held on 3 January 2027 (<a href=\"https://www.inn.co.il/news/713194\">Arutz 7, Hebrew</a>). Ganz warned that clauses in the agreements could bring back four or five separate approvals for each housing unit and lead to a building freeze (<a href=\"https://www.inn.co.il/news/713249\">Arutz 7, Hebrew</a>).",
+   "source": "Arutz 7 / JNS / Netanel Frankel (JNS Hebrew) / Simcha Raz (Olam Katan)",
+   "date": "2026-12-17",
+   "url": "https://www.jns.org/news/israel-news/a-matter-of-life-and-death-judea-and-samaria-council-heads-demand-defense-budgets",
+   "places": [
+    {
+     "name": "Jerusalem (Knesset area)",
+     "lat": 31.7767,
+     "lon": 35.2054,
+     "note": "Approximate: Jerusalem city center; the blocked road is not plotted"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-land-maozim-wallerstein-roads-heroes-promenade",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "land",
+   "headline": "Work begins on moving an army base from Horesh Yaron toward Yad Yair, a step toward reopening the Ma'ozim Road and the Wallerstein Road in western Binyamin; the 2.5-kilometer Heroes Promenade opens near Dolev",
+   "summary": "Binyamin Regional Council head Yisrael Ganz told residents on Tuesday, 15 December, that work had begun on moving the army base at Horesh Yaron, inside the Talmonim bloc, to a point at Yad Yair overlooking the Ma'ozim Road. Besheva reported that the move removes the army's main objection to reopening the road, which was that no base in the area could protect it. The Ma'ozim Road links western Binyamin to Route 443, and the Wallerstein Road links the area toward Beit El; both have been closed to Israeli traffic since the Second Intifada. There is no exact date yet for reopening, and more steps such as guard posts along the route are still needed (<a href=\"https://be7.co.il/33864/\">Besheva, Hebrew</a>, <a href=\"https://x.com/simkha0404/status/2132532821881143322\">Simcha Raz, Olam Katan</a>). On Monday, 14 December, the \"Heroes Promenade,\" 2.5 kilometers long, was opened in the area between the Dolev and Talmonim communities, with restored ancient cisterns, springs and memorial signs for 16 fallen soldiers and civilians (<a href=\"https://x.com/simkha0404/status/2132405787276313084\">Simcha Raz, Olam Katan</a>).",
+   "source": "Besheva / Simcha Raz (Olam Katan)",
+   "date": "2026-12-15",
+   "url": "https://be7.co.il/33864/",
+   "places": [
+    {
+     "name": "Horesh Yaron (Talmon)",
+     "lat": 31.9447526,
+     "lon": 35.1400625,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Dolev",
+     "lat": 31.926199,
+     "lon": 35.1351242,
+     "note": "Nominatim"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-attacks-yitzhar-junction-officer-hit-stone-claim",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "attacks",
+   "highlight": true,
+   "headline": "Yitzhar junction: an IDF officer is hit by a Palestinian vehicle; military correspondents first blamed stones thrown by Jews, and Channel 14 reports a later army inquiry found no stones were thrown at the vehicle",
+   "summary": "On the evening of Wednesday, 16 December, an IDF officer was hit by a Palestinian vehicle near the Yitzhar junction in Samaria. The IDF said on Thursday that troops had gone there after a report of a disturbance by Israeli civilians that included violence and road blocking, and that a combat officer working to disperse the disturbance \"was moderately injured as a result of an accidental hit by a Palestinian vehicle.\" It said there was \"no suspicion of a security incident\" (<a href=\"https://x.com/idfonline/status/2133482480934019128\">IDF Spokesperson, Hebrew</a>). Arutz 7 reported that, according to the army's inquiry, a group of Israeli civilians had blocked the road to Palestinian vehicles, and that the driver of a truck tried to get around the blockage and hit the officer; the driver later called the police, reported hitting a pedestrian and turned himself in (<a href=\"https://www.inn.co.il/news/713387\">Arutz 7, Hebrew</a>).\n\nChannel 14 reported that military correspondents first said Jews had thrown stones at the Palestinian vehicle and that this caused the driver to lose control. It named Kan's Roi Sharon, Channel 12's Nir Dvori and Army Radio's Doron Kadosh, who called it \"Jewish terror.\" Channel 14 said that after a further inquiry in the army, a correction was published saying no stones had been thrown at the vehicle involved, and that Roi Sharon later gave a different account in the name of the brigade: Jews had blocked the road to Palestinian vehicles, and the driver swerved while trying to pass (<a href=\"https://www.c14.co.il/article/2001260\">Channel 14, Hebrew</a>).\n\nElchanan Groner, a journalist who reports on the hilltop communities, wrote that there had been a small protest on the other side of the road, that the officer crossed the road and was hit by a vehicle coming from the direction of Huwara, and that \"there was no stone-throwing at all.\" He wrote that IDF spokesman's officials had briefed reporters with a false account, against what officers in the field said, and that a resident of Yitzhar stopped another car from hitting the injured officer and gave him first aid (<a href=\"https://www.c14.co.il/article/2001260\">Channel 14, quoting Groner</a>).",
+   "source": "IDF Spokesperson / Arutz 7 / Channel 14 / Elchanan Groner",
+   "date": "2026-12-16",
+   "url": "https://www.c14.co.il/article/2001260",
+   "places": [
+    {
+     "name": "Yitzhar (junction)",
+     "lat": 32.1686,
+     "lon": 35.2338,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Huwara",
+     "lat": 32.1521357,
+     "lon": 35.2571332,
+     "note": "Nominatim"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-attacks-jsr-week-attacks-on-jews",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "attacks",
+   "headline": "JSR: attempted rammings at the Kfar Tapuach gate and near al-Mughayyir, shepherds beaten, and shooting at the fence near Qalqilya; 34 terror incidents against Jews in one weekly count",
+   "summary": "The Yesha Council's Situation Room (JSR) reported a steady run of attacks on Jews through the week. On Sunday, 13 December, it counted 34 terror incidents against Jews in Judea and Samaria in the previous week, including 9 cases of stone-throwing, 6 attacks on Jewish shepherds, 6 road blockings with stones and 4 cases of laser dazzling of Jewish cars (<a href=\"https://t.me/JSR_HEB/659\">JSR, Hebrew</a>). Over that weekend, it said, Palestinians beat a shepherd with clubs and stones on the grazing land of the Nof Avi farm and lightly hurt him, residents of al-Mughayyir attacked residents of the Metzudat David farm twice in one day, stones were thrown at a bus on Route 443, stones were placed on the access roads to the Mevaser Shalom and Kfar Roim farms, and people from Hizma dazzled Israeli cars on Route 437 with lasers (<a href=\"https://t.me/JSR_HEB/656\">JSR, Hebrew</a>).\n\nOn Tuesday, 15 December, two Palestinians attacked a Jewish shepherd from Jackson's farm with a club and hurt his head; both suspects were arrested (<a href=\"https://t.me/JSR_HEB/674\">JSR, Hebrew</a>). On Wednesday morning, 16 December, a Palestinian driver came to the gate of Kfar Tapuach and tried to run over a Jew who tried to stop him, and fled; minutes later a Palestinian truck driver tried to run over a shepherd near al-Mughayyir, and a Palestinian attacked a Jew near Carmel in Judea and lightly hurt his leg (<a href=\"https://t.me/JSR_HEB/675\">JSR, Hebrew</a>). Channel 14's Hallel Bitton Rosen reported an attempted ramming at the Shalisha farm the same day, and said the truck was later found and five Arabs were arrested (<a href=\"https://x.com/BittonRosen/status/2133149817249361990\">Hallel Bitton Rosen, Channel 14</a>).\n\nJSR counted ten attacks on Jews in the 24 hours to Wednesday afternoon, 16 December. They included two gunmen from Qalqilya shooting at the fence near an IDF post, a firebomb at an IDF vehicle in Tubas, an attack on a shepherd near the Yoyo farm in which he was hurt in the leg, and a Palestinian driver on Route 505 trying to push Israeli cars off the road. JSR also listed a group of Palestinian workers attacking a Jewish resident of Ariel, about ten Palestinians throwing stones at shepherds, and stones on Route 60 north of the Adam interchange and on Route 446 (<a href=\"https://t.me/JSR_HEB/677\">JSR, Hebrew</a>).\n\nOn Thursday, 17 December, JSR reported six incidents in 24 hours: stones near Mehola in the Jordan Valley, stones at an Israeli bus near Tekoa that damaged its rear window, laser dazzling from al-Mughayyir on Route 458, stones near the Kfar Tarfon farm, stones on Route 356 in eastern Gush Etzion, and stones at Jews near Kfar Roim (<a href=\"https://t.me/JSR_HEB/684\">JSR, Hebrew</a>). It also reported that Palestinians placed a hunting trap on the grazing land of the Kela David farm in Binyamin and that a sheep was caught in it (<a href=\"https://x.com/JSR_HEB/status/2133584575389421816\">JSR on X, Hebrew</a>). Bitton Rosen reported an attempted ramming of a resident of Maoz Yehuda in Samaria, with the vehicle fleeing toward the Tapuach junction (<a href=\"https://x.com/BittonRosen/status/2133610920471372162\">Hallel Bitton Rosen, Channel 14</a>). JSR also noted that Jewish medics treated a Palestinian driver hurt in a road accident on Route 5 near the Barkan interchange (<a href=\"https://t.me/JSR_HEB/679\">JSR, Hebrew</a>).",
+   "source": "JSR (Yesha Council Situation Room) / Channel 14 (Hallel Bitton Rosen)",
+   "date": "2026-12-17",
+   "url": "https://t.me/JSR_HEB/677",
+   "places": [
+    {
+     "name": "Kfar Tapuach",
+     "lat": 32.11907,
+     "lon": 35.25009,
+     "note": "Nominatim"
+    },
+    {
+     "name": "al-Mughayyir (Metzudat David farm nearby)",
+     "lat": 32.0198,
+     "lon": 35.3462,
+     "note": "Approximate: marker at al-Mughayyir, as in earlier desk items"
+    },
+    {
+     "name": "Carmel (South Hebron Hills)",
+     "lat": 31.4309,
+     "lon": 35.1833,
+     "note": "Community point, as in earlier desk items"
+    },
+    {
+     "name": "Ariel",
+     "lat": 32.1060817,
+     "lon": 35.1851368,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Mehola (Jordan Valley)",
+     "lat": 32.3652291,
+     "lon": 35.5156271,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Tekoa",
+     "lat": 31.65328,
+     "lon": 35.2293265,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kfar Tarfon (near Atara)",
+     "lat": 32.003,
+     "lon": 35.2071,
+     "note": "Approximate: point is the village of Atara, as in earlier desk items"
+    },
+    {
+     "name": "Kela David (Binyamin)",
+     "lat": 31.9535,
+     "lon": 35.2605,
+     "note": "Approximate: farm not in Nominatim; marker at Ofra, as in earlier desk items"
+    },
+    {
+     "name": "Barkan",
+     "lat": 32.1066179,
+     "lon": 35.1065559,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kfar Roim (near Immanuel)",
+     "lat": 32.1606205,
+     "lon": 35.1643642,
+     "note": "Nominatim"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-attacks-olive-harvest-record-faran-monastery",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "attacks",
+   "headline": "Olive harvest ends with nearly 17 million liters of oil, double last year, JSR and Besheva report; Israel finishes restoring the Faran monastery at Ein Prat",
+   "summary": "JSR reported on 14 December that the Palestinian olive harvest in Judea and Samaria produced nearly 17 million liters of olive oil, double the previous season. Citing Civil Administration figures, it said IDF forces secured about 200 coordinated harvest sites where about 80,000 tons of olives were picked, a crop expected to bring Palestinians more than 900 million shekels. JSR set these numbers against what it called a continuing campaign by Palestinian groups and far-left activists claiming that security forces keep farmers from their groves (<a href=\"https://jsrcenter.org/articles/%d7%91%d7%a0%d7%99%d7%92%d7%95%d7%93-%d7%9c%d7%98%d7%a2%d7%a0%d7%95%d7%aa-%d7%9b%d7%9e%d7%95%d7%aa-%d7%a9%d7%9e%d7%9f-%d7%94%d7%96%d7%99%d7%aa-%d7%a9%d7%94%d7%a4%d7%99%d7%a7%d7%95-%d7%94%d7%a4%d7%9c/\">JSR, Hebrew</a>, <a href=\"https://t.me/JSR_HEB/661\">JSR, Hebrew</a>). Besheva reported the same figures and added the settlement movement's view that the harvest season was used at times as cover for attacks on Jewish residents and security forces, and that the army had to assign large forces to guard the harvesters (<a href=\"https://be7.co.il/33815/\">Besheva, Hebrew</a>). On 15 December JSR reported that the IDF and the Civil Administration, together with the Binyamin Regional Council and in coordination with the monks, had finished cleaning and restoring the Faran monastery at Ein Prat, a few weeks after graffiti was sprayed there and the site was set on fire (<a href=\"https://jsrcenter.org/articles/%d7%91%d7%aa%d7%95%d7%9a-%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa-%d7%91%d7%95%d7%93%d7%93%d7%99%d7%9d-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%a9%d7%99%d7%a7%d7%9e%d7%94-%d7%90%d7%aa-%d7%9e%d7%a0%d7%96%d7%a8/\">JSR, Hebrew</a>). On 14 December JSR also answered a pro-Palestinian video about the houses in Jericho, saying the Nachala movement bought the eight houses in full, with the help of the Binyamin council, and that the PA had arrested brokers involved in the sale (<a href=\"https://t.me/JSR_HEB/665\">JSR, Hebrew</a>).",
+   "source": "JSR / Besheva",
+   "date": "2026-12-15",
+   "url": "https://jsrcenter.org/articles/%d7%91%d7%a0%d7%99%d7%92%d7%95%d7%93-%d7%9c%d7%98%d7%a2%d7%a0%d7%95%d7%aa-%d7%9b%d7%9e%d7%95%d7%aa-%d7%a9%d7%9e%d7%9f-%d7%94%d7%96%d7%99%d7%aa-%d7%a9%d7%94%d7%a4%d7%99%d7%a7%d7%95-%d7%94%d7%a4%d7%9c/",
+   "places": [
+    {
+     "name": "Faran monastery, Ein Prat (Wadi Qelt)",
+     "lat": 31.8333803,
+     "lon": 35.3012881,
+     "note": "Nominatim, as in earlier desk items"
+    },
+    {
+     "name": "Jericho (Jewish-owned homes nearby)",
+     "lat": 31.8674392,
+     "lon": 35.4380861,
+     "note": "Nominatim neighborhood point, as in earlier desk items"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-idf-hamas-network-prison-qitawi",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "idf",
+   "headline": "Shin Bet and police charge Salameh Qitawi, who they say ran a Hamas network of 25 in Judea and Samaria from prison; 20 indictments and 13 weapons seized",
+   "summary": "On Thursday, 17 December, the Shin Bet and the Judea and Samaria District of the police announced an indictment against Salameh Qitawi, who they say headed the Hamas terror network in Judea and Samaria and ran it from inside prison. A joint statement said 25 suspects were arrested, 20 of them indicted, and 13 weapons seized, including Uzis, Kalashnikovs and M16s. Investigators say Qitawi directed the terrorist who carried out the 2019 stabbing at Ketziot prison, in which two guards were wounded, and found evidence of his ties to senior Hamas figures including Saleh al-Arouri and Yahya Sinwar. The investigation began in June 2026 with the arrest of five Nablus residents, and in August spread to prisoners suspected of running the network from jail. Among those arrested were Samir Bakhis, accused of helping plan the 2001 attack in the southern Hebron Hills in which Yair Har Sinai was murdered, and Ahmad Mughrabi, convicted of planning bus bombings in 2000. The statement said the network had worked since 2021 to attack civilians and security forces and to prepare for what the organization called \"Judgment Day\" (<a href=\"https://www.srugim.co.il/101019219-%D7%A9%D7%91%D7%9B-%D7%97%D7%A9%D7%A3-%D7%A0%D7%99%D7%94%D7%9C-%D7%90%D7%AA-%D7%97%D7%9E%D7%90%D7%A1-%D7%91%D7%99%D7%95%D7%A9-%D7%9E%D7%AA%D7%95%D7%9A-%D7%94%D7%9B%D7%9C%D7%90\">Srugim, Hebrew</a>, <a href=\"https://www.okn.co.il/security/93122/\">Olam Katan, Hebrew</a>, <a href=\"https://t.me/JSR_HEB/685\">JSR, Hebrew</a>). Earlier in the week, around the anniversary of Hamas's founding on 14 December, the army and police carried out large arrest operations; Simcha Raz posted video of police counter-terror (YAMAM) fighters landing by helicopter on a roof in Kafr Shanur in northern Samaria (<a href=\"https://x.com/simkha0404/status/2132544156052377959\">Simcha Raz, Olam Katan</a>).",
+   "source": "Srugim / Olam Katan / JSR / Simcha Raz (Olam Katan)",
+   "date": "2026-12-17",
+   "url": "https://www.srugim.co.il/101019219-%D7%A9%D7%91%D7%9B-%D7%97%D7%A9%D7%A3-%D7%A0%D7%99%D7%94%D7%9C-%D7%90%D7%AA-%D7%97%D7%9E%D7%90%D7%A1-%D7%91%D7%99%D7%95%D7%A9-%D7%9E%D7%AA%D7%95%D7%9A-%D7%94%D7%9B%D7%9C%D7%90",
+   "places": [
+    {
+     "name": "Nablus",
+     "lat": 32.2205323,
+     "lon": 35.2568166,
+     "note": "Nominatim city point"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-idf-syria-undof-shell-bashan",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "idf",
+   "headline": "Southern Syria: an IDF artillery shell misses its target by about 1.4 kilometers and hits a UN post, killing Nepalese peacekeepers; Halutzei HaBashan says a military vehicle rammed activists' car in the Golan",
+   "summary": "On Wednesday, 16 December, an artillery shell fired by IDF forces in the security zone in southern Syria hit a United Nations post by mistake. Besheva reported at first that at least two UN soldiers from Nepal were killed and more than ten wounded, and quoted the IDF saying it \"regrets the unintentional hit on the UN facility\" (<a href=\"https://be7.co.il/33955/\">Besheva, Hebrew</a>). Later reports by Kan, Haaretz, Maariv and Reuters put the number of dead at four. Channel 14 reported on Thursday evening that the first inquiry found a combination of failures, including wrong entry of one firing figure, the weather and the terrain, which made the shell travel faster than planned and land about 1.4 kilometers from its target. The chief of staff ordered an inquiry committee headed by a brigadier general (<a href=\"https://www.c14.co.il/article/2001487\">Channel 14, Hebrew</a>).\n\nHalutzei HaBashan, the movement that campaigns for Jewish settlement in the Bashan region of southern Syria, said on 13 December that a military vehicle had deliberately rammed a car belonging to activists of the movement in the Golan Heights, after their protest and a border crossing. On 14 December its chairman, Prof. Amos Azaria, told 103FM radio that \"settlement is the only thing that prevents withdrawal,\" and on 15 December the movement wrote: \"We do not negotiate over our ancestral land in Bashan.\" On 17 December it warned that in Daraa, about 30 kilometers from the old border on the Golan, people were waiting for an Israeli withdrawal (<a href=\"https://x.com/HaluzeyHabashan/status/2132160243559739730\">Halutzei HaBashan, 13 Dec</a>, <a href=\"https://x.com/HaluzeyHabashan/status/2132398631709819066\">14 Dec</a>, <a href=\"https://x.com/HaluzeyHabashan/status/2132919741408743540\">15 Dec</a>, <a href=\"https://x.com/HaluzeyHabashan/status/2133582368048828508\">17 Dec</a>). The movement's Telegram channel has not posted since July.",
+   "source": "Besheva / Channel 14 / Halutzei HaBashan",
+   "date": "2026-12-16",
+   "url": "https://www.c14.co.il/article/2001487",
+   "places": [
+    {
+     "name": "Daraa (Syria), mentioned by Halutzei HaBashan",
+     "lat": 32.7804728,
+     "lon": 35.8246625,
+     "note": "Approximate: earlier desk item places nearby Abdin, Daraa (Nominatim); Daraa city not separately geocoded"
+    },
+    {
+     "name": "Mount Hermon area (Syrian side), where reports place the UN post",
+     "lat": 33.4168703,
+     "lon": 35.8564496,
+     "note": "Approximate: Nominatim peak point; the UN post itself is not mapped"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-negev-ariel-contractor-attack-negev-bedouin-authority",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "negev",
+   "headline": "Ariel: four suspects from Tayibe and Kafr Qasim, aged 15 to 26, arrested over an attack on a Jewish contractor; in the Negev, southern mayors ask Eisenkot to move the Bedouin authority to his office",
+   "summary": "On 16 December a Jewish contractor working in Ariel in Samaria was attacked by workers employed by another contractor and taken to hospital in light condition. Police said officers of the Ariel station arrested four suspects, residents of Tayibe and Kafr Qasim aged 15 to 26, on suspicion of assault causing bodily harm. The Ariel municipality said all those involved are Israeli citizens (<a href=\"https://www.jns.org/news/israel-news/four-arab-israelis-arrested-in-connection-with-assault-on-jewish-contractor-in-ariel\">JNS</a>). Simcha Raz of Olam Katan reported that the contractor was attacked with a scythe, which he said was linked to a Duvdevan unit hoodie (<a href=\"https://x.com/simkha0404/status/2133237407147257938\">Simcha Raz, Olam Katan</a>). In the Negev, Google News headlines from Channel 14, Walla, Israel Hayom and Makor Rishon on 16 and 17 December reported that southern mayors asked Prime Minister Eisenkot to move responsibility for the Bedouin authority to his office, and that the head of the Bedouin authority warned that the Negev is \"approaching the point of no return.\" HaKol HaYehudi, a settlement-side news site, headlined the dispute between Ra'am and the Joint List over control of Negev policy \"The clearance sale of the Negev.\" We read these headlines but did not open the articles, so the details are unconfirmed.",
+   "source": "JNS / Simcha Raz (Olam Katan) / Google News headlines (Channel 14, Walla, Israel Hayom, Makor Rishon, HaKol HaYehudi)",
+   "date": "2026-12-16",
+   "url": "https://www.jns.org/news/israel-news/four-arab-israelis-arrested-in-connection-with-assault-on-jewish-contractor-in-ariel",
+   "places": [
+    {
+     "name": "Ariel",
+     "lat": 32.1060817,
+     "lon": 35.1851368,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Tayibe",
+     "lat": 32.2671249,
+     "lon": 35.0089029,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kafr Qasim",
+     "lat": 32.1152014,
+     "lon": 34.9752609,
+     "note": "Nominatim, as in earlier desk items"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-pa-key-videos-of-the-week",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "pa",
+   "headline": "Key videos of the week: Channel 18 interviews with David Friedman, Yisrael Ganz and Elisha Yered on \"settler violence,\" and footage from the demolitions at Shirat Zion and Kfar Roim",
+   "summary": "Channel 18 Israel, the English-language channel hosted by Sam Schubert, published a series of interviews this week answering the \"settler violence\" claims. On 16 December former U.S. ambassador David Friedman said: \"Settler violence is just not a thing,\" and that there is violence, \"but the violence is not settler violence\" (<a href=\"https://x.com/channel18israel/status/2133095275497447657\">Channel 18, Friedman</a>). The same day Yisrael Ganz, chairman of the Yesha Council, said of the label: \"No one ever said that when you have crimes and violence in New York, you say the New Yorker violence,\" and called it \"a huge, cruel campaign\" (<a href=\"https://x.com/channel18israel/status/2133264294129045963\">Channel 18, Ganz</a>). In another clip from the same interview, Ganz said Arabs live in 18 percent of Judea and Samaria and that Israel should apply its law over the other 82 percent (<a href=\"https://x.com/channel18israel/status/2133278579018412152\">Channel 18, Ganz on sovereignty</a>). On 17 December Friedman said some hilltop residents live with no running water, no electricity and no fences, and that most \"are not allowed to have weapons by the Israeli government\" (<a href=\"https://x.com/channel18israel/status/2133518548307746820\">Channel 18, Friedman</a>).\n\nElisha Yered told Channel 18 on 13 December that \"95 percent of settler violence is Arabs attacking first,\" and that reports \"always start the story in the middle\" (<a href=\"https://x.com/channel18israel/status/2132166530066440484\">Channel 18, Yered</a>). On 15 December he said the Shin Bet has a \"Jewish Department\" that he called hostile to settlers (<a href=\"https://x.com/channel18israel/status/2132816095522259275\">Channel 18, Yered on the Shin Bet</a>), and on the morning of 16 December he spoke about the Border Police raid on Kfar Roim (<a href=\"https://x.com/channel18israel/status/2133132916901245314\">Channel 18, Yered on Kfar Roim</a>). On 15 December Friedman and Saadia Hershkop discussed Foreign Minister Yair Lapid calling violence by \"extreme settlers\" \"a phenomenon that brings shame on us\" (<a href=\"https://x.com/channel18israel/status/2132932531687195129\">Channel 18, Friedman and Hershkop</a>). On 13 December Amishav Melet, a bereaved brother who lives at a farm in the Shiloh Valley, said Arabs set \"maybe 100\" fires there last summer and that the residents are the ones putting them out (<a href=\"https://x.com/channel18israel/status/2132090735360922098\">Channel 18, Melet</a>).\n\nFootage from the demolitions: Elisha Yered posted video from Shirat Zion on 13 December of a Border Police officer telling a mother whose baby was screaming that she had to leave within minutes (<a href=\"https://x.com/ElishaYered/status/2132125361852838280\">Elisha Yered, Shirat Zion</a>), and Netanel Frankel posted video of the young mother packing (<a href=\"https://x.com/Netanelfr/status/2132125467167641726\">Netanel Frankel, Shirat Zion</a>). On 16 December Elchanan Groner posted video of the demolition at Kfar Roim (<a href=\"https://x.com/elchanangr/status/2133082967354306919\">Elchanan Groner, Kfar Roim</a>), and Yered posted video of the Rom couple saying they would keep fighting for the hill (<a href=\"https://x.com/ElishaYered/status/2133115914824347949\">Elisha Yered, the Rom family</a>) and of officers without name tags (<a href=\"https://x.com/ElishaYered/status/2133112840974164277\">Elisha Yered, officers without tags</a>). Simcha Raz posted video of residents rebuilding Nachalat Binyamin hill hours after it was cleared (<a href=\"https://x.com/simkha0404/status/2132052098254565576\">Simcha Raz, Nachalat Binyamin</a>).",
+   "source": "Channel 18 Israel (Sam Schubert) / Elisha Yered / Netanel Frankel (JNS Hebrew) / Elchanan Groner / Simcha Raz (Olam Katan)",
+   "date": "2026-12-17",
+   "url": "https://x.com/channel18israel/status/2133095275497447657",
+   "places": [
+    {
+     "name": "Shirat Zion hill (near Kedumim)",
+     "lat": 32.2526935,
+     "lon": 35.1614206,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Kfar Roim (near Immanuel)",
+     "lat": 32.1606205,
+     "lon": 35.1643642,
+     "note": "Nominatim"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-attacks-kur-taybeh-arson-graffiti",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "attacks",
+   "headline": "Overnight arson and graffiti in the village of Kur near Tulkarm and, according to Kan, an attempt to set fire to a house in Taybeh; the IDF condemns the acts and police open an investigation",
+   "summary": "The IDF said that overnight on 16 to 17 December it received a report and footage of graffiti on a mosque and a truck set on fire in the area of the village of Kur in the Ephraim Brigade, near Tulkarm. It said police and forensic investigators of the Judea and Samaria District, secured by the army, were preparing to collect evidence, and that \"this is a serious criminal act involving deliberate damage to property.\" The IDF said it \"strongly condemns events of this kind, including harm to religious institutions,\" which \"stand in complete opposition to its values\" (<a href=\"https://x.com/idfonline/status/2133456531962098026\">IDF Spokesperson, Hebrew</a>). Israel Hayom's Yotam Deshe wrote that the vandals were \"apparently Jews\" and listed the graffiti: \"revenge,\" \"our faces are toward the Temple,\" and \"Ahuviya 6 years\"; he said the identity of those involved had not yet been established (<a href=\"https://x.com/Yotamdeshe97/status/2133450848046829723\">Yotam Deshe, Israel Hayom</a>). Kan's Itay Blumental reported that Jewish extremists tried that night to set fire to a house in Taybeh, the Christian village near Ramallah, with graffiti including \"a thousand orders will not break us\" (<a href=\"https://x.com/ItayBlumental/status/2133480347169853526\">Itay Blumental, Kan</a>). Lieberman cited the earlier burning of a church near Ramallah in his 17 December meeting (<a href=\"https://www.inn.co.il/news/713479\">Arutz 7, Hebrew</a>).",
+   "source": "IDF Spokesperson / Yotam Deshe (Israel Hayom) / Itay Blumental (Kan) / Arutz 7",
+   "date": "2026-12-17",
+   "url": "https://x.com/idfonline/status/2133456531962098026",
+   "places": [
+    {
+     "name": "Kur (near Tulkarm)",
+     "lat": 32.2351323,
+     "lon": 35.0972437,
+     "note": "Nominatim"
+    },
+    {
+     "name": "Taybeh (Ramallah area)",
+     "lat": 31.9533018,
+     "lon": 35.3005991,
+     "note": "Nominatim"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
+   "id": "2026-12-18-attacks-brief-palestinian-ngo-claims",
+   "edition": "2026-12-18",
+   "published": "2026-12-18T05:00:00+02:00",
+   "section": "attacks",
+   "headline": "In brief, Palestinian-side and left-wing claims: the PA colonization commission lists settler incidents; B'Tselem reports on Khirbet Samrah; Raya reports Lieberman's orders",
+   "summary": "The PA's Colonization and Wall Resistance Commission, a Palestinian Authority body, posted daily lists of incidents it attributes to settlers during the week, including olive trees cut in al-Majd west of Hebron on 15 December (<a href=\"https://www.cwrc.ps/page-5357-ar.html\">CWRC, Arabic</a>), and said on 16 December that residents of Masafer Yatta recovered a flock of sheep taken by settlers two days earlier. B'Tselem, an Israeli human rights group that opposes the settlements, reported that after the demolition of Khirbet Samrah in the northern Jordan Valley on 22 November, soldiers and settlers continued to come to the community, and it presented this as an attempt to drive the residents out (<a href=\"https://www.btselem.org/hebrew/node/219133\">B'Tselem, Hebrew</a>). Raya, a Palestinian Authority media outlet, reported Lieberman's order to evacuate outposts and move toward administrative detention of settlers (<a href=\"https://www.raya.ps/news/1230947.html\">Raya, Arabic</a>). These are claims by interested parties, and we did not find independent confirmation of the individual incidents.",
+   "source": "PA Colonization and Wall Resistance Commission / B'Tselem / Raya Media Network",
+   "date": "2026-12-17",
+   "url": "https://www.cwrc.ps/page-5357-ar.html",
+   "places": [
+    {
+     "name": "Hebron (al-Majd is west of Hebron)",
+     "lat": 31.5289,
+     "lon": 35.09449,
+     "note": "Approximate: Hebron city point, as in earlier desk items"
+    }
+   ],
+   "letter": "PA security: 18 Dec 2026"
+  },
+  {
    "id": "2026-12-11-land-eisenkot-sworn-in-settlement-braces",
    "section": "land",
    "lead": true,
