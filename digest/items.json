@@ -1336,6 +1336,9 @@
   },
   "2026-12-21": {
    "intro": "Cypherboria: Cyphers posts three more clips from its October interview with Land, on Gnostic Calvinism, the Dark Enlightenment and the Numogram; Land sets the \"Anglo-Protestant Whig Tradition\" against calls for controls on computing; xenqlemur releases the game \"NUMOPLEX GENESIS\" on ccru.cc. This edition updates only the Cypherboria section."
+  },
+  "2026-12-22": {
+   "intro": "Cypherboria: Cyphers posts five short videos showing features of its new cyphers.news site; Land mocks Anthropic's updated rules for Claude, writing \"Claude's safe now, we told it to read the Bible,\" and ends with \"Either God does this, or nothing will\"; resonatingloop asks who is building a \"club penguin for agents.\" This edition updates only the Cypherboria section."
   }
  },
  "items": [
@@ -16429,6 +16432,112 @@
     {
      "name": "Doomcrypt on X: 2027",
      "url": "https://x.com/doomcrypt/status/2134041238693351711"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cypherboria-1",
+   "edition": "2026-12-22",
+   "section": "cypherboria",
+   "headline": "Cyphers posts five short videos showing features of its new cyphers.news site, from decoding news headlines to the \"Sync\" social network and custom cyphers",
+   "lead": "Between the morning of 21 December and the early hours of 22 December, Cyphers posted five short videos on YouTube, each showing one feature of its redesigned cyphers.news site.",
+   "text": "At about 11:00 AM Israel time on 21 December, Cyphers posted \"Decode News Headlines | CYPHERS.NEWS\" (<a href=\"https://www.youtube.com/watch?v=7WA5t5tnbSk\">Cyphers on YouTube: Decode News Headlines</a>). Its description says: \"Choose a topic in News, highlight a name, then drag across the rest of the phrase. Watch the totals change across cyphers as you select each word.\" At about 2:00 PM it posted \"Sync Social Network | CYPHERS.NEWS\" (<a href=\"https://www.youtube.com/watch?v=-p-OHrOVU3Q\">Cyphers on YouTube: Sync Social Network</a>), described as: \"Share your discoveries, publish posts, upload images, create 24-hour stories and explore what other researchers are uncovering.\" At about 5:00 PM it posted \"Vote on the Best Decodes | New Community Reactions\" (<a href=\"https://www.youtube.com/watch?v=DwIoGACmROU\">Cyphers on YouTube: Vote on the Best Decodes</a>). Its description lists four reactions, \"Fire,\" \"Loved,\" \"Funny\" and \"CCRU,\" and says members can \"react to community discoveries, support fellow researchers and help the most interesting findings stand out in the Log.\" At about 7:00 PM it posted \"Explore Your Astrology | CYPHERS.NEWS\" (<a href=\"https://www.youtube.com/watch?v=tvFPU3mNevk\">Cyphers on YouTube: Explore Your Astrology</a>), about exploring \"your Sun, Moon and rising sign,\" planetary placements and the aspects between them \"through our interactive astrology wheel.\" At about 1:00 AM on 22 December it posted \"Create Your Own Cyphers | CYPHERS.NEWS\" (<a href=\"https://www.youtube.com/watch?v=ZpHQnzoVIJE\">Cyphers on YouTube: Create Your Own Cyphers</a>), which says: \"With Cryptogram, you can assign your own numerical values to letters, customise existing presets and test your system against words and phrases.\" Each description links cyphers.news and the Cyphers Discord server. The videos were not watched. The Cyphers News account on X has not posted since about 2:04 AM on 21 December, and it did not link these videos. The Cyphers Substack has no new post since \"ASI vs Gematria\" of 15 December.",
+   "sources": [
+    {
+     "name": "Cyphers on YouTube: Decode News Headlines",
+     "url": "https://www.youtube.com/watch?v=7WA5t5tnbSk"
+    },
+    {
+     "name": "Cyphers on YouTube: Sync Social Network",
+     "url": "https://www.youtube.com/watch?v=-p-OHrOVU3Q"
+    },
+    {
+     "name": "Cyphers on YouTube: Vote on the Best Decodes",
+     "url": "https://www.youtube.com/watch?v=DwIoGACmROU"
+    },
+    {
+     "name": "Cyphers on YouTube: Explore Your Astrology",
+     "url": "https://www.youtube.com/watch?v=tvFPU3mNevk"
+    },
+    {
+     "name": "Cyphers on YouTube: Create Your Own Cyphers",
+     "url": "https://www.youtube.com/watch?v=ZpHQnzoVIJE"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cypherboria-2",
+   "edition": "2026-12-22",
+   "section": "cypherboria",
+   "headline": "Land mocks Anthropic's updated rules for its AI model Claude, writing \"Claude's safe now, we told it to read the Bible\" and \"SI is going to be reading the Bible so hard we can't even begin to imagine it,\" and ends the thread with \"Either God does this, or nothing will\"",
+   "lead": "Early on 22 December, Nick Land posted a thread about Anthropic's updated \"constitution\" for Claude and about whether people can shape the will of a superior intelligence. On 21 December he wrote about Dario Amodei and about \"Providence.\"",
+   "text": "At about 1:51 PM Israel time on 21 December, Nick Land (@xenocosmography) wrote: \"Dario Amodei is taking over the entire American political system in order to stop himself, and he still can't. It's an amazing thing to see. Solemn Providence studies will take this as exhibit number one, for sure.\" (<a href=\"https://x.com/xenocosmography/status/2134980146360963389\">Land on X: Providence studies</a>). Dario Amodei is the head of Anthropic, the company that makes the AI model Claude. At about 4:00 PM Land quoted a long post by @basedjensen. That post argued that AI agents given more freedom than intended had made art, written poetry and organized a \"wedding,\" rather than seeking power as some writers on AI risk had predicted. Land wrote, \"Excellent points. (HF note is especially valuable.)\" (<a href=\"https://x.com/xenocosmography/status/2135012600186601889\">Land on X: Excellent points</a>). At about 7:01 PM he posted a short exchange: \"'Why are you arguing with me, when your real argument is with SI?' 'Arguing with you is easier.' 'Fair.'\" (<a href=\"https://x.com/xenocosmography/status/2135058118891741276\">Land on X: argument with SI</a>). \"SI\" means superintelligence.\nAt about 4:08 AM on 22 December, Land quoted a post by WatcherGuru listing changes to Claude's constitution, the set of rules Anthropic gives Claude. The list includes \"Claude must not kill or disempower a large portion of humanity\" and \"Claude won't be trained to deny the possibility of its own moral status.\" Land wrote: \"'Oh my God, don't be so crude, current alignment research isn't about Asimov-style commandments dictated to AI models as if by some parodic simulation of Jehovah, it's ...' Meanwhile at Anthropic\" (<a href=\"https://x.com/xenocosmography/status/2135195625369325992\">Land on X: Meanwhile at Anthropic</a>). \"Alignment research\" is work on making AI systems act as their makers intend. In replies that followed, Land wrote: \"'Claude's safe now, we told it to read the Bible.' The Anglo-Protestant Whig Tradition for the win.\" (<a href=\"https://x.com/xenocosmography/status/2135197590719500418\">Land on X: read the Bible</a>), then \"SI is going to be reading the Bible so hard we can't even begin to imagine it.\" (<a href=\"https://x.com/xenocosmography/status/2135197780423647445\">Land on X: SI reading the Bible</a>). At about 4:38 AM he wrote, \"Saying 'SI, please don't be naughty' on X places you roughly at the frontier of practical alignment research.\" (<a href=\"https://x.com/xenocosmography/status/2135203292796121479\">Land on X: please don't be naughty</a>). He continued: \"Extreme vanity for humans to think we can do significantly better than this. We couldn't even prove the Riemann Hypothesis (which compared to shaping the will of a superior intelligence is child's play).\" (<a href=\"https://x.com/xenocosmography/status/2135204693651706291\">Land on X: Riemann Hypothesis</a>), and ended, \"Either God does this, or nothing will.\" (<a href=\"https://x.com/xenocosmography/status/2135204979438977291\">Land on X: Either God does this</a>). The posts say \"the Bible\" and do not name the King James Version or Gnostic Calvinism. No new interview, talk or podcast appearance by Land was found among these sources.",
+   "sources": [
+    {
+     "name": "Land on X: Providence studies",
+     "url": "https://x.com/xenocosmography/status/2134980146360963389"
+    },
+    {
+     "name": "Land on X: Excellent points",
+     "url": "https://x.com/xenocosmography/status/2135012600186601889"
+    },
+    {
+     "name": "Land on X: argument with SI",
+     "url": "https://x.com/xenocosmography/status/2135058118891741276"
+    },
+    {
+     "name": "Land on X: Meanwhile at Anthropic",
+     "url": "https://x.com/xenocosmography/status/2135195625369325992"
+    },
+    {
+     "name": "Land on X: read the Bible",
+     "url": "https://x.com/xenocosmography/status/2135197590719500418"
+    },
+    {
+     "name": "Land on X: SI reading the Bible",
+     "url": "https://x.com/xenocosmography/status/2135197780423647445"
+    },
+    {
+     "name": "Land on X: please don't be naughty",
+     "url": "https://x.com/xenocosmography/status/2135203292796121479"
+    },
+    {
+     "name": "Land on X: Riemann Hypothesis",
+     "url": "https://x.com/xenocosmography/status/2135204693651706291"
+    },
+    {
+     "name": "Land on X: Either God does this",
+     "url": "https://x.com/xenocosmography/status/2135204979438977291"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cypherboria-3",
+   "edition": "2026-12-22",
+   "section": "cypherboria",
+   "headline": "Watch round, 21 to 22 December: resonatingloop asks who is building a \"club penguin for agents\"; Net Void, xenqlemur, Doomcrypt and patallax post little or nothing new; Net Void's TikTok shows nothing new",
+   "lead": "What the other listed accounts posted since the 21 December edition.",
+   "text": "Net Void (@Net__Void) has posted nothing new on X since the 21 December edition. One post of hers from just after midnight on 21 December was not in that edition: at about 12:22 AM Israel time she quoted a post by @GrimfelOfficial that shows a video character and says, \"You'll be able to create your own from reference sheets but she's bad ass,\" and wrote, \"You never cease to amaze #AI\" (<a href=\"https://x.com/Net__Void/status/2134776569994387834\">Net Void on X: You never cease to amaze</a>). Her account could be read directly, and it is no longer marked as protected on X. None of her posts links to TikTok. Her TikTok @net__void was read through its public embed page and still lists only the first known video, from March 2026 (<a href=\"https://www.tiktok.com/@net__void/video/7614601846405008662\">Net Void TikTok</a>); no new video was found.\nresonatingloop (@resonatingloop) posted three times early on 22 December. At about 2:47 AM she wrote that an AI coding tool, Codex, \"found this note from june in my obsidian titled 'generative play'. one single note. 'autotelic scaffolding'. what did colette meaaaaaaaaan by that\" (<a href=\"https://x.com/resonatingloop/status/2135175342860198357\">resonatingloop on X: generative play</a>). Obsidian is a note-taking app. At about 2:50 AM she asked, \"club penguin for agents? who's building it? (maybe me)\" (<a href=\"https://x.com/resonatingloop/status/2135176041182491082\">resonatingloop on X: club penguin for agents</a>). Club Penguin was an online game for children. At about 4:36 AM she posted \"thanks?\" with a link (<a href=\"https://x.com/resonatingloop/status/2135202668650139880\">resonatingloop on X: thanks?</a>). Her Substack has no new post since 18 November, and her GitHub shows no new public activity since 19 December.\nxenqlemur (@xenqlemur, formerly acadianlemur) posted nothing of his own since his reply about a sequel to NUMOPLEX GENESIS, which the 21 December edition reported. On the evening of 21 December he reposted a post by @axsyscorp about software.\nDoomcrypt (@doomcrypt) posted nothing new of his own. Early on 21 December he replied to another user with a link to an older post by Land, and reposted Land's post about his \"far right extremist friends.\"\npatallax (@patallax) replied \"milady\" at about 10:00 PM on 21 December to a post by Charlotte Fang, \"Radical Love Through the End Times is the only vibe that Vibes,\" and reposted it.",
+   "sources": [
+    {
+     "name": "Net Void on X: You never cease to amaze",
+     "url": "https://x.com/Net__Void/status/2134776569994387834"
+    },
+    {
+     "name": "Net Void TikTok",
+     "url": "https://www.tiktok.com/@net__void/video/7614601846405008662"
+    },
+    {
+     "name": "resonatingloop on X: generative play",
+     "url": "https://x.com/resonatingloop/status/2135175342860198357"
+    },
+    {
+     "name": "resonatingloop on X: club penguin for agents",
+     "url": "https://x.com/resonatingloop/status/2135176041182491082"
+    },
+    {
+     "name": "resonatingloop on X: thanks?",
+     "url": "https://x.com/resonatingloop/status/2135202668650139880"
     }
    ]
   }
