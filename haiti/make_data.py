@@ -1028,5 +1028,123 @@ narrative=[
 # Ensure each gang is (name, text, url) for build_haiti.py
 _url_by = {'Boston gang (Cité Soleil)': 'https://www.dw.com/es/matan-a-jefe-de-banda-armada-en-hait%C3%AD-durante-un-operativo/a-79882880', 'Viv Ansanm ("Living Together")': 'https://www.state.gov/designation-of-viv-ansanm-and-gran-grif', '400 Mawozo': 'https://www.aa.com.tr/en/americas/el-salvador-deploys-special-forces-to-haiti-to-rescue-kidnapped-troops/4099174', 'Chen Mechan ("Vicious Dog")': 'https://haitiliberte.com/the-u-s-denies-that-its-salvadoran-mercenaries-have-been-killed/', '"Taliban" gang (Cabaret and Kenscoff fighters)': 'https://vantbefinfo.com/arcahaie-des-morts-et-des-blesses-les-gangs-reviennent-en-force/', "Galaxie's gang (Cabaret, Bési/Bercy)": 'https://lenouvelliste.com/article/273482/plusieurs-bandits-tues-dans-une-operation-des-forces-de-lordre-a-bercy', 'Bel-Air gang': 'https://x.com/HaitiInfoProj/status/2114568660392251397', 'Kraze Baryè': 'https://haitiantimes.com/2026/10/19/four-salvadoran-soldiers-gsf-haiti-missing-attack/', 'Gran Grif, Kokorat San Ras and Canaan': 'https://www.haitidocs.org/doc/un-panel-experts-2026', 'Brooklyn gang (Cité Soleil)': 'https://x.com/RTConfiance/status/2115393554797220037', 'Krisla': 'https://www.miamiherald.com/news/nation-world/world/americas/haiti/article317750804.html', 'Izo 5 Segond (Village de Dieu)': 'https://x.com/RolfyMartinez/status/2117341551739236355'}
 gangs=[(g[0], g[1], (g[2] if len(g)>2 else _url_by.get(g[0], ''))) for g in gangs]
-d=dict(title="Crushing the Serpent Under the Heel",updated="2026-12-10 02:01",narrative=narrative,feed=feed,sections=sections,gangs=gangs,numbers=numbers,links=links)
+
+import sys
+sys.path.insert(0, '/workspace/haiti-update-20261222')
+from items22 import items as _new22
+feed=_new22+feed
+
+# ---- 22 Dec 2026 one-time update (added after the 9 Dec data; older items and lines are kept) ----
+import sys as _sys, os as _os
+_sys.path.insert(0, "/workspace/haiti-update-20261222")
+from items22 import items as _items22
+
+_s22={
+'salvador':[
+"21-22 Dec: the police say the police, the Task Force and Salvadoran soldiers are still operating in Carrefour, and that there is no date for reopening National Route 2 (deputy spokesman Lionel Lazarre, Le Nouvelliste). On 20 Dec residents were still lining up for boats at the Khawly terminal (Euronews).",
+"17-19 Dec: Bukele named the three soldiers killed on 15 Dec (Staff Sergeant Fernando José Cruz Linares and soldiers Yoni Alfredo García García and Julio Cesar Ordoñez Rivas), announced a fund of one million dollars for their families, and said soldiers who wish to return home may do so at once (EFE). El Salvador proposed training 600 Haitian soldiers a year, mainly for a new army shock unit (Le Nouvelliste). The soldiers were buried with honors in El Salvador (Infobae; elsalvador.com, headlines only).",
+"15-16 Dec: the Salvadoran army said three members of its contingent were killed and two wounded in clashes with gangs during an incursion; it gave no place. The Haitian police placed the operation in Carrefour, and local sources cited by Rezo Nòdwès say Fontamara. HaitiLibre calls these the first deaths in combat for the contingent. Rezo Nòdwès counts six Salvadoran soldiers killed in Haiti and four still missing since 18 Oct.",
+"10-11 Dec: Bukele posted in Creole that gangs in Carrefour use civilians as shields, announced new techniques for precision, and wrote \"you can run, but you cannot hide,\" with videos that Haiti Standard and HaitiLibre describe as drone strikes on armed men.",
+],
+'gsf':[
+"21 Dec: the force says more than 300 Bangladeshi military and police personnel arrived to join it, marked by a flag ceremony (force post; Le Nouvelliste). iciHaïti says Bangladesh has committed 1,500 in total. Earlier, several hundred members from Bangladesh and Sri Lanka arrived on 10 Dec (Le Nouvelliste, citing the UN support office).",
+"15-16 Dec: on 15 Dec the force handed responsibility for the Marassa bridge in Tabarre, which it says it had secured since 22 Nov, to the Haitian police. On 16 Dec it offered condolences for the three Salvadoran soldiers, saying they served under Salvadoran national command.",
+"12-14 Dec: a force patrol near Pandou, north of Gros-Morne, returned fire on 12 Dec and two gang members were killed (force post; Le Nouvelliste). On 14 Dec the Kokorat San Ras gang killed at least 13 people at Acul, Gros-Morne; the interim mayor, Hubert Cénéac, calls it retaliation for the forces' offensive (Le Nouvelliste).",
+"17 Dec: OAS Secretary General Albert Ramdin said progress against gangs must go faster if elections are to be held by July, and that decisions on the force's future, whose mandate runs to 30 March, will come around March (Miami Herald).",
+],
+'haitian':[
+"21-22 Dec: police deputy spokesman Lazarre said operations continue in Carrefour, mentioned surprise attacks by gangs that caused losses among the forces, and announced the arrest of a police officer suspected of passing information to gang leaders; there is no date for reopening National Route 2 (Le Nouvelliste). The army says it is operating in the Merger area near Gressier (iciHaïti). On 22 Dec the culture minister said humanitarian corridors are being set up in Carrefour.",
+"17-18 Dec: the police reported 2,770 arrests, 31 large operations and 6,083 patrols from September to November (police press conference, HaitiLibre). Transport operators say they will not return to the southern road until it is declared open and safe (Haitian Times, 21 Dec). Rezo Nòdwès reports two massacres in the Artibonite over the weekend of 19-20 Dec, including at Petite-Rivière-de-Bayonnais, without a toll; not yet confirmed by another outlet that we found. On 21 Dec Kokorat San Ras hijacked a bus at Ti-Bwadòm, Gros-Morne, and kidnapped its 28 passengers and two crew, according to the bus company (Le Quotidien 509); the mayor confirmed a killing the same day but said he could not confirm the kidnapping.",
+"11-14 Dec: the police said they recovered the Omega police station in Carrefour on 11 Dec (Le Nouvelliste). The police and government say forces from Carrefour and from Gressier met on 11 Dec and that the forces can now travel National Route 2 from Port-au-Prince to Gressier, sometimes under fire. The government confirmed forces are at the Thor oil terminal. The Gressier mayor says gunmen remain in the hills.",
+"10-11 Dec: a government source said the forces were clearing barricades in Carrefour and would build a base in the heart of the city, with no casualties among the forces (Le Nouvelliste). The government said on 11 Dec that operations will continue in Carrefour and all areas affected by violence.",
+],
+'us':[
+"20 Dec: the U.S. Embassy said the Senate confirmed Austin Holmes as ambassador to Haiti (Le Nouvelliste). At his 19 Nov hearing he listed dismantling the gangs and holding accountable those who arm them among his goals.",
+"15-16 Dec: the UN Security Council sanctions committee met on 15 Dec with no new names added; only nine people and two entities are listed (UN News). Jake Johnston (CEPR) says the United States has opposed adding economic actors and Russia politicians.",
+"14-15 Dec: Intelligence Online reported that U.S. Army Green Berets are quietly helping the Salvadoran contingents with signals intelligence, as relayed by Rezo Nòdwès and Johnston; we could not open the original article. Le Nouvelliste quoted Rubio on 9 Dec saying real progress had been made and that captured areas must be consolidated.",
+],
+'contractors':[
+"22 Dec: nothing new from Vectus itself. Checked 22 Dec: Erik Prince (@realErikDPrince) posted nothing on Haiti since 9 Dec; we found no new post from @VectusGlobal; vectusglobal.com does not mention Haiti. No comment from Vectus on the UN figures for Carrefour was found.",
+"13-17 Dec: Al Jazeera, the AP and the Miami Herald continue to name Vectus Global or private military contractors using explosive drones among the forces in the Carrefour operations. Jake Johnston wrote on 16 Dec that the operations in Carrefour are led by the Task Force, not El Salvador. The mayor of Gros-Morne said only the Task Force is authorized to use drones (Le Nouvelliste).",
+],
+}
+for _k,_v in _s22.items():
+    sections[_k]=_v+sections[_k]
+
+_g22={
+'Krisla':("22 Dec: the culture minister said humanitarian corridors are being set up in Carrefour so civilians can leave, and the police say operations there continue (Le Nouvelliste). MSF says residents are trapped because road and sea routes are blocked. On 11 Dec the police said they recovered the Omega police station, and Le Nouvelliste wrote that Krisla's strongholds had not yet given way. The UN says 297 people were killed in Carrefour from 2 to 10 Dec. ","https://lenouvelliste.com/en/article/275150/humanitarian-corridors-being-established-in-carrefour-to-facilitate-the-evacuation-of-civilians-informs-emmanuel-menard"),
+'Gran Grif, Kokorat San Ras and Canaan':("14 Dec: Kokorat San Ras killed at least 13 people at Acul, Gros-Morne; the interim mayor calls it retaliation for the forces' offensive (Le Nouvelliste). On 12 Dec two gang members were killed in a clash with a Gang Suppression Force patrol near Pandou. ","https://lenouvelliste.com/en/article/274940/artibonite-at-least-13-dead-in-an-attack-by-the-kokorat-san-ras-gang"),
+}
+_g4=[]
+for _g in gangs:
+    if _g[0] in _g22:
+        _t,_u=_g22[_g[0]]
+        _g=(_g[0],_t+_g[1],_u)
+    _g4.append(_g)
+gangs=_g4
+
+numbers=[
+('People killed and injured in Carrefour, 2-10 Dec','297 killed and 150 injured (BINUH human rights service, 15 Dec); the UN says the real number is likely higher; it does not say how many were civilians or gang members'),
+('People displaced in Carrefour and Port-au-Prince since 30 Nov','about 2,586 as of 10 Dec (IOM, via OCHA); nearly 17,000 on 13 Dec; more than 30,000 on 16 Dec (UN News); more than 30,421 as of 18 Dec (IOM, via Le Nouvelliste)'),
+('People from Carrefour counted and helped by the National Migration Office, 6-14 Dec','10,785, in 2,696 households (government briefing, 14 Dec)'),
+('Salvadoran soldiers killed in Haiti','3 killed and 2 wounded on 15 Dec (Salvadoran army); 6 killed in total, with 4 missing since 18 Oct (Rezo Nòdwès)'),
+('Fund announced by Bukele for the families of the three soldiers killed on 15 Dec','1 million dollars; 200,000 dollars to each family immediately (Bukele, 17 Dec)'),
+('Schools closed in Carrefour, 14 Dec','about 90 percent, leaving more than 127,000 children without classes (education cluster, via UN News)'),
+('Arrests reported by the Haitian police, September to November 2026','2,770; 31 large operations and 6,083 patrols (police press conference, 17 Dec)'),
+('People killed in the Kokorat San Ras attack at Acul, Gros-Morne, 14 Dec','at least 13 (Le Nouvelliste)'),
+('Bangladeshi personnel arrived for the Gang Suppression Force, 21 Dec','more than 300; Bangladesh committed 1,500 in total (the force; iciHaïti)'),
+('EU emergency aid for Carrefour, 22 Dec','900,000 euros (EU release, via Le Nouvelliste)'),
+]+numbers
+
+_nl22={
+'X accounts':[
+['@FUERZARMADASV, three soldiers killed, 15 Dec','https://x.com/FUERZARMADASV/status/2132967582139351232'],
+['@GSForceHaiti, Bangladeshi personnel arrive, 21 Dec','https://x.com/GSForceHaiti/status/2135091932938534958'],
+['@GSForceHaiti, Marassa bridge handed to the police','https://x.com/GSForceHaiti/status/2132995068806005091'],
+['@GSForceHaiti, Pandou patrol, 12 Dec','https://x.com/GSForceHaiti/status/2132238570572394897'],
+['@nayibbukele, \"you can run, but you cannot hide\", 10 Dec','https://x.com/nayibbukele/status/2131000871798624733'],
+['@nayibbukele, 11 Dec','https://x.com/nayibbukele/status/2131500021111554073'],
+['@JakobJohnston, who leads the Carrefour operations','https://x.com/JakobJohnston/status/2133306309827322201'],
+['@JakobJohnston, Da Rin and Le Cour on protecting civilians','https://x.com/JakobJohnston/status/2132496190704861294'],
+],
+'Haitian press':[
+['Le Nouvelliste, humanitarian corridors in Carrefour, 22 Dec','https://lenouvelliste.com/en/article/275150/humanitarian-corridors-being-established-in-carrefour-to-facilitate-the-evacuation-of-civilians-informs-emmanuel-menard'],
+['Le Nouvelliste, police recover the Carrefour station, 11 Dec','https://lenouvelliste.com/en/article/274864/carrefour-pnh-recovers-its-police-station'],
+['Le Nouvelliste, nearly 300 killed, UN, 15 Dec','https://lenouvelliste.com/en/article/274944/carrefour-nearly-300-people-killed-and-over-16000-displaced-according-to-the-un'],
+['Le Nouvelliste, Gros-Morne attack, 14 Dec','https://lenouvelliste.com/en/article/274940/artibonite-at-least-13-dead-in-an-attack-by-the-kokorat-san-ras-gang'],
+['Le Nouvelliste, police spokesman on Carrefour, 21 Dec','https://lenouvelliste.com/en/article/275123/a-policeman-sharing-information-with-criminal-groups-apprehended-by-the-pnh'],
+['HaitiLibre, government transport and assistance, 21 Dec','https://www.haitilibre.com/article-49165-haiti-carrefour-le-gouvernement-augmente-encore-le-dispositif-de-transport-et-d-assistance-aux-populations.html'],
+['HaitiLibre, police operations report, 18 Dec','https://www.haitilibre.com/article-49140-haiti-flash-bilan-des-operations-de-la-pnh-video.html'],
+['iciHaïti, army operations at Merger, 21 Dec','https://www.icihaiti.com/article-49166-icihaiti-securite-les-fad-h-en-operations-dans-la-zone-de-merger.html'],
+['Rezo Nòdwès, three more Salvadoran soldiers killed, 15 Dec','https://rezonodwes.com/2026/12/haiti-trois-nouveaux-soldats-salvadoriens-tues-dans-des-affrontements-avec-les-gangs-le-bilan-porte-a-six-morts-et-quatre-disparus/'],
+['The Haitian Times (AP), police tout gains, 18 Dec','https://haitiantimes.com/2026/12/18/haiti-police-tout-gains-against-gangs/'],
+],
+'Salvadoran and Dominican press':[
+['EFE, Bukele and the fund for the families, 17 Dec','https://efe.com/mundo/2026-12-17/bukele-el-salvador-militares-muertos-haiti/'],
+['Haiti Standard, three Salvadoran soldiers killed, 15 Dec','https://haitistandard.com/port-au-prince-3-soldats-salvadoriens-tues-et-2-autres-blesses-confirme-larmee-salvadorienne/'],
+],
+'Other':[
+['Al Jazeera, UN rights chief on the death toll, 15 Dec','https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive'],
+['UN News (French), more than 30,000 displaced, 16 Dec','https://news.un.org/fr/story/2026/12/1160024'],
+['OCHA flash update no. 1, 10 Dec','https://www.unocha.org/publications/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-flash-update-ndeg-1-au-10-decembre-2026'],
+['MSF, Carrefour residents face isolation and violence','https://www.doctorswithoutborders.org/latest/haiti-carrefour-residents-face-isolation-and-violence'],
+['Miami Herald, OAS leader on progress and elections, 17 Dec','https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318607559.html'],
+['Miami Herald, gang crackdown and lasting services, 18 Dec','https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318629060.html'],
+['Vectus Global website, checked 22 Dec','https://vectusglobal.com/'],
+],
+}
+_l4=[]
+for _g,_ls in links:
+    _l4.append((_g,_nl22.get(_g,[])+_ls))
+links=_l4
+
+narrative=[
+"The fight to crush the gangs in Carrefour, the commune at the southern gateway of Port-au-Prince, went on through December, and its cost to residents became clearer. On 15 Dec the human rights service of the UN office in Haiti (BINUH) said 297 people were killed and 150 injured in Carrefour between 2 and 10 Dec, and that the real number is likely higher. UN rights chief Volker Türk said the toll raises questions about how the operations were conducted and called for an investigation. The UN does not say how many of the dead were civilians or gang members, and the Haitian rights advocate Josué Renaud called the count incomplete for that reason.",
+"Many residents fled. The UN counted more than 30,000 people displaced in Carrefour and Port-au-Prince since 30 Nov, and the IOM counted more than 30,421 as of 18 Dec. Many left by boat from the Khawly terminal. On 22 Dec NAGO News reported residents saying gangs had hit back over the weekend, beating people who tried to leave, while the police said on 21 Dec that the forces are still operating there. The Haitian human rights platform POHDH called on 22 Dec for operations planned with the safety of civilians at the center. Doctors Without Borders (MSF) says residents and its own staff are trapped because roads and sea routes are blocked, and that hospitals in Carrefour are closed except one without surgery. On 22 Dec the culture minister said humanitarian corridors are being set up so civilians can leave, and the European Union announced 900,000 euros in emergency aid.",
+"The forces made some gains. The police said they recovered the Carrefour police station on 11 Dec, and a government source said the forces can now travel National Route 2 from Port-au-Prince to Gressier, sometimes under fire. On 21 Dec the police said operations continue but gave no date for reopening that road, and transport operators say they will not return until it is declared safe. On 15 Dec the Salvadoran army said three of its soldiers were killed and two wounded in clashes with gangs, the contingent's first deaths in combat; the police placed the operation in Carrefour. Bukele named the three and set up a fund of one million dollars for their families.",
+"On the contractors, there is still nothing new from Vectus itself. As of 22 Dec, Erik Prince and the company posted nothing on Haiti, and the company website does not mention Haiti. Al Jazeera, the AP and the Miami Herald continue to name Vectus Global or private contractors using explosive drones among the forces in Carrefour. Jake Johnston of CEPR wrote that the Carrefour operations are led by the Task Force, not El Salvador.",
+"Elsewhere, the Kokorat San Ras gang killed at least 13 people at Gros-Morne on 14 Dec, which the interim mayor calls retaliation for the forces' offensive, and Rezo Nòdwès reports two more massacres in the Artibonite over the weekend of 19-20 Dec. The Gang Suppression Force received more than 300 Bangladeshi personnel on 21 Dec. On 17 Dec the OAS secretary general said progress against gangs must go faster if elections are to be held by July 2027. The four Salvadoran airmen missing since 18 Oct have still not been found.",
+]
+
+d=dict(title="Crushing the Serpent Under the Heel",updated="2026-12-23 01:34",narrative=narrative,feed=feed,sections=sections,gangs=gangs,numbers=numbers,links=links)
 json.dump(d,open("haiti/data.json","w"),ensure_ascii=False,indent=1)
