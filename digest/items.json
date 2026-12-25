@@ -18175,6 +18175,72 @@
           "url": "https://x.com/cold_cyber_/status/2133832294272303115"
         }
       ]
+    },
+    {
+      "id": "2026-12-25-marc-andreessen-1",
+      "edition": "2026-12-25",
+      "section": "marc-andreessen",
+      "headline": "Andreessen speaks at the Federal Reserve conference on productivity and jobs in San Francisco",
+      "lead": "On 16 November 2026, Marc Andreessen took part in the closing fireside chat of the Federal Reserve's Productivity and Jobs Task Force Conference at the Federal Reserve Bank of San Francisco, with former commerce secretary Gina Raimondo and Fed chair Kevin Warsh as moderator.",
+      "text": "On 16 November 2026, Marc Andreessen took part in the closing fireside chat of the Federal Reserve's Productivity and Jobs Task Force Conference at the Federal Reserve Bank of San Francisco. The agenda lists the session, \"Where Do We Go from Here?\", from 11:45 AM to 12:15 PM Pacific time (2:45 PM to 3:15 PM Eastern time), with Fed chair Kevin Warsh as moderator and Andreessen and former commerce secretary Gina Raimondo as participants. The 14 November edition of this page reported that the session was planned, with the date then unconfirmed. Andreessen co-leads the task force. Axios and Yahoo Finance reported on 17 November that he said: \"My line has been both utopians and the doomers are going to be disappointed, specifically disappointed by the scope and magnitude of the real-world impact, and specifically the economic impact.\" He divided the economy into fast-changing sectors, such as technology and media, and slow-changing sectors, such as health care, education and housing, which he said \"are not legally allowed to have rapid change.\" He said this could mean that AI does not destroy jobs, but also that \"productivity growth just simply may not grow very much.\" Yahoo Finance published the full video of the session. The Washington Post reported on 26 November that Andreessen said he will use his task force role to argue that regulation is blocking progress in health care, education and housing. This was his first public speaking appearance found since the a16z Show episode of 22 October.",
+      "sources": [
+        {
+          "name": "San Francisco Fed, conference agenda, 16 Nov 2026",
+          "url": "https://www.frbsf.org/news-and-media/events/2026/11/productivity-and-jobs-task-force-conference/"
+        },
+        {
+          "name": "Axios, 17 Nov 2026",
+          "url": "https://www.axios.com/2026/11/17/ai-fed-economic-growth-andreessen"
+        },
+        {
+          "name": "Yahoo Finance, Nick Lichtenberg, 17 Nov 2026",
+          "url": "https://finance.yahoo.com/technology/ai/articles/both-utopians-doomers-going-disappointed-182606425.html"
+        },
+        {
+          "name": "YouTube, Yahoo Finance, full session",
+          "url": "https://www.youtube.com/watch?v=7WWndQdjG90"
+        },
+        {
+          "name": "YouTube, Federal Reserve Bank of San Francisco, conference video",
+          "url": "https://www.youtube.com/watch?v=snJpnaIZMLo"
+        },
+        {
+          "name": "The Washington Post, Steve Thompson, 26 Nov 2026",
+          "url": "https://www.washingtonpost.com/business/2026/11/26/billionaire-marc-andreessen-takes-case-against-red-tape-federal-reserve/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-marc-andreessen-2",
+      "edition": "2026-12-25",
+      "section": "marc-andreessen",
+      "headline": "Andreessen posts an original recommendation of a Rob Lowe documentary on X",
+      "lead": "On 25 November 2026 at 8:51 PM Eastern time, Marc Andreessen wrote on X: \"It's impossible to spend two hours having more fun than watching Netflix's new Rob Lowe doc. 10/10\".",
+      "text": "On 25 November 2026 at 8:51 PM Eastern time, Marc Andreessen wrote on X: \"It's impossible to spend two hours having more fun than watching Netflix's new Rob Lowe doc. 10/10\", with a link to a Netflix Instagram video about the documentary \"Rob Lowe: The Outsider\". It was his first original X post found since his 26 October essay post. X showed about 274,000 views on 25 December. His other X activity between 27 October and 25 November consisted of reposts, apart from a quote post on 11 November in which he added only an emoji to a post by Adam Neumann.",
+      "sources": [
+        {
+          "name": "X, @pmarca, 25 Nov 2026",
+          "url": "https://x.com/pmarca/status/2125769316427784671"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-marc-andreessen-3",
+      "edition": "2026-12-25",
+      "section": "marc-andreessen",
+      "headline": "Andreessen warns founders on X about criminals impersonating a16z partners to spread malware",
+      "lead": "On 23 December 2026 at 6:31 PM Eastern time, Marc Andreessen posted a warning on X that \"a criminal actor is impersonating a16z partners to book meetings with you.\"",
+      "text": "On 23 December 2026 at 6:31 PM Eastern time, Marc Andreessen posted a warning on X to founders. He wrote that a criminal actor is impersonating a16z partners and booking meetings through founders' own Cal.com, Calendly or Google Calendar pages, adding a DocSend link \"about how we work with founders.\" He wrote that the link leads to a page asking the founder to paste a command into Terminal, and that the command installs malware that steals logins and files. He added: \"a16z will never ask you to run commands on your computer,\" and asked anyone who had already run the command to email cyber@a16z.com. X showed about 203,000 views on 25 December, and Dealroom covered the warning on 24 December. It is his most recent original X post. His total X post count on 25 December was 15,592. From 27 October to 25 December he made 77 posts, of which 74 were reposts, about 1.3 posts a day, compared with about 25 a day before July. In the 30 days to 25 December he made 21 posts, about 0.7 a day.",
+      "sources": [
+        {
+          "name": "X, @pmarca, 23 Dec 2026",
+          "url": "https://x.com/pmarca/status/2135880973057396906"
+        },
+        {
+          "name": "Dealroom News, 24 Dec 2026",
+          "url": "https://dealroom.co/news/184767-andreessen-warns-founders-of-a16z-malware-scam-via-calendar-bookings/"
+        }
+      ]
     }
   ]
 }
