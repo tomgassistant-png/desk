@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-25",
  "key_numbers": [
   {
    "label": "Estimated wild horses and burros on BLM land",
@@ -34,7 +34,7 @@
    "as_of": "2026-05",
    "source_name": "BLM Program Data",
    "source_url": "https://www.blm.gov/programs/wild-horse-and-burro/about-the-program/program-data",
-   "note": "The monthly facility report PDF linked on that page was not opened. NYT (Aug 20) says holding costs about $100 million a year.",
+   "note": "The monthly facility report PDF linked on that page was not opened. NYT (Aug 20) says holding costs about $100 million a year. Re-checked Dec 25: the program data page still links the May 2026 monthly facility report.",
    "topic": "horses"
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "label": "Fall 2026 gathers in this file",
-   "value": "Red Desert WY 1,035 gathered Oct 15-27, 1,018 shipped, 17 deaths (ended); North Complex NV 323 (ended Oct 22); Sulphur UT 259 gathered, 257 shipped per gather page (BLM release says 257 gathered); Sand Wash CO about 301 (ended Sept 25); Riddle OR 140 gathered, 139 shipped (ended Oct 21); Swasey UT 124 gathered, 122 shipped, 2 deaths (Nov 3-8, ended); Cedar Mountain UT 187 gathered and shipped, no deaths, as of Nov 14 (began Nov 10; about 500 planned); Pryor MT bait trap 36 gathered, 8 released, none shipped as of Nov 12 (status box; daily reports add to 38); Antelope Complex NV began Nov 14, up to 1,400 to be removed, no totals posted yet; next: Muddy Creek UT (Dec 1-10, 245 planned) and Clan Alpine NV (Dec 1-20, 600 planned)",
-   "as_of": "2026-11-14",
+   "value": "Pryor MT bait trap Phase 1 ended Nov 15: 41 gathered, 35 shipped, 6 released, 0 deaths; Cedar Mountain UT ended Nov 24: 317 gathered, 314 shipped, 1 mare released, 2 deaths; Antelope Complex NV ended Nov 29: 1,405 gathered, 1,375 shipped, 0 released, 30 deaths; Muddy Creek UT ended Dec 8: 207 gathered, 205 shipped, 0 released, 2 deaths; Clan Alpine NV Dec 13-20: 658 gathered, 588 shipped, 55 mares treated with fertility control, 59 released, 11 deaths; earlier and unchanged: Red Desert WY 1,035 gathered Oct 15-27, 1,018 shipped, 17 deaths; North Complex NV 323; Sulphur UT 259 gathered, 257 shipped per gather page; Sand Wash CO about 301; Riddle OR 140 gathered, 139 shipped; Swasey UT 124 gathered, 122 shipped, 2 deaths. Next on the schedule (January 2027): Seaman HA and White River HA NV (Jan 4-14, 250 planned), East Pershing Complex NV (Jan 5-Feb 15, 1,000), Slate Range HA CA burros (Jan 12-19, 280), Lake Pleasant AZ burros (Jan 15-Feb 28, 1,500), Eagle Complex NV (Jan 15-Feb 28, 1,500)",
+   "as_of": "2026-12-25",
    "source_name": "BLM gather pages, news releases and FY2027 gather schedule",
    "source_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-fertility-control-operations/schedule",
-   "note": "Re-read Nov 15. Swasey: BLM's Nov 2 release estimated about 247 horses against an AML of 60-100; 1 sudden death (a 2-year-old stallion hit a trap panel) and 1 mare euthanized for an abscess. Cedar Mountain: AML 190-390, estimate 660; BLM's release is dated Nov 9 and says operations were beginning, while the gather page says they began Nov 10; horses go to Sutherland and Axtell corrals. Antelope Complex (Antelope, Antelope Valley, Goshute and Spruce-Pequop HMAs; horses go to Palomino Valley): conflicts between BLM sources. The schedule lists a Nov 13 start, AML 428-788, an estimate of 5,062 on March 1 and 6,074 at gather start; the gather page and BLM's Nov 14 release give a Nov 14 start, AML 437-789 and 'nearly 4,362' horses in and near the complex. Pryor: the status box (36 gathered) does not match the sum of its own daily reports (38). Sulphur: the gather page shows 259 gathered and 257 shipped; BLM's Oct 26 release says 257 gathered. Red Desert: status unchanged since Oct 29 (372 stallions, 435 mares, 228 foals; 1 sudden death, 16 euthanized for pre-existing conditions). The schedule still lists Cedar Mountain and Swasey together (640 planned, Nov 1-25), although they ran as separate operations.",
+   "note": "Re-read Dec 25. Pryor: the gather page says Phase 1 ended Nov 15 with 35 removed (22 female, 13 male, including six foals) and that Phase 2 will come later; the earlier conflict between the status box (36) and the daily reports (38) is superseded by the final totals. Cedar Mountain: the 2 deaths are a 25-year-old stallion euthanized Nov 16 for a deformed front foot and a 4-month-old filly found dead Nov 20 of unknown cause; BLM had planned to remove about 500. Antelope Complex: 30 deaths, 2 sudden and 28 euthanized for pre-existing conditions; the schedule had listed up to 1,400 removals. Muddy Creek: BLM planned to gather about 245 and release up to 14, but released none; both deaths were sudden (a 6-month-old colt and a 6-year-old mare with fractured legs). Clan Alpine conflicts: BLM's Dec 21 release says the gather brought '599 excess wild horses' out, while the gather page shows 588 shipped; the daily-report heading says the gather concluded Dec 21, while the status box and BLM's release say Dec 20. The release places the HMA about 75 miles east of Fallon; the gather page says about 60 miles. The schedule listed a Dec 1-20 window, but the gather ran Dec 13-20. Red Desert: status still dated Oct 29. The schedule still lists Cedar Mountain and Swasey together.",
    "topic": "horses"
   },
   {
@@ -120,20 +120,20 @@
   },
   {
    "label": "Colorado River reservoirs",
-   "value": "Lake Powell 27% full; Lake Mead 27% full",
-   "as_of": "2026-11-08",
+   "value": "Lake Powell 28% full; Lake Mead 27% full",
+   "as_of": "2026-12-13",
    "source_name": "Bureau of Reclamation weekly update",
    "source_url": "https://www.usbr.gov/lc/region/g4000/weekly.pdf",
-   "note": "Powell 3,538.84 ft (up 6.42 ft in a week), Mead 1,039.66 ft (up 0.73 ft). Total system storage 19,925 thousand acre-feet (34%) vs 21,862 (37%) a year ago. Powell's water year 2027 unregulated inflow forecast (as of Nov 3): 10,010 thousand acre-feet (104% of normal), up from a previous forecast the report gives as 7,800 (81%). Conflict: this file's Oct 25 entry, from the Oct 25 report, gave a preliminary forecast of 3,719 thousand acre-feet (39%); the Nov 8 report does not mention that figure. Early-season precipitation is far above normal (Upper Basin 220%), and Reclamation warns these values swing week to week this early.",
+   "note": "Powell 3,541.87 ft (up 0.16 ft in a week), Mead 1,041.82 ft (up 0.26 ft). Total system storage 20,288 thousand acre-feet (35%) vs 21,953 (38%) a year ago. Powell's water year 2027 unregulated inflow forecast (as of Dec 1): 11,414 thousand acre-feet (119% of normal), up from 10,010 (104%). Upper Basin water-year precipitation to date 158% of normal, snowpack 94% of normal. The Dec 13 report is the latest weekly update posted when checked on Dec 25. Earlier conflict on the first water year 2027 forecast (39% vs 81%) remains as recorded in November.",
    "topic": "water-and-range"
   },
   {
    "label": "BLM land burned by wildfire in 2026",
-   "value": "about 3.41 million acres",
-   "as_of": "2026-11-13",
+   "value": "about 3.38 million acres",
+   "as_of": "2026-12-22",
    "source_name": "National Interagency Fire Center, year-to-date report by state and agency",
    "source_url": "https://gacc.nifc.gov/sacc/predictive/intelligence/NationalYTDbyStateandAgency.pdf",
-   "note": "Sum of BLM wildland acres in the report for Nov 13 (run Nov 14); Oregon alone 1.91 million. Nationwide, all agencies: 9,489,095 wildland acres. NIFC counts acres by the agency that protects the land, so this is not exactly BLM-owned land. Previous refresh (Oct 30 report): about 3.39 million.",
+   "note": "Sum of BLM wildland acres in the report for Dec 22 (run Dec 23); Oregon alone 1.91 million. Nationwide, all agencies: 9,628,155 wildland acres in 79,036 fires. NIFC counts acres by the agency that protects the land, so this is not exactly BLM-owned land. Previous refresh (Nov 13 report): about 3.41 million. The total is slightly lower than in November, which suggests revised figures in the year-to-date report.",
    "topic": "water-and-range"
   }
  ],
@@ -154,9 +154,9 @@
    "nonprofit_check_url": "https://projects.propublica.org/nonprofits/organizations/61484961",
    "financials": "ProPublica, FY2023: revenue $3,090,806; expenses $2,536,916; assets $1,835,214 (latest year posted; data lags).",
    "latest": {
-    "date": "2026-11-05",
-    "text": "Says its 31-year-old Kiger stallion Spirit is standing again and in rehabilitation after weeks of trouble getting up; on Nov 9 it named Olympic skier Lila Lapanja an ambassador.",
-    "url": "https://returntofreedom.org/spirit-update-positive-news-as-spirit-starts-rehab/"
+    "date": "2026-12-22",
+    "text": "Year-end letter: four Onaqui mares reunited at the sanctuary after three years apart; a board member will match up to $30,000 for hay. On Dec 22 it also reported the Clan Alpine roundup ended with 658 captured and 11 put down.",
+    "url": "https://returntofreedom.org/onaqui-mares-reunited-30000-match/"
    },
    "campaigns": [
     "Stop BLM sales that feed slaughter (SAFE Act, H.R. 1661)",
@@ -205,9 +205,9 @@
    "nonprofit_check_url": "https://projects.propublica.org/nonprofits/organizations/845158782",
    "financials": "ProPublica, FY2023: revenue $279,278; expenses $253,164; assets $129,844 (ruled tax-exempt 2021).",
    "latest": {
-    "date": "2026-11-14",
-    "text": "A Bluesky account naming the sanctuary in its profile says donors saved 4 mustangs and 2 burros plus one more burro. The sanctuary's site links only its X account (@WildCorp), so the Bluesky account is not confirmed as official.",
-    "url": "https://bsky.app/profile/swmsc.bsky.social/post/3n2ccbgrg6k2b"
+    "date": "2026-12-23",
+    "text": "A Bluesky account whose profile names the sanctuary says 10 former BLM mares are now in a new permanent home after the original offer fell through. The sanctuary's site links only its X account (@WildCorp), so the Bluesky account is not confirmed as official.",
+    "url": "https://bsky.app/profile/swmsc.bsky.social/post/3n5eewd4xtc2g"
    },
    "campaigns": [
     "Rescue and placement of mares (per its X feed)"
@@ -243,9 +243,9 @@
    "website": null,
    "nonprofit_check_url": null,
    "latest": {
-    "date": "2026-11-10",
-    "text": "Still not matched to a verified organization. Red Desert news this period: the Rock Springs plan amendments BLM promised by October are not yet final (WyoFile).",
-    "url": "https://wyofile.com/trump-administration-wants-to-trim-blm-process-behind-rock-springs-resource-management-plan/"
+    "date": "2026-12-07",
+    "text": "Still not matched to a verified organization. Red Desert news this period: BLM Wyoming says the Rock Springs plan amendments are still under internal review, with a draft hoped for in early 2027 (WyoFile, Dec 7).",
+    "url": "https://wyofile.com/wyoming-blm-pushes-already-delayed-rock-springs-land-use-plan-update-into-2027/"
    },
    "campaigns": [
     "No campaign page of this name found"
@@ -282,9 +282,9 @@
    "nonprofit_check_url": "https://projects.propublica.org/nonprofits/organizations/810541893",
    "financials": "ProPublica (American Prairie Foundation), FY2023: revenue $25,022,771; expenses $11,562,813; assets $171,484,657.",
    "latest": {
-    "date": "2026-11-02",
-    "text": "Montana filed its opening Ninth Circuit brief (appeal 26-6528) asking the court to reverse the injunction that keeps American Prairie's bison on three Phillips County allotments. American Prairie's own feed has no newer post than Sept 4.",
-    "url": "https://news.mt.gov/Governors-Office/Governor-Gianforte-Asks-Ninth-Circuit-to-Reverse-Injunction-Allowing-American-Prairie-Bison-on-Federal-Grazing-Allotments"
+    "date": "2026-12-21",
+    "text": "Montana's Land Board unanimously denied American Prairie's request to graze bison on a state section in Phillips County, the same day BLM's final grazing rule limiting permits to 'production-oriented' livestock was published. The Ninth Circuit appeal over the federal allotments is set for oral argument in May 2027, according to Daily Montanan and Earthjustice. Larry McEvoy is interim CEO while Alison Fox steps down at year's end.",
+    "url": "https://montanafreepress.org/2026/12/21/new-federal-grazing-rule-targets-bison-on-american-prairie-and-beyond/"
    },
    "campaigns": [
     "Bison grazing permit case: D. Mont. 4:26-cv-00282",
@@ -549,7 +549,7 @@
   },
   {
    "id": "kiger-mesteno",
-   "name": "Kiger Mesteño Association",
+   "name": "Kiger Meste\u00f1o Association",
    "type": "Breed registry (Kiger mustangs)",
    "states": [
     "OR"
@@ -682,9 +682,9 @@
    "nonprofit_check_url": "https://projects.propublica.org/nonprofits/organizations/452507000",
    "financials": "ProPublica, FY2023: revenue $238,739; expenses $211,135; assets $127,020.",
    "latest": {
-    "date": "2026-11-12",
-    "text": "Daily posts on the Swasey and Cedar Mountain gathers; on Nov 4 it asked for a congressional oversight hearing before BLM rewrites the wild horse rules.",
-    "url": "https://wildhorseeducation.org/2026/11/12/cedar-roundup-update-the-other-part-of-cedar-swasey/"
+    "date": "2026-12-23",
+    "text": "Sued on Nov 17 over BLM's Jackson Mountains plan allowing permanent sterilization; joined the Nov 24 Clan Alpine lawsuit; on Dec 23 disputed BLM's count of fertility treatments at Clan Alpine.",
+    "url": "https://wildhorseeducation.org/2026/12/23/clan-alpine-the-final-roundup-of-2026-ends/"
    },
    "key_people": [
     "Laura Leigh (author of its posts)"
@@ -889,9 +889,9 @@
    "nonprofit_check_url": "https://projects.propublica.org/nonprofits/organizations/943202140",
    "financials": "ProPublica, FY2023: revenue $1,705,061; expenses $1,557,029; assets $764,278.",
    "latest": {
-    "date": "2026-11-10",
-    "text": "With PEER and WildEarth Guardians, opposes the Forest Service's proposed grazing rule.",
-    "url": "https://westernwatersheds.org/2026/11/forest-services-proposed-regulations-entrench-livestock-industry-on-public-lands/"
+    "date": "2026-12-08",
+    "text": "With WildEarth Guardians, Advocates for the West and Wilderness Watch, sued the Forest Service over nine grazing permits issued without new environmental review.",
+    "url": "https://dailymontanan.com/2026/12/08/conservation-groups-sue-forest-service-over-grazing-plots/"
    },
    "places": [
     {
@@ -1008,9 +1008,9 @@
    "website": "https://www.blm.gov/programs/wild-horse-and-burro",
    "nonprofit_check_url": null,
    "latest": {
-    "date": "2026-10-23",
-    "text": "Red Desert Complex totals as of Oct 23: 666 gathered, 508 shipped, 11 deaths.",
-    "url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-removals/wyoming/2026-red-desert-complex"
+    "date": "2026-12-21",
+    "text": "Clan Alpine gather (Dec 13-20): 658 gathered, 588 shipped, 59 released, 11 deaths, per the gather page; BLM's Dec 21 release says 599 excess horses were brought out.",
+    "url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-removals/carson-city-do/2026-clan"
    },
    "places": [
     {
@@ -1162,7 +1162,7 @@
     "FWS 'take' directive of Sept 14"
    ],
    "key_people": [
-    "Kierán Suckling (executive director per search result; listed on the board page I opened)"
+    "Kier\u00e1n Suckling (executive director per search result; listed on the board page I opened)"
    ],
    "places": [
     {
@@ -1495,9 +1495,9 @@
    "nonprofit_check_url": "https://projects.propublica.org/nonprofits/organizations/43706385",
    "financials": "ProPublica (Theodore Roosevelt Conservation Partnership), FY2023: revenue $9,182,480; expenses $9,244,173; assets $8,522,479 (latest year posted; data lags).",
    "latest": {
-    "date": "2026-10-22",
-    "text": "Reports that BLM is seeking nominations for projects to open landlocked public land (Dingell Act lands of at least 640 contiguous acres).",
-    "url": "https://www.trcp.org/2026/10/22/blm-seeks-projects-to-open-landlocked-public-land/"
+    "date": "2026-12-18",
+    "text": "Welcomed final passage of the 2026 farm bill, citing support for habitat on working lands and national forests.",
+    "url": "https://www.trcp.org/2026/12/18/hunters-and-anglers-celebrate-final-passage-of-the-first-farm-bill-since-2018/"
    },
    "latest_note": "TRCP cites a 2018 TRCP/onX count of 9.52 million landlocked acres in 13 western states. A TRCP Oct 23 article on the permitting bill was not opened.",
    "campaigns": [
@@ -3221,6 +3221,454 @@
    "source_name": "WyoFile",
    "source_url": "https://wyofile.com/wyoming-water-district-sues-landowners-to-condemn-private-property-for-alkali-dam-and-reservoir-project/",
    "related": []
+  },
+  {
+   "date": "2026-11-15",
+   "topic": "horses",
+   "kind": "official",
+   "text": "BLM's Billings Field Office ended Phase 1 of the Pryor Mountains Wild Horse Range bait-trap gather on Nov 15. Final totals: 41 horses gathered, 35 shipped to the Rock Springs, Wyoming, holding facility (22 female, 13 male, including six foals) and 6 released, with no injuries or deaths. BLM says it will carry out Phase 2 later to move toward the AML of 107-120 adult horses.",
+   "source_name": "BLM 2026 Pryor Mountains gather page",
+   "source_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-removals/montana-dakotas/2026-pryor",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "topic": "horses",
+   "kind": "advocacy claim",
+   "text": "Wild Horse Education, with Laura Leigh and Tammi Adams, sued BLM on Nov 17 in federal court in Reno to set aside the Jackson Mountains (Nevada) Herd Management Area Plan. The plan allows permanent sterilization of mares, including blocking the oviducts with medical glue or laser scarring, and castration of stallions, aiming to keep about a third of the herd non-reproducing at the low AML of 130. WHE says BLM treated two separate herds as one and did not assess genetic risks.",
+   "source_name": "Wild Horse Education",
+   "source_url": "https://wildhorseeducation.org/2026/11/18/whe-sues-blm-over-plan-authorizing-permanent-sterilization-in-nevada/",
+   "related": [
+    "whe"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "topic": "horses",
+   "kind": "official",
+   "text": "BLM's Cedar Mountain gather in Tooele County, Utah, ended Nov 24 with 317 horses gathered, 314 shipped and 1 mare released, and 2 deaths: a 25-year-old stallion euthanized Nov 16 for a deformed front foot, and a 4-month-old filly found dead Nov 20 of unknown cause. BLM had planned to remove about 500.",
+   "source_name": "BLM Cedar Mountain gather page",
+   "source_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-removals/utah-west-desert-do-salt-lake-fo",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "topic": "horses",
+   "kind": "advocacy claim",
+   "text": "Montgomery Creek Preserve, Rewilding America Now and Wild Horse Education sued BLM in federal court in Nevada on Nov 24 and asked for a temporary restraining order against the Clan Alpine helicopter gather, then scheduled to start Dec 4. They say BLM relied on a 2023 environmental assessment and outdated counts, and that a September Carson City District notice allowing impoundment of 'unauthorized livestock' across 5.3 million acres could let protected horses be treated as livestock. The gather began Dec 13. I found no report of a ruling on the request.",
+   "source_name": "Las Vegas Sun",
+   "source_url": "https://lasvegassun.com/news/2026/nov/26/wild-horse-groups-sue-to-stop-roundup-of-600-nevad/",
+   "related": [
+    "whe"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "topic": "horses",
+   "kind": "independent reporting",
+   "text": "The Bulletin (Bend): the Forest Service planned to begin bait-trapping about 50 horses in the Big Summit Wild Horse Territory of the Ochoco National Forest, east of Prineville, Oregon, as part of a plan to cut the herd to 47-57. Four plaintiffs, including Central Oregon Wild Horse Coalition founder Gayle Hunt, sued last month to stop the removals, disputing the Forest Service estimate of 321 horses.",
+   "source_name": "The Bulletin (Bend)",
+   "source_url": "https://bendbulletin.com/2026/11/28/wild-horse-removal-in-the-ochocos-faces-legal-challenge/",
+   "related": [
+    "cowhc"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "topic": "horses",
+   "kind": "official",
+   "text": "BLM ended the Antelope Complex gather in northeastern Nevada on Nov 29: 1,405 horses gathered, 1,375 shipped and none released, with 30 deaths (2 sudden, 28 euthanized for pre-existing conditions such as blindness, club feet, fractures and poor body condition).",
+   "source_name": "BLM Antelope Complex gather page",
+   "source_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-removals/nevada-elko-do-ely-do/2026",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "horses",
+   "kind": "independent reporting",
+   "text": "Native News Online: the federal government asked the U.S. District Court for the Eastern District of California to dismiss the claim by the Utu Utu Gwaitu Paiute Tribe and Ronda Kauk that agencies breached tribal trust duties in the July 8-10 removal of more than 460 wild horses at Montgomery Pass in the Inyo National Forest. The government argues the plaintiffs identified no trust resource or enforceable trust duty. The National Historic Preservation Act and Administrative Procedure Act claims are not the subject of that request.",
+   "source_name": "Native News Online",
+   "source_url": "https://nativenewsonline.net/sovereignty/federal-government-asks-court-to-dismiss-paiute-tribes-claim-over-wild-horse-roundup/",
+   "related": []
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "horses",
+   "kind": "advocacy claim",
+   "text": "Return to Freedom reports that the Antelope Complex roundup ended with 1,405 wild horses captured and 30 dead, matching BLM's gather page.",
+   "source_name": "Return to Freedom",
+   "source_url": "https://returntofreedom.org/",
+   "related": [
+    "rtf"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "horses",
+   "kind": "official",
+   "text": "BLM invited contractors to propose new off-range corral facilities west of the Mississippi River, saying it expects to award multiple contracts for facilities that together could hold up to 4,000 animals. Preparation facilities are sought in Arizona, Colorado, Idaho, Nevada, Utah and Wyoming, and maintenance facilities in California, Kansas, Montana, Nebraska, New Mexico, South Dakota and Texas. Proposals are due Jan 25, 2027 (a radio station report gave Jan 29).",
+   "source_name": "BLM press release",
+   "source_url": "https://www.blm.gov/press-release/blm-expands-western-wild-horse-burro-infrastructure-contract-proposals-now-open-range",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "horses",
+   "kind": "official",
+   "text": "BLM ended the Muddy Creek gather in the San Rafael Swell, central Utah, on Dec 8: 207 horses gathered (84 stallions, 90 mares, 33 foals), 205 shipped, none released, and 2 deaths, both sudden (a 6-month-old colt and a 6-year-old mare with fractured legs). BLM had planned to gather about 245 and release up to 14, including mares treated with fertility control.",
+   "source_name": "BLM Muddy Creek gather page",
+   "source_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-removals/utah-green-river-do/2026-muddy",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "horses",
+   "kind": "independent reporting",
+   "text": "North Dakota Monitor: the House passed by voice vote the Theodore Roosevelt National Park Wild Horses Protection Act, already passed by the Senate in June, sending it to the president. Sponsored by Sen. John Hoeven (R-N.D.), it requires Interior to keep at least 150 wild horses in the park's South Unit.",
+   "source_name": "North Dakota Monitor",
+   "source_url": "https://northdakotamonitor.com/2026/12/10/congress-sends-bill-protecting-wild-horses-at-theodore-roosevelt-national-park-to-president/",
+   "related": []
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "horses",
+   "kind": "official",
+   "text": "BLM's Clan Alpine gather in Churchill County, Nevada, ran Dec 13-20: 658 horses gathered, 588 shipped, 55 mares treated with fertility control and 59 horses released (4 stallions, 55 mares), with 11 deaths, all euthanized for pre-existing conditions, several of them blind horses. BLM's Dec 21 release says the gather brought '599 excess wild horses' out, which does not match the 588 shipped on the gather page.",
+   "source_name": "BLM Clan Alpine gather page",
+   "source_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/gathers-and-removals/carson-city-do/2026-clan",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "horses",
+   "kind": "independent reporting",
+   "text": "Central Oregon Daily: the Ochoco National Forest finished its wild horse roundup for the year after capturing 53 horses east of Prineville; advocates worry the remaining herd may be too small to sustain itself. The article text available was short and did not say how the lawsuit stands.",
+   "source_name": "Central Oregon Daily",
+   "source_url": "https://www.centraloregondaily.com/news/prineville/53-wildhorse-captured-prineville/article_ec17d7d2-5e52-46e2-8316-c3809c51d81c.html",
+   "related": [
+    "cowhc"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "horses",
+   "kind": "advocacy claim",
+   "text": "Return to Freedom says the Clan Alpine roundup ended with 658 horses captured and 11 put down, and objects that BLM no longer uses on-site federal (APHIS) veterinarians at roundups because of budget cuts, relying instead on local or remote veterinarians. It also says access for humane observers remains limited.",
+   "source_name": "Return to Freedom",
+   "source_url": "https://returntofreedom.org/clan-alpine-nev-roundup-ends-with-658-wild-horses-captured/",
+   "related": [
+    "rtf"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "horses",
+   "kind": "advocacy claim",
+   "text": "In a year-end letter, Return to Freedom says four Onaqui (Utah) mares, Cleopatra, Nesta, Olivia and Lulu, have been reunited at its sanctuary after three years apart, and that a board member will match up to $30,000 in gifts for hay.",
+   "source_name": "Return to Freedom",
+   "source_url": "https://returntofreedom.org/onaqui-mares-reunited-30000-match/",
+   "related": [
+    "rtf"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "horses",
+   "kind": "advocacy claim",
+   "text": "A Bluesky account whose profile names Salvation Wild Mustang Sanctuary says the original home offered for 10 former BLM mares fell through, but the mares are now in a new permanent home. As before, the sanctuary's website links only its X account, so the Bluesky account is not confirmed as official.",
+   "source_name": "Bluesky, @swmsc.bsky.social",
+   "source_url": "https://bsky.app/profile/swmsc.bsky.social/post/3n5eewd4xtc2g",
+   "related": [
+    "salvation"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "horses",
+   "kind": "independent reporting",
+   "text": "KFYR-TV: President Trump signed three bills sponsored by Sen. John Hoeven, including the one guaranteeing a herd of at least 150 wild horses in the South Unit of Theodore Roosevelt National Park.",
+   "source_name": "KFYR-TV",
+   "source_url": "https://www.kfyrtv.com/2026/12/23/three-hoeven-sponsored-bills-signed-into-law/",
+   "related": []
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "horses",
+   "kind": "official",
+   "text": "BLM's Caliente Field Office approved an environmental assessment and decision record adopting the Silver King Herd Management Area Plan in Lincoln County, Nevada, which sets long-term goals for the herd and habitat and authorizes gathering and removing excess wild horses inside and outside the HMA.",
+   "source_name": "BLM announcement",
+   "source_url": "https://www.blm.gov/announcement/blm-approves-silver-king-wild-horse-gather-and-herd-management-area-plan",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "horses",
+   "kind": "advocacy claim",
+   "text": "Wild Horse Education, which says it was the only group on site throughout the Clan Alpine gather, disputes BLM's count of fertility treatments: BLM lists 59 horses treated, but that figure includes 4 stallions that were released or escaped. WHE says the mares treated were given a GonaCon booster after two doses in 2023, and that most captured horses came from outside the HMA.",
+   "source_name": "Wild Horse Education",
+   "source_url": "https://wildhorseeducation.org/2026/12/23/clan-alpine-the-final-roundup-of-2026-ends/",
+   "related": [
+    "whe"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "topic": "public-lands",
+   "kind": "independent reporting",
+   "text": "The Wildlife Society: the Senate passed the Bipartisan American Affordability and Jobs Act of 2026 (S. 5653) on Nov 19 by 62-33. It summarizes the bill as limiting environmental review under NEPA, limiting Clean Water Act permit duties, changing Endangered Species Act review, dropping some drilling permit requirements on nonfederal land, and limiting court orders that stop permits.",
+   "source_name": "The Wildlife Society",
+   "source_url": "https://wildlife.org/senate-passes-the-bipartisan-american-affordability-and-jobs-act/",
+   "related": []
+  },
+  {
+   "date": "2026-12-01",
+   "topic": "public-lands",
+   "kind": "independent reporting",
+   "text": "InsideTrade: the House passed H.R. 2347, the Bipartisan American Affordability and Jobs Act, 249-176 on Dec 1 without changes, sending it to the president; 11 Republicans voted no and 46 Democrats voted yes. InsideTrade says the Senate passed it on Nov 19.",
+   "source_name": "InsideTrade",
+   "source_url": "https://insidetrade.com/critical-minerals-news/house-sends-permit-reform-bill-trump-s-desk-without-changes",
+   "related": []
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "public-lands",
+   "kind": "official",
+   "text": "The White House says the president signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, on Dec 3. It describes the law as streamlining review under NEPA, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act, expanding federal authority over interstate transmission, and speeding energy projects.",
+   "source_name": "The White House",
+   "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "related": []
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "public-lands",
+   "kind": "independent reporting",
+   "text": "Mississippi River Basin Ag & Water Desk (via MinnPost): the administration and the outgoing Congress are described as close to rescinding the Roadless Rule, which the article says covers more than 44 million acres. No final rescission had been published in the Federal Register as of Dec 25.",
+   "source_name": "MinnPost",
+   "source_url": "https://www.minnpost.com/other-nonprofit-media/2026/12/effort-to-overturn-roadless-rule-in-national-forests-faces-final-push/",
+   "related": []
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "public-lands",
+   "kind": "advocacy claim",
+   "text": "Outdoor Alliance says BLM's proposed planning rule, released Nov 10, would drop the required public review of draft land-use plans that come with an environmental impact statement, including the 90-day comment period, making it harder for recreation users to shape plans.",
+   "source_name": "Outdoor Alliance",
+   "source_url": "https://www.outdooralliance.org/blog/2026/12/17/blm-guts-public-comment-periods-in-new-planning-rule",
+   "related": []
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "public-lands",
+   "kind": "advocacy claim",
+   "text": "The Mountain Pact, a coalition of local elected officials in Western mountain communities, released a letter signed by more than 150 elected officials opposing BLM's proposed planning rule. The letter says the rule would weaken environmental review, prevent new Areas of Critical Environmental Concern, remove public participation requirements and drop consultation with Tribes and adherence to state and local plans. Comments on the rule are open until Jan 11, 2027.",
+   "source_name": "Davis Enterprise (commentary from The Mountain Pact)",
+   "source_url": "https://www.davisenterprise.com/news/more-than-150-elected-leaders-oppose-blm-s-proposed-planning-rule-changes/article_569dce7c-1af5-45d6-9e0c-53a360b5ce9a.html",
+   "related": []
+  },
+  {
+   "date": "2026-11-23",
+   "topic": "grazing-and-prairie",
+   "kind": "independent reporting",
+   "text": "Billings Gazette: Billings resident Larry McEvoy will serve as interim chief executive of American Prairie, replacing Alison Fox, who is stepping down at the end of 2026; the board announced the choice on Nov 10 and will search for a permanent CEO.",
+   "source_name": "Billings Gazette",
+   "source_url": "https://billingsgazette.com/news/local/article_3bf7801c-02f5-4496-af70-d8227720eb94.html",
+   "related": [
+    "american-prairie"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "grazing-and-prairie",
+   "kind": "independent reporting",
+   "text": "Daily Montanan: Western Watersheds Project, WildEarth Guardians, Advocates for the West and Wilderness Watch sued the Forest Service over nine grazing permits in five states, including two allotments on the Beaverhead-Deerlodge National Forest in Montana, saying the agency issued them without new environmental review on lands unused for grazing for decades. The Public Lands Council has supported speeding up permits to use vacant allotments.",
+   "source_name": "Daily Montanan",
+   "source_url": "https://dailymontanan.com/2026/12/08/conservation-groups-sue-forest-service-over-grazing-plots/",
+   "related": [
+    "wwp",
+    "plc"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "grazing-and-prairie",
+   "kind": "official",
+   "text": "The comment period on the Forest Service's proposed grazing rule for the National Forest System ('Rangeland Management', published Nov 12) closed Dec 14, according to the Federal Register. No final rule had appeared as of Dec 25.",
+   "source_name": "Federal Register",
+   "source_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23033/rangeland-management",
+   "related": []
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "grazing-and-prairie",
+   "kind": "independent reporting",
+   "text": "Capital Press: BLM said on Dec 16 that it had finalized new grazing regulations backed by the livestock industry. NCBA president-elect Kim Brackett said the rules give ranchers certainty, and Public Lands Council vice president Robbie Valley said they recognize the benefits of grazing. Capital Press notes that hundreds of environmental groups opposed the May proposal.",
+   "source_name": "Capital Press",
+   "source_url": "https://capitalpress.com/2026/12/18/blm-says-new-grazing-rules-done-will-slash-bureaucracy/",
+   "related": [
+    "ncba",
+    "plc"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "grazing-and-prairie",
+   "kind": "advocacy claim",
+   "text": "The Theodore Roosevelt Conservation Partnership, a hunting and fishing group, welcomed final passage of the Farm, Food, and National Security Act of 2026 (H.R. 11270), saying it adds support for habitat on private working lands and national forests. The House passed it 376-43 on Dec 11 and the Senate 88-9 on Dec 18.",
+   "source_name": "Theodore Roosevelt Conservation Partnership",
+   "source_url": "https://www.trcp.org/2026/12/18/hunters-and-anglers-celebrate-final-passage-of-the-first-farm-bill-since-2018/",
+   "related": [
+    "trcp"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "grazing-and-prairie",
+   "kind": "official",
+   "text": "BLM's final grazing rule, 'Regulations for Grazing Administration, Exclusive of Alaska', was published in the Federal Register and takes effect Jan 20, 2027. It limits permits to 'production-oriented livestock', defined as animals kept or raised primarily for meat, milk, fiber or other animal products, and removes the separate provision for grazing indigenous animals such as bison, which BLM says may still be permitted under standard permits if they meet the production-oriented test.",
+   "source_name": "Federal Register, final rule",
+   "source_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska",
+   "related": [
+    "blm-whb"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "grazing-and-prairie",
+   "kind": "independent reporting",
+   "text": "Montana Free Press (Mountain Journal): critics say the production-oriented test in the new BLM grazing rule could force conservation bison off public land, including American Prairie's herd. American Prairie's Beth Saboe said the group is a target but many others will be affected. Gov. Greg Gianforte called the rule good news for ranchers. The same day, the Montana Land Board unanimously denied American Prairie's request to graze bison on a state section in Phillips County.",
+   "source_name": "Montana Free Press",
+   "source_url": "https://montanafreepress.org/2026/12/21/new-federal-grazing-rule-targets-bison-on-american-prairie-and-beyond/",
+   "related": [
+    "american-prairie"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "grazing-and-prairie",
+   "kind": "independent reporting",
+   "text": "Daily Montanan: the Montana Stockgrowers Association supports the new rule; its executive vice president Raylee Honeycutt said BLM is correctly interpreting the Taylor Grazing Act and that bison do not meet the 'production oriented' test. American Prairie says some of its bison have been used for food and sold to tribal nations. The report says the Ninth Circuit will hear oral argument in the bison appeal in May 2027.",
+   "source_name": "Daily Montanan",
+   "source_url": "https://dailymontanan.com/2026/12/21/interior-moves-ahead-with-controversial-grazing-rule/",
+   "related": [
+    "american-prairie"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "grazing-and-prairie",
+   "kind": "advocacy claim",
+   "text": "Earthjustice, which represents American Prairie, calls the final grazing rule an unlawful attempt to justify removing bison from public lands and says it threatens permits for other bison managers. It notes that Judge Brian Morris wrote in September that no statute or precedent requires livestock operations to focus only on production.",
+   "source_name": "Earthjustice",
+   "source_url": "https://earthjustice.org/press/2026/trump-administration-finalizes-grazing-rule-to-justify-expelling-bison-from-public-lands",
+   "related": [
+    "american-prairie"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "grazing-and-prairie",
+   "kind": "official",
+   "text": "The White House says the president signed H.R. 11270, the Farm, Food, and National Security Act of 2026, on Dec 23. The Bipartisan Policy Center says the bill reauthorizes the Conservation Reserve Program with new enrollment up to the 27 million-acre cap, adds drought to conservation programs, and creates a Forest Conservation Easement Program.",
+   "source_name": "The White House",
+   "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+   "related": []
+  },
+  {
+   "date": "2026-11-23",
+   "topic": "wildlife",
+   "kind": "advocacy claim",
+   "text": "The Alliance for the Wild Rockies, writing in the Missoula Current, welcomed the federal court order requiring BLM to redo its analysis of grazing effects on sage-grouse in the Grasshopper Watershed southwest of Dillon, Montana (118,978 acres, 92% of BLM acres there being highest-priority habitat). It cites Montana Fish, Wildlife and Parks estimates of 66,749 sage-grouse in Montana, down from 74,334 in 2021. This follows the Nov 13 ruling already recorded.",
+   "source_name": "Missoula Current (Alliance for the Wild Rockies viewpoint)",
+   "source_url": "https://missoulacurrent.com/viewpoint-sage-grouse-3/",
+   "related": []
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "wildlife",
+   "kind": "independent reporting",
+   "text": "Albuquerque Journal: dozens of environmental groups wrote to Interior Secretary Burgum asking that the Mexican gray wolf not be downlisted from endangered to threatened, and that captive family releases resume. The paper says the 90-day deadline in the September executive order for a determination on wolves expired earlier in December, and that it is unclear whether a decision has been made. I found no Federal Register action on gray wolves since mid-November.",
+   "source_name": "Albuquerque Journal",
+   "source_url": "https://www.abqjournal.com/news/environmentalists-ask-for-more-wolf-protections-as-government-considers-possible-downlisting/3182368",
+   "related": [
+    "cbd"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "water-and-range",
+   "kind": "independent reporting",
+   "text": "Arizona Capitol Times: Arizona, California and Nevada finalized a draft Lower Basin agreement on sharing Colorado River cuts. Arizona would take 760,000 acre-feet a year in reductions, California 440,000 and Nevada 50,000. The draft still needs approval from the Arizona Legislature, governing bodies in California and Nevada, and the Interior secretary.",
+   "source_name": "Arizona Capitol Times",
+   "source_url": "https://azcapitoltimes.com/news/2026/12/09/draft-lower-basin-agreement-reached-in-colorado-river-water-negotiations/",
+   "related": []
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "water-and-range",
+   "kind": "independent reporting",
+   "text": "Lake Powell Chronicle: at the Colorado River Water Users Association conference, the Metropolitan Water District of Southern California agreed to take 409,000 acre-feet of California's 440,000 acre-foot share of cuts, with 31,000 from the Coachella Valley Water District. The same day, federal lawyers moved to dismiss the compact claims in Nevada and Arizona's lawsuit, arguing such disputes belong in the U.S. Supreme Court. The article notes the federal framework treats 3,500 feet as a protection level for Lake Powell.",
+   "source_name": "Lake Powell Chronicle",
+   "source_url": "https://lakepowellchronicle.com/stories/new-colorado-river-deals-bring-514b-tribal-water-push-temporary-cuts-and-new-rules-for-lake,134530",
+   "related": []
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "water-and-range",
+   "kind": "official",
+   "text": "Reclamation's weekly report as of Dec 13: Lake Powell 3,541.87 ft (28% full) and Lake Mead 1,041.82 ft (27% full); total system storage 35% of capacity, against 38% a year earlier. Powell's water year 2027 inflow forecast rose to 119% of normal.",
+   "source_name": "Bureau of Reclamation weekly update",
+   "source_url": "https://www.usbr.gov/lc/region/g4000/weekly.pdf",
+   "related": []
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "water-and-range",
+   "kind": "independent reporting",
+   "text": "FOX 13 (via Castle Country Radio): Interior Secretary Burgum, in Salt Lake City, said he may call the Colorado River governors together, but that the agreement needs to come from the seven states. Wyoming Governor-elect Eric Barlow said 'Wyoming'll be there!' Burgum said the current arrangement covers the next two years and talks will turn to what happens from 2029.",
+   "source_name": "Castle Country Radio (FOX 13 report)",
+   "source_url": "https://www.castlecountryradio.com/2026/12/22/interior-secretary-burgum-may-summon-governors-to-negotiate-colorado-river/",
+   "related": []
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "water-and-range",
+   "kind": "official",
+   "text": "National Interagency Fire Center year-to-date report for Dec 22: 79,036 wildfires burned 9,628,155 acres nationwide in 2026; fires on land BLM protects account for about 3.38 million acres.",
+   "source_name": "National Interagency Fire Center, year-to-date report by state and agency",
+   "source_url": "https://gacc.nifc.gov/sacc/predictive/intelligence/NationalYTDbyStateandAgency.pdf",
+   "related": []
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "red-desert",
+   "kind": "official",
+   "text": "BLM proposed extending for 20 years the withdrawal that protects 20 acres of public land in Sweetwater County, Wyoming, containing the Sugarloaf Petroglyphs and the Pine Spring archaeological site, near Rock Springs. The withdrawal closes the land to mining claims and sale but still allows mineral leasing where appropriate. The current withdrawal expires June 22, 2027, and comments are open through March 1, 2027.",
+   "source_name": "SweetwaterNOW",
+   "source_url": "https://www.sweetwaternow.com/blm-proposes-extending-protections-for-sweetwater-county-petroglyph-sites/",
+   "related": []
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "red-desert",
+   "kind": "independent reporting",
+   "text": "WyoFile: BLM Wyoming Director Kris Kirby said the amendments to the Rock Springs resource management plan, covering 3.6 million acres including the Red Desert, are still under internal review, and that BLM hopes to release a draft for public review in early 2027. BLM had earlier said amendments would be signed by October 2026.",
+   "source_name": "WyoFile",
+   "source_url": "https://wyofile.com/wyoming-blm-pushes-already-delayed-rock-springs-land-use-plan-update-into-2027/",
+   "related": []
   }
  ],
  "watch_sources": [
@@ -3364,9 +3812,10 @@
   "Center for Biological Diversity's X profile says it no longer uses X. X follower counts and last post dates were read on 2026-10-24. No official X handle found for CWP, Conservation Colorado, Great Old Broads, WRA, WSGA or Citizens for the Red Desert.",
   "Financials are the latest year ProPublica posts (FY2023, WSGA FY2024); data lags. CWP is a project of the Resources Legacy Fund and has no separate record.",
   "WRA's Colorado River Final EIS statement is dated July 31, 2026 (out of window). A search summary that said October was wrong. EO 14425 (Sept 4) and the Las Vegas land sale (BLM, Sept 10) are before the window and appear only as context.",
-  "Not confirmed, because I only saw them in search results: Montana's wolf quota cut to 300 (Daily Montanan, Aug 21), S. 5604 and its committee referral, the Utah v. Burgum case, and TRCP's Oct 23 permitting bill article. TWS's date on its S. 5653 post is missing."
+  "Not confirmed, because I only saw them in search results: Montana's wolf quota cut to 300 (Daily Montanan, Aug 21), S. 5604 and its committee referral, the Utah v. Burgum case, and TRCP's Oct 23 permitting bill article. TWS's date on its S. 5653 post is missing.",
+  "Dec 25, 2026 refresh: covers Nov 15 to Dec 25. Not found or not confirmed: a ruling on the Clan Alpine restraining-order request; a federal determination on gray wolf listing after the Dec 3 deadline; a final Roadless Rule rescission; the outcome of the Ochoco lawsuit. The Reclamation weekly report posted on Dec 25 was still the one dated Dec 13."
  ],
- "key_numbers_updated": "2026-11-15",
+ "key_numbers_updated": "2026-12-25",
  "key_numbers_history": [
   {
    "date": "2026-10-24",
@@ -3446,6 +3895,26 @@
     "Greater sage-grouse cumulative decline": "77.9% (longest period reported); 1.9% decline 2024-2025",
     "Colorado River reservoirs": "Lake Powell 27% full; Lake Mead 27% full",
     "BLM land burned by wildfire in 2026": "about 3.41 million acres"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "values": {
+    "Estimated wild horses and burros on BLM land": "85,466 (61,523 horses; 23,943 burros)",
+    "Appropriate management level (AML)": "25,592 (high end, all herds)",
+    "Population by state vs high AML (total animals)": "NV 42,572 vs 12,811; AZ 13,814 vs 1,676; CA 8,467 vs 2,236; WY 7,165 vs 2,566; OR 6,080 vs 2,700; UT 4,843 vs 1,956; CO 1,669 vs 827; ID 564 vs 617; MT 195 vs 120; NM 97 vs 83",
+    "Animals in off-range holding": "58,025 (corrals 20,350; pastures 36,459; public pastures 1,216); capacity 78,751",
+    "FY2025 removals and placements": "7,853 removed; 8,080 placed (4,330 adoptions; 3,718 sales)",
+    "FY2025 fertility treatments": "921 (PZP 484; PZP-22 99; GonaCon 338)",
+    "FY2024 program money": "$142M appropriated; $153M spent; $101M (66%) on holding",
+    "New fertility-control money": "$30 million from USDA",
+    "Fall 2026 gathers in this file": "Pryor MT bait trap Phase 1 ended Nov 15: 41 gathered, 35 shipped, 6 released, 0 deaths; Cedar Mountain UT ended Nov 24: 317 gathered, 314 shipped, 1 mare released, 2 deaths; Antelope Complex NV ended Nov 29: 1,405 gathered, 1,375 shipped, 0 released, 30 deaths; Muddy Creek UT ended Dec 8: 207 gathered, 205 shipped, 0 released, 2 deaths; Clan Alpine NV Dec 13-20: 658 gathered, 588 shipped, 55 mares treated with fertility control, 59 released, 11 deaths; earlier and unchanged: Red Desert WY 1,035 gathered Oct 15-27, 1,018 shipped, 17 deaths; North Complex NV 323; Sulphur UT 259 gathered, 257 shipped per gather page; Sand Wash CO about 301; Riddle OR 140 gathered, 139 shipped; Swasey UT 124 gathered, 122 shipped, 2 deaths. Next on the schedule (January 2027): Seaman HA and White River HA NV (Jan 4-14, 250 planned), East Pershing Complex NV (Jan 5-Feb 15, 1,000), Slate Range HA CA burros (Jan 12-19, 280), Lake Pleasant AZ burros (Jan 15-Feb 28, 1,500), Eagle Complex NV (Jan 15-Feb 28, 1,500)",
+    "BLM surface acres": "243,046,406",
+    "BLM grazing permits and active AUMs": "17,670 permits; 12,289,935 active AUMs",
+    "BLM livestock grazing: acres, fees and budget": "155M acres grazed; about $13M fee revenue; $106.3M rangeland program (FY2025)",
+    "Greater sage-grouse cumulative decline": "77.9% (longest period reported); 1.9% decline 2024-2025",
+    "Colorado River reservoirs": "Lake Powell 28% full; Lake Mead 27% full",
+    "BLM land burned by wildfire in 2026": "about 3.38 million acres"
    }
   }
  ],

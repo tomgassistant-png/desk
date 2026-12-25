@@ -719,7 +719,7 @@
       "id": "france-election",
       "name": "France presidential election",
       "own_edition": true,
-      "about": "Tracker for the French presidential election of April–May 2027: dates, candidates, polls, Polymarket odds, and news that affects the political situation in France (the government, the budget, censure motions, candidate moves and court cases). First edition: 16 October 2026, covering about 2 to 16 October 2026.",
+      "about": "Tracker for the French presidential election of April 2027: dates, candidates, polls, Polymarket odds, and news that affects the political situation in France (the government, the budget, censure motions, candidate moves and court cases). First edition: 16 October 2026, covering about 2 to 16 October 2026.",
       "polymarket": {
         "slug": "next-french-presidential-election",
         "label": "Next French presidential election, winner"
@@ -958,7 +958,7 @@
         }
       ],
       "baseline_placement": "sidebar",
-      "baseline_teaser": "First round 18 April 2027, second round 2 May. Macron cannot run; Le Pen, cleared by the appeal court in July, leads every poll."
+      "baseline_teaser": "First round 11 April 2027, second round 25 April. Macron cannot run; Le Pen, cleared by the appeal court in July, leads every poll."
     },
     {
       "id": "spain",
@@ -17003,6 +17003,1176 @@
         {
           "name": "Net Void TikTok",
           "url": "https://www.tiktok.com/@net__void/video/7614601846405008662"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-france-election-5",
+      "edition": "2026-12-25",
+      "section": "france-election",
+      "headline": "Dominique de Villepin declares his candidacy for the 2027 presidential election",
+      "lead": "Former prime minister Dominique de Villepin announced on Friday, 20 November, \"Je suis candidat à l'élection présidentielle de 2027\" (\"I am a candidate for the 2027 presidential election\"), at a press conference at the Maison de l'Amérique latine in Paris (franceinfo).",
+      "text": "Villepin, 73, called it a \"décision lourde, difficile\" (a heavy, difficult decision). He said he does not have a partisan spirit and held Macron's camp, the National Rally and La France insoumise responsible for a \"pourrissement\" (decay). The previous edition noted that Le Figaro expected the announcement that day.",
+      "sources": [
+        {
+          "name": "franceinfo: Villepin announces his candidacy",
+          "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-annonce-sa-candidature-a-l-election-presidentielle-evoquant-une-decision-lourde-difficile_8292431.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-france-election-1",
+      "edition": "2026-12-25",
+      "section": "france-election",
+      "headline": "François Ruffin withdraws from the presidential race without endorsing any other left-wing candidate",
+      "lead": "François Ruffin announced on Saturday, 21 November, that he was withdrawing his presidential candidacy, saying he accepted \"l'impasse\" (the dead end) of his campaign because he had failed to bring about a \"grande primaire\" of the whole left (Le Figaro).",
+      "text": "Ruffin, a former La France insoumise ally who broke with Jean-Luc Mélenchon, said the party machines had rejected the primary and that \"the duel of the two irreconcilable lefts is in place.\" He endorsed no one and wished \"bon courage et bonne campagne\" to the left-wing candidates still running. Le Figaro said his campaign had stayed between 1 and 3 percent in polls.",
+      "sources": [
+        {
+          "name": "Le Figaro: Ruffin withdraws his candidacy",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-ruffin-retire-sa-candidature-et-souhaite-bonne-campagne-aux-candidats-de-gauche-encore-en-lice-20261121"
+        },
+        {
+          "name": "LCP: Ruffin withdraws without supporting any left candidate",
+          "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-france-election-1",
+      "edition": "2026-12-25",
+      "section": "france-election",
+      "headline": "Green Party members approve the coalition with La France insoumise behind Mélenchon by 67 percent, and Marine Tondelier leaves the race",
+      "lead": "Members of Les Écologistes, voting from Thursday to Sunday, 13 December, approved by 67 percent of votes cast the coalition agreement signed with La France insoumise on 30 November, national secretary Marine Tondelier announced (franceinfo).",
+      "text": "Tondelier said turnout was 75 percent, \"never reached\" before, and said, \"I am leaving the race for the Élysée, but surely not the presidential debate.\" La France insoumise called it a \"choix historique\" (historic choice) and said the two parties had never before backed a joint presidential candidate. The agreement provides for Green participation in government if Mélenchon wins and gives the Greens 95 constituencies for the legislative elections. Green senator Yannick Jadot, who joined Raphaël Glucksmann, called it a \"naufrage total\" (total shipwreck). About thirty people from the group \"Nous vivrons\" protested the alliance.",
+      "sources": [
+        {
+          "name": "franceinfo: Green members approve rallying to Mélenchon by 67%",
+          "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-france-election-1",
+      "edition": "2026-12-25",
+      "section": "france-election",
+      "headline": "The Cour de cassation refuses to send Marine Le Pen's constitutional questions to the Constitutional Council and sets her appeal for 4 March 2027; Attal says the center-right primary will not happen",
+      "lead": "France's highest court, the Cour de cassation, decided on Wednesday, 16 December, that the eleven priority constitutional questions filed in Marine Le Pen's appeal were either inadmissible or \"not serious,\" and set the hearing of her appeal for 4 March 2027 (franceinfo).",
+      "text": "Le Pen was convicted on appeal in July of misusing European public funds, with a sentence that includes 45 months of ineligibility, 15 of them unsuspended; her appeal to the Cour de cassation suspends the sentence. Reports in late December said she might withdraw that appeal, but Le Point reported on 18 December that she denied wanting to withdraw it \"for now,\" so no decision is confirmed. On Monday, 14 December, Gabriel Attal accepted that the primary of the right and center \"will not take place\" and said he would keep his candidacy, ruling out joining Édouard Philippe; on RTL on 15 December he said those who \"torpedoed\" the primary should find a way to choose or unite (BFMTV).",
+      "sources": [
+        {
+          "name": "franceinfo: Le Pen appeal to be examined on 4 March",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html"
+        },
+        {
+          "name": "BFMTV: Attal says rivals torpedoed the primary",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/gabriel-attal-regrette-que-des-candidats-ont-tout-fait-pour-torpiller-la-primaire-de-la-droite-et-du-centre-et-estime-que-c-est-desormais-aux-autres-de-proposer-des-solutions_AN-202612150405.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-france-election-1",
+      "edition": "2026-12-25",
+      "section": "france-election",
+      "headline": "The 2027 state budget is adopted for good after the last left-wing censure motions fail; the social security budget was adopted the same day",
+      "lead": "The 2027 state budget was definitively adopted at the National Assembly on Friday, 18 December, after the last censure motions from the left were rejected, following the adoption of the 2027 social security budget (La Croix).",
+      "text": "The motions, filed in response to the last uses of Article 49.3 by Prime Minister Sébastien Lecornu, came from the La France insoumise, Green and Communist deputies on one side and the Socialists on the other. They fell more than a hundred votes short of the majority needed to bring down the government, without support from the National Rally. Economy Minister Roland Lescure said the budget would cut the public deficit to 5 percent of GDP in 2027, from 5.4 percent expected this year.",
+      "sources": [
+        {
+          "name": "La Croix: 2027 state budget definitively adopted",
+          "url": "https://www.la-croix.com/politique/budget-de-la-securite-sociale-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure-20261218"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-france-election-1",
+      "edition": "2026-12-25",
+      "section": "france-election",
+      "headline": "Polls: Toluna Harris Interactive (15 to 17 December) puts Le Pen at 31 to 32 percent, with Mélenchon and Lisnard close behind; Elabe (published 12 December) has Lisnard narrowly ahead of Le Pen in a runoff",
+      "lead": "In the Toluna Harris Interactive barometer for M6, RTL and L'Express, wave 12, carried out online from 15 to 17 December among 2,059 people, Marine Le Pen leads the first round with 31 to 32 percent depending on the scenario.",
+      "text": "In the scenario with both Gabriel Attal and Édouard Philippe, Mélenchon has 19 percent, Lisnard 17, Glucksmann 10, Philippe 6 and Le Pen 31. In the second round, Le Pen beats Mélenchon 66 to 34, while Le Pen and Lisnard are tied at 50 to 50; the pollster gives a margin of error of about 1.4 to 3.1 points. An Elabe poll for BFMTV and La Tribune Dimanche, published Saturday, 12 December, gave Le Pen 30 to 38.5 percent in the first round depending on the scenario, Mélenchon 17 to 20 and Lisnard 14.5 to 21; it had Lisnard beating Le Pen 50.5 to 49.5 in a runoff, within the margin of error (Sud Ouest). On Polymarket's \"Next French presidential election\" market, prices read on 25 December at about 7:24 a.m. Eastern time were Le Pen 49.9 percent, Lisnard 30.1, Mélenchon 10.5, Hollande 3.4 and Glucksmann 2.5; the section's saved snapshot showed Le Pen at 48.3 and Lisnard at 30.7.",
+      "sources": [
+        {
+          "name": "Toluna Harris Interactive: presidential voting intentions, wave 12 (PDF)",
+          "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-12-M6-RTL-LExpress-21-decembre-2026.pdf"
+        },
+        {
+          "name": "Sud Ouest: Elabe poll, Le Pen still leads",
+          "url": "https://www.sudouest.fr/elections/presidentielle/sondage-presidentielle-2027-marine-le-pen-reste-en-tete-jean-luc-melenchon-et-david-lisnard-au-coude-a-coude-glucksmann-en-embuscade-31900421.php"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-france-election-1",
+      "edition": "2026-12-25",
+      "section": "france-election",
+      "headline": "The Élysée moves the presidential election one week earlier, to Sunday 11 April and Sunday 25 April 2027; the first round is about 15 weeks away, not about 4",
+      "lead": "The Élysée announced on Tuesday, 23 December, that the presidential election will be held on 11 and 25 April 2027, one week earlier than the dates set in June, 18 April and 2 May (franceinfo).",
+      "text": "Service-Public, the government's public information site, says the new dates were chosen \"after a new consultation of the political forces,\" and that voters in Guadeloupe, Martinique, French Guiana, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin and French Polynesia will vote on Saturday 10 April and Saturday 24 April. franceinfo reported that the deadline for collecting the 500 sponsorships, and for registering on the electoral rolls, moves to 5 March. Most candidates except Mélenchon had asked for the change because the second round would otherwise have fallen the day after the 1 May demonstrations. The Constitution allowed only one other pair of dates. Counted from Friday, 25 December 2026, the first round on 11 April 2027 is 107 days away, about 15 weeks, so it is not about four weeks away. The section's background box still gives 18 April and 2 May and was not changed in this staging file.",
+      "sources": [
+        {
+          "name": "franceinfo: presidential election dates moved to 11 and 25 April",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
+        },
+        {
+          "name": "Service-Public: new dates announced",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-israel-election-interference-watch",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Election-interference watch: Likud files its appeal asking the court to annul results at 120 polling stations and hold those votes again",
+      "lead": "Likud filed its appeal against the results of the 27 October election with the Jerusalem District Court on Wednesday, 25 November, asking for new voting at 120 polling stations in 41 Arab localities (ynet).",
+      "text": "According to ynet, Likud says that at 95 of those stations in 41 Arab localities there was alleged illegal encouragement of voters, meaning the collection, recording and passing on of information from inside the polling station about who voted or how many voted, which it says broke High Court rulings. At 53 stations in 23 localities it alleges harm to the secrecy of the vote, for example by ushers handing out ballots at the entrance, unauthorized people going behind the voting screen, or voters photographing ballots. Likud asked the court to order a rerun at all 120 stations, or at least at the 95. ynet noted that the Central Elections Committee approved the results on 4 November, and wrote that the 120 stations cannot materially change the results. Yashar!, Gadi Eisenkot's party, said: \"Whoever wants real unity does not run a nonstop campaign to delegitimize the results of the democratic elections and insist on denying the will of the people.\" These are Likud's claims; the court has not ruled.",
+      "sources": [
+        {
+          "name": "ynet: Likud appeal on 120 polling stations",
+          "url": "https://www.ynet.co.il/news/article/rj00dxtn1qe"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-israel-election-1",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Eisenkot and Bennett announce a coalition agreement, opening the way to a minority government; thousands of right-wing protesters rally outside the Knesset",
+      "lead": "Yashar chairman Gadi Eisenkot reached an agreement with former prime minister Naftali Bennett's B'Yachad party on Tuesday, 1 December, paving the way for a minority government of the change bloc (JTA).",
+      "text": "JTA reported that Yashar wanted a new government sworn in as early as that week, as a minority coalition of the four change-bloc parties: Yashar, Yisrael Beytenu, the Democrats and B'Yachad. The agreement was described as the final step needed for that minority coalition, after Eisenkot had already reached agreements with the other partners. Thousands of right-wing supporters, urged on by Prime Minister Benjamin Netanyahu and organized by nationalist groups, gathered outside the Knesset ([map](https://www.google.com/maps/search/?api=1&query=31.7765,35.2054)) on Tuesday night to protest a government that would depend on Arab lawmakers, whom they labeled terrorists; some held signs calling Arab lawmakers \"terrorists in suits.\" In a taped address, Netanyahu warned against a government \"controlled by enemies of Israel and supporters of terrorism.\" The change-bloc leaders met in Herzliya ([map](https://www.google.com/maps/search/?api=1&query=32.1656,34.8469)) and said in a joint statement that they had \"discussed preparations and the coordination of moves toward swearing in a new and good government for Israel as soon as possible.\" The day before, on Monday night, 30 November, Eisenkot spoke with President Donald Trump by phone for the first time, for about 30 minutes, in a call initiated by Trump, covering Iran, disarming Hamas and expanding the Abraham Accords; Eisenkot denied reports that Trump had pushed for a unity government with Likud (Jerusalem Post).",
+      "sources": [
+        {
+          "name": "JTA: Eisenkot and Bennett reach coalition agreement",
+          "url": "https://www.jta.org/2026/12/01/israel/eisenkot-and-bennett-reach-coalition-agreement-paving-way-for-minority-government"
+        },
+        {
+          "name": "Jerusalem Post: Trump and Eisenkot first phone call",
+          "url": "https://www.jpost.com/middle-east/article-916688"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-israel-election-1",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Six B'Yachad lawmakers who broke with Bennett agree to merge with Eisenkot's Yashar, which would reach 27 seats",
+      "lead": "All six members of the B'Yachad faction who split from Naftali Bennett agreed to merge with Gadi Eisenkot's centrist Yashar party, which would give Yashar 27 seats, Israel.com reported on Saturday, 5 December.",
+      "text": "Israel.com said the split came after Bennett refused to support a minority government that depends on the Joint List. Yashar said in a statement published by N12 that the six had agreed to merge with it soon and that the enlarged faction would act together out of commitment to the voters who chose change. According to the Times of Israel, as cited by Israel.com, the six are Eitan Ginzburg, Yonatan Shalev, Keren Turner, Michal Negri, Bruria Naim Arman and Liran Avisar Ben Horin. With them, Yashar would equal Likud, which also has 27 seats. The Times of Israel later listed the six breakaway lawmakers as having joined Yashar in the coalition sworn in on 10 December.",
+      "sources": [
+        {
+          "name": "Israel.com (Hebrew): six B'Yachad MKs move to Yashar",
+          "url": "https://www.israel.com/he/news/six-byachad-lawmakers-to-join-eisenkots-yashar-tying-likud-at-27-seats"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-israel-election-interference-watch",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Election-interference watch: Jerusalem court holds a preliminary hearing on the Likud and Otzma Yehudit appeals; the state asks for 45 days to respond",
+      "lead": "The Jerusalem District Court, sitting as an administrative court, held a preliminary hearing on Monday, 7 December, on the appeals filed by Likud and Otzma Yehudit against the results of the 27 October election (Times of Israel).",
+      "text": "The hearing dealt with the time for the state's response and with requests by both parties that Judge Arnon Darel, head of the three-judge panel, step aside, because he had disclosed that his wife served as a volunteer observer at a Jerusalem polling station with the Civilian Elections Guard. Otzma Yehudit MK Tally Gotliv called that group \"radical, left-wing\" and said it was funded by the New Israel Fund; the New Israel Fund said it had not funded it. The State Attorney's Office, representing the Central Elections Committee, asked for 45 days to respond. Likud's lawyer Ilan Bombach called that \"unthinkable\" and asked for 10 days at most. Likud's appeal covers up to 120 of the 12,929 ballot boxes and says the results there could change the allocation of seats by one seat; it alleges that Arab parties used digital voter-tracking applications. Otzma Yehudit's appeal asks for the whole election to be invalidated, citing two police and Shin Bet investigations into alleged electoral fraud. Darel said he would rule soon on the deadline and the recusal requests. These are the parties' claims. No later ruling on the appeals was found in searches through 25 December, so the outcome is not confirmed.",
+      "sources": [
+        {
+          "name": "Times of Israel: preliminary hearing on Likud and Otzma appeals",
+          "url": "https://www.timesofisrael.com/jerusalem-court-holds-preliminary-hearing-on-likud-otzma-election-appeals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-israel-election-1",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Gadi Eisenkot is sworn in as Israel's 15th prime minister after the Knesset approves his minority government 58 to 50, ending Netanyahu's term",
+      "lead": "Gadi Eisenkot was sworn in as prime minister on Thursday night, 10 December, after the Knesset voted 58 to 50 to approve his government, with 12 abstentions and absences (Times of Israel).",
+      "text": "The Times of Israel reported that the coalition comprises Yashar (21 seats), Yesh Atid (5), the Democrats (8), Yisrael Beytenu (7), six breakaway lawmakers from Naftali Bennett's B'Yachad who joined Yashar, and United Torah Judaism (7). It was supported by five of UTJ's seven lawmakers and by the eight-member, Arab-led Ra'am, which includes one Jewish MK, Yoav Segalovitz. Voting against were the rest of Netanyahu's outgoing coalition, UTJ lawmakers Meir Porush and Eliakim Stark, and three members of Eisenkot's original bloc: Yisrael Beytenu MK Sharon Sharabi, Yashar MK Elyasaf Peretz and Bennett, who cited opposition to concessions on ultra-Orthodox enlistment and reliance on Arab parties. Likud MK Nir Barkat was absent, and the 11 members of the Joint List abstained. The day before, Yashar had secured a coalition agreement with UTJ, which included commitments on ultra-Orthodox enlistment and education. In the new cabinet, Eisenkot is also interior and religious services minister, holding those posts so they can go to Shas if it joins; Avigdor Liberman is defense minister and acting prime minister; Yair Golan is public security minister and deputy prime minister; Yair Lapid is foreign minister; Liran Avisar Ben Horin is finance minister, described as Israel's first female finance minister; Oded Forer is justice minister; and Yitzhak Goldknopf of UTJ is housing minister. Seven deputy ministers were approved on 14 December. Netanyahu, now opposition leader, pledged to bring down the coalition.",
+      "sources": [
+        {
+          "name": "Times of Israel: Eisenkot sworn in as 15th prime minister",
+          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+        },
+        {
+          "name": "Times of Israel: ministers in Eisenkot's government",
+          "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-israel-election-1",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Eisenkot's cabinet unanimously approves a framework for advancing draft exemptions for ultra-Orthodox yeshiva students, as promised to United Torah Judaism",
+      "lead": "Prime Minister Gadi Eisenkot's cabinet unanimously approved a resolution on Sunday, 20 December, setting up a framework for granting military draft exemptions to ultra-Orthodox yeshiva students and a committee to regulate the matter (Times of Israel).",
+      "text": "The Times of Israel said the decision is part of the coalition agreement with United Torah Judaism, and that it drew criticism because Eisenkot's bloc had made fighting the exemptions a central part of its election campaign. The committee, whose members were appointed by Defense Minister Avigdor Liberman, is chaired by former Air Force commander Eliezer Shkedi and includes representatives of professional bodies and the Attorney General's Office. It is to examine the army's personnel needs, service tracks for ultra-Orthodox soldiers, ways to expand military and civilian service, oversight and enforcement, and draft targets, and to report to the defense minister within two months. According to a draft circulated the week before, the committee would have the power to grant an unlimited number of exemptions; the final text's treatment of that point was not confirmed here. Bennett criticized the government over concessions to the Haredi party, and Liberman said he would push to raise mandatory service to 36 months. On Saturday night, 19 December, thousands of Netanyahu supporters rallied in Tel Aviv ([map](https://www.google.com/maps/search/?api=1&query=32.0853,34.7818)) against the government, and the protest turned violent. Police said 43 officers were wounded, 13 of them hospitalized, and scores of rioters were arrested (The Guardian). Netanyahu urged supporters to fight \"in the streets and everywhere\" to bring down the government. Eisenkot said on Sunday, \"We will not surrender to violence,\" and asked opposition leaders to \"act responsibly.\" Public Security Minister Yair Golan accused Netanyahu of \"fuelling hatred, violence, and chaos.\"",
+      "sources": [
+        {
+          "name": "Times of Israel: cabinet approves framework for Haredi draft exemptions",
+          "url": "https://www.timesofisrael.com/eisenkots-cabinet-approves-framework-for-advancing-ultra-orthodox-draft-exemptions/"
+        },
+        {
+          "name": "The Guardian: Eisenkot condemns violence at right-wing protests",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-israel-election-1",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Eisenkot meets Trump at Mar-a-Lago and says they agreed not to allow Iran to develop chemical weapons; Netanyahu claims Eisenkot canceled a planned strike on Iran, which Eisenkot's party denies",
+      "lead": "At their first in-person meeting, at Mar-a-Lago on Tuesday, 22 December, President Trump and Prime Minister Gadi Eisenkot agreed not to allow Iran to develop chemical weapons and to revive a joint effort on strategy toward Iran, Eisenkot said afterward (Axios).",
+      "text": "Axios reported that Eisenkot proposed reestablishing a joint US-Israeli strategic working group on Iran, which has not met in more than a year, and that national security adviser Nitzan Alon would work with Secretary of State Marco Rubio to schedule a first meeting. Trump said he had no \"immediate plan\" for renewed strikes on Iran. On Syria, Trump proposed dialogue toward an agreement; Eisenkot later told Israeli reporters that \"no issue of withdrawal came up,\" said Israel has no territorial claims in Syria, and ruled out a withdrawal before satisfactory security arrangements (Al Jazeera). Trump said publicly that Israel \"no longer\" needs US money, and Eisenkot warned that a sharp stop in aid in 2027 would create a serious problem for the defense budget (ynet). The day before the trip, Netanyahu said that on 9 December, while still caretaker prime minister, he had ordered the army to prepare a massive unilateral strike on Iran, and that Eisenkot and Liberman canceled the preparations. A Yashar spokesperson said \"no preparations for an attack were called off and no attack was canceled,\" and Eisenkot said on the way to the US that Netanyahu had not told him of any such plan during the handover (Axios; Times of Israel headline). On Wednesday, 23 December, the Knesset approved its committee lineup, 61 to 44, giving Arab-party lawmakers three chairmanships, and the Health Committee elected Joint List MK Ahmad Tibi, a physician, as its chairman, the first Arab lawmaker to lead that committee; right-wing opposition lawmakers protested, and Otzma Yehudit leader Itamar Ben Gvir called the government \"a Palestinian government\" (Jerusalem Post; Times of Israel). Eisenkot described the visit to his faction as \"a first and very successful state visit.\"",
+      "sources": [
+        {
+          "name": "Axios: Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons"
+        },
+        {
+          "name": "Axios: Netanyahu claims he ordered Iran strike",
+          "url": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
+        },
+        {
+          "name": "Al Jazeera: Trump puts Israeli withdrawal from Syria on the table",
+          "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table"
+        },
+        {
+          "name": "Jerusalem Post: Arab MKs to chair three committees",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919151"
+        },
+        {
+          "name": "Times of Israel: Tibi becomes first Arab MK to chair Health Committee",
+          "url": "https://www.timesofisrael.com/tibi-a-physician-becomes-1st-arab-mk-to-chair-health-committee-drawing-right-wing-ire/"
+        },
+        {
+          "name": "ynet: Eisenkot and Netanyahu meet for an hour and a half",
+          "url": "https://www.ynet.co.il/news/article/syotthowxx"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-israel-election-1",
+      "edition": "2026-12-25",
+      "section": "israel-election",
+      "headline": "Eisenkot briefs Netanyahu for 90 minutes after the US visit; 13 arrested at a right-wing protest in Jerusalem as protests continue outside coalition lawmakers' homes",
+      "lead": "On Friday morning, 25 December, Prime Minister Gadi Eisenkot met opposition leader Benjamin Netanyahu for an hour and a half, with the military secretary present throughout, to brief him after the meeting with President Trump (ynet).",
+      "text": "ynet reported that Eisenkot had invited Netanyahu to an update meeting after returning from Mar-a-Lago, and that on Thursday he had also briefed the security cabinet. ynet noted that Eisenkot had said he would need to find out from Netanyahu what had been agreed earlier with the White House about US security aid. On Thursday, 24 December, police said at least 13 people were arrested in Jerusalem ([map](https://www.google.com/maps/search/?api=1&query=31.7765,35.2054)) for disturbing public order and trying to assault officers at a right-wing rally near the entrance to the city; two were arrested for attacking an officer, one for throwing a stick at an officer, and one had brass knuckles (Jerusalem Post). In Rehovot, a driver was arrested after pulling a gun on protesters. Police arrested a 35-year-old Acre resident for threatening Yashar MK Yonatan Shalev and his family during a protest outside Shalev's home, and protesters from the group \"Iron Wall\" stood outside Yashar MK Shira Shapiro's home in Jerusalem. On 23 December, Hebrew outlets including Walla and Israel Hayom reported 14 arrests in Ofakim, where a policewoman was lightly hurt by stones (headlines only).",
+      "sources": [
+        {
+          "name": "ynet: Eisenkot and Netanyahu met for an hour and a half",
+          "url": "https://www.ynet.co.il/news/article/syotthowxx"
+        },
+        {
+          "name": "Jerusalem Post: thirteen arrested in Jerusalem",
+          "url": "https://www.jpost.com/israel-news/article-919325"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "Lebanese and Israeli military delegations resume talks by videoconference on the \"pilot zones,\" with only three villages included so far",
+      "lead": "Lebanese and Israeli military delegations resumed negotiations remotely on Thursday, 10 December, under US auspices, after several weeks of interruption (L'Orient Today).",
+      "text": "L'Orient Today reported that the videoconference was expected to focus on the \"pilot zones\" framework, meant to allow a gradual Israeli withdrawal from southern Lebanon alongside deployment of the Lebanese Army and the dismantling of Hezbollah's military infrastructure. It was the first meeting of the military delegations since an October session at US Central Command headquarters in Tampa, which produced no statement. Only three villages have been included in the framework launched on 20 July: Froun, Srifa and Zawtar Gharbieh, and only Zawtar Gharbieh had been partly occupied by the Israeli army. The last political round, in Rome on 4 to 6 August, did not extend the framework to more localities. No concrete result of the 10 December meeting was reported in the sources read.",
+      "sources": [
+        {
+          "name": "L'Orient Today: Lebanese and Israeli military delegations hold remote talks",
+          "url": "https://today.lorientlejour.com/article/1557340/lebanese-and-israeli-military-delegations-hold-remote-talks.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "EUSM Lebanon watch: the EU Council appoints Italian Brigadier General David Colussi to head the military part of the EU Support Mission in Lebanon",
+      "lead": "The Council of the European Union on Tuesday, 16 December, appointed Brigadier General David Colussi to head the military component of the EU Support Mission in Lebanon (EUSM Lebanon), effective immediately (L'Orient Today, citing the Council statement).",
+      "text": "Robert Boer, a Dutch national appointed in October, leads the civilian component, which aims to strengthen the Internal Security Forces and port-security governance, through 31 October 2027. The mission's official launch and deployment require a separate Council decision after operational planning is complete. L'Orient Today noted that the mission, which aims to train and strengthen the Lebanese Army and security forces, is distinct from UNIFIL. The Council's own press release could not be opened because the site showed a browser check. No official or unofficial Israeli reaction to these appointments was found in the Hebrew and English searches run for this update.",
+      "sources": [
+        {
+          "name": "L'Orient Today: EU appoints heads of EUSM Lebanon components",
+          "url": "https://today.lorientlejour.com/article/1557983/eu-appoints-heads-of-civilian-and-military-components-of-support-mission-in-lebanon.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "UN Security Council adopts Resolution 2844: UNIFIL's mandate ends on 31 December 2026, and the Council plans to decide by 31 March 2027 on future support for Lebanon",
+      "lead": "The Security Council on Friday, 18 December, adopted Resolution 2844 (2026) by 13 votes to none, with China and Russia abstaining, authorizing UNIFIL to carry out more tasks during its drawdown and withdrawal (UN meetings coverage, republished by GlobalSecurity.org).",
+      "text": "The resolution reaffirms that UNIFIL's mandate ends on 31 December 2026, followed by an orderly withdrawal, with liquidation to begin no later than 31 December 2027. During the withdrawal, UNIFIL may keep giving demining, engineering and maritime support to the Lebanese Armed Forces, report major developments south of the Litani River, and keep liaison between Lebanese and Israeli forces; the text says these activities are not an extension of the mandate. The Council said it intends to decide by 31 March 2027 on future multilateral support to Lebanon. France's representative, who introduced the draft, called it \"a first step of a new international architecture\" to prevent a security vacuum in southern Lebanon.",
+      "sources": [
+        {
+          "name": "UN Security Council: Resolution 2844 (2026), via GlobalSecurity.org",
+          "url": "https://www.globalsecurity.org/military/library/news/2026/12/mil-261218-unsc02.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "Hezbollah holds its largest rally yet in Beirut against disarmament; Naim Qassem demands the expulsion of the US ambassador, and a shooting afterward kills at least one supporter",
+      "lead": "Nearly 200,000 Hezbollah supporters gathered in downtown Beirut on Sunday, 20 December, according to AFP as cited by L'Orient Today, to protest the government's policy on disarming the group; other estimates, including Saudi channel Al Hadath, put the turnout at tens of thousands.",
+      "text": "In a televised address, Hezbollah Secretary General Naim Qassem said \"it is the people, not the government or the president,\" who determine the state's position, threatened to keep mobilizing \"without limits or red lines,\" and called for the expulsion of US Ambassador Michel Issa (L'Orient Today). Much of his speech concerned the government's decision to refer the Dahr al-Baidar case, involving seized explosives linked to Hezbollah, to the Judicial Council. President Joseph Aoun said on X that he had \"never acted on the instructions of any foreign party\" and that the state \"alone holds the decision over war and peace.\" As the crowd dispersed, gunfire targeted Hezbollah supporters in Beirut's Cola area. Al Jazeera reported one killed and 23 injured; L'Orient Today cited initial reports of at least two killed. The army said it arrested the suspect. The protests began in early December.",
+      "sources": [
+        {
+          "name": "L'Orient Today: Hezbollah stages massive Beirut rally",
+          "url": "https://today.lorientlejour.com/article/1558395/hezbollah-stages-massive-beirut-rally-as-qassem-challenges-state-aoun-rejects-accusations-at-least-2-supporters-killed-in-cola.html"
+        },
+        {
+          "name": "Al Jazeera: Lebanon's president hits back at Hezbollah",
+          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "Sweida (Syria): Sheikh Hikmat al-Hijri renews his call for self-determination and an independent civil state, thanks Israel, and asks for safe international corridors",
+      "lead": "Sheikh Hikmat al-Hijri, the Druze spiritual leader in Sweida, said on Monday, 21 December, in a statement ahead of the end of the year, that he remains committed to self-determination and an independent state in Sweida (Shafaq News, which said it reviewed the statement).",
+      "text": "Al-Hijri asked the international community and UN organizations to work to open safe international corridors, in coordination with his allies, to get past the siege and improve living conditions. He thanked Israel for what he described as the Israeli army's intervention that helped save residents during the July 2025 violence, and praised the Druze in Israel. He said freeing and rebuilding the villages he called occupied, and the safe return of their residents, are fixed goals, and announced preparations for new civil, administrative, service and economic institutions run by local specialists as a basis for a transition to an independent civil state. The Jordanian site Madar al-Sa'a, translating a Turkish report, said the statement was al-Hijri's first since Gadi Eisenkot became Israel's prime minister, and that Salim Abdel Baqi, the Syrian government's security director in Sweida, said after a visit to Jordan that a \"decisive announcement\" would soon put an end to separatist groups, which he called \"cheap tools.\"",
+      "sources": [
+        {
+          "name": "Shafaq News (Arabic): al-Hijri renews call for self-determination",
+          "url": "https://shafaq.com/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D9%8A-%D9%8A%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D9%8A%D8%B1-%D9%88%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D9%81%D8%AA%D8%AD-%D9%85%D9%85%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%85%D9%86%D8%A9-%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7"
+        },
+        {
+          "name": "Madar al-Sa'a (Arabic): al-Hijri and warning from Damascus",
+          "url": "https://alsaa.net/article/660812/%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "Macron spends Christmas with French UNIFIL troops and meets President Aoun in Beirut, calling for a new multinational mission after UNIFIL leaves",
+      "lead": "After spending Christmas Eve with French UNIFIL peacekeepers in southern Lebanon, French President Emmanuel Macron met Lebanese President Joseph Aoun at Baabda on Tuesday, 22 December, to support him and prepare for the period after UNIFIL (RFI, with AFP).",
+      "text": "RFI reported that Macron, near the end of his term, argued for a new multinational mission to avoid a \"security vacuum\" after UNIFIL withdraws. On Monday evening he again called on Hezbollah to give up its weapons and on Israel to withdraw, saying the regional conflict \"is an impasse.\" RFI noted that Hezbollah's protest movement, launched in early December, opposes the disarmament set out in the June agreement between Israel and Lebanon under US auspices, and that Israel links its withdrawal from areas of southern Lebanon to that disarmament. This was Macron's fourth official visit to Lebanon.",
+      "sources": [
+        {
+          "name": "RFI: Macron meets Aoun to prepare for after UNIFIL",
+          "url": "https://www.rfi.fr/fr/france/20261222-liban-emmanuel-macron-rencontre-%C3%A0-beyrouth-le-pr%C3%A9sident-joseph-aoun-pour-pr%C3%A9parer-l-apr%C3%A8s-finul"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "Sweida (Syria) and the Druze: an Israeli Druze official warns that ending Israel's protection of Syria's Druze without guarantees would cause a \"crisis of confidence\"; Israel-Syria talks are expected to resume within weeks",
+      "lead": "Lt.-Col. (res.) Akram Mansour, director of the Situation Room for the Druze Community in Israel, told the Jerusalem Post on Wednesday, 23 December, that if Israel withdrew its protection of the Druze of southern Syria without \"credible and internationally monitored security guarantees,\" it would risk renewed violence against Sweida and a \"crisis of confidence\" among Israel's own Druze.",
+      "text": "Mansour spoke after a Syrian security source and a government member told Kan, Israel's public broadcaster, that Damascus, with support from Amman, was pressing Israel to declare that it does not support the people of Sheikh Hikmat al-Hijri. He said, \"We are not opposed to diplomatic agreements or normalization,\" but that an agreement \"must not come at the expense of the Druze population in southern Syria.\" After his meeting with Trump, Eisenkot told Israeli reporters that no issue of withdrawal from Syria came up, that Israel has no territorial claims there, and that he ruled out withdrawal before satisfactory security arrangements (Al Jazeera). Trump said he believed Israel would give the land back. Israel Hayom reported on 24 December, citing two US diplomatic sources, that Israel-Syria talks are expected to resume within weeks under full US mediation; a Damascus source told Kan that talks would stall without steps by Eisenkot, and that Syria wants Israel to end support for the Druze faction and leave some southern positions (as summarized by Israel.com). Israel Hayom's own page refused automated access.",
+      "sources": [
+        {
+          "name": "Jerusalem Post: Israeli Druze official warns of crisis of confidence",
+          "url": "https://www.jpost.com/middle-east/article-919140"
+        },
+        {
+          "name": "Al Jazeera: Trump puts Israeli withdrawal from Syria on the table",
+          "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table"
+        },
+        {
+          "name": "Israel.com: Israel and Syria expected to resume talks within weeks",
+          "url": "https://www.israel.com/news/israel-and-syria-expected-to-resume-talks-within-weeks-with-us-mediating"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-lebanon-1",
+      "edition": "2026-12-25",
+      "section": "lebanon",
+      "headline": "Hezbollah suspends its protests for Christmas after a Christmas tree is burned in Beirut's Martyrs' Square; Prime Minister Salam calls for firmer action against rioters",
+      "lead": "Hezbollah said on Thursday, 24 December, that it was suspending \"all popular mobilisations\" on 24 and 25 December out of consideration for citizens observing Christmas, and warned that the mobilization \"will resume after the occasion has passed\" (Al Jazeera, with AFP).",
+      "text": "On Wednesday a large Christmas tree in Martyrs' Square was set on fire; the Hezbollah protest organizing committee denied its supporters were involved. Local media also showed protesters setting fire to a garden with olive trees near the prime minister's headquarters. Lebanese Forces leader Samir Geagea urged authorities to arrest those who had blocked roads in Christian-majority areas north of Beirut. Prime Minister Nawaf Salam said burning a Christmas tree, olive trees or palm trees \"will not liberate an inch of land,\" and that \"we must respond more firmly to rioting.\" On Christmas Day, L'Orient-Le Jour reported that Israeli strikes continued in southern Lebanon, including an airstrike near Mayfadoun and strikes and artillery fire on Wadi Zebqine, and said the occupied zone extends over more than 600 square kilometers despite the ceasefire in force since the end of June.",
+      "sources": [
+        {
+          "name": "Al Jazeera: Hezbollah pauses protests for Christmas",
+          "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters"
+        },
+        {
+          "name": "L'Orient-Le Jour: no Christmas truce in south Lebanon",
+          "url": "https://www.lorientlejour.com/article/1558836/pas-de-treve-de-noel-au-liban-sud-ou-israel-poursuit-ses-bombardements.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-23-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "Oregon and Virginia sue SpaceX, alleging Grok allowed users to create non-consensual sexualized images",
+      "lead": "In separate lawsuits filed on Monday, 23 November, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of Grok's image features (The Verge).",
+      "text": "The complaints center on Grok Imagine, which lets users generate images and videos. Jones said the tool \"permitted users to routinely create and circulate non-consensual intimate imagery and sexualized images,\" including child sexual abuse material, and the Virginia complaint described the weak safeguards as \"not a failure but a feature.\" These are the states' allegations.",
+      "sources": [
+        {
+          "name": "The Verge: Oregon and Virginia sue SpaceX over Grok deepfakes",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "The FCC approves SpaceX's plan to launch up to 1 million satellites for solar-powered data centers in orbit",
+      "lead": "The Federal Communications Commission, the US regulator for communications, announced on Wednesday, 25 November, that it had authorized SpaceX to launch 1 million satellites for data centers in space (Los Angeles Times).",
+      "text": "The constellation, known as \"Starmind,\" will use solar power, the FCC said. Amazon's Kuiper Systems, Viasat and the American Astronomical Society opposed the application, citing collision risks and concerns about debris and satellite disposal. FCC Chairman Brendan Carr said that companies working on orbital data centers are \"meeting the moment.\"",
+      "sources": [
+        {
+          "name": "Los Angeles Times: SpaceX gets approval for 1 million data center satellites",
+          "url": "https://www.latimes.com/business/story/2026-11-25/spacex-gets-approval-for-1-million-data-center-satellites"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "SpaceX renames Cursor to Grok Build, with a rewritten Agents Window it says is three times more responsive",
+      "lead": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand, 9to5Mac reported on Monday, 30 November, along with a faster desktop interface and an updated terminal app.",
+      "text": "The rebrand follows SpaceX completing its Cursor acquisition in August. Existing editor features, agent sessions and support for third-party models carry over. SpaceX says the rewritten Agents Window loads faster, uses less memory and is three times more responsive; it is in open beta. The Grok Build terminal app adopts Cursor's agent system and adds support for models from Anthropic, Google and open models. 9to5Mac noted that Grok Bot remains the company's dedicated app for general AI agent work. The Cursor changelog page now carries the banner \"Cursor is now Grok Build.\"",
+      "sources": [
+        {
+          "name": "9to5Mac: SpaceX gives Cursor a new name and faster interface",
+          "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "OpenAI and SpaceX agree to keep OpenAI's models available in Grok Build, reversing OpenAI's plan to cut the app off",
+      "lead": "OpenAI and SpaceX reached a deal on Wednesday, 2 December, that lets developers keep using OpenAI's models in Grok Build, the coding app previously called Cursor (WinBuzzer).",
+      "text": "OpenAI had planned to stop supplying the app after SpaceX bought Cursor in August, citing doubts that SpaceX would follow its terms, and had granted a temporary extension on 12 November. WinBuzzer reported that developers on eligible plans can choose GPT-6.2 Astra or Sol, and that the financial terms were not disclosed. OpenAI said the new contract adds stronger protections on how its models and their outputs can be used.",
+      "sources": [
+        {
+          "name": "WinBuzzer: OpenAI reverses decision to cut off Grok Build",
+          "url": "https://winbuzzer.com/2026/12/03/openai-deal-keeps-gpt-models-in-spacex-coding-app-xcxwbn/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "Grok Bot changelog, 23 November to 4 December: event-triggered routines, routines that can buy, voice calls, many new connectors, Apple Health and Pages updates",
+      "lead": "The official Grok Bot changelog lists 17 updates from 23 November to 20 December, after the 20 November release covered in the last edition.",
+      "text": "On 23 November the phone apps gained Library search, photo markup and one card for approvals that arrive together. On 24 November Slack Bots became able to answer in a direct message and sold-out products gained Notify me. On 29 November users could call their Bot from the app, and Try on and passkey approval for purchases were added. On 30 November routines could start from events such as an email, a Slack alert or a pull request, from Slack, GitHub, Teams, Linear, Sentry, PagerDuty, Gmail and webhooks, and a routine the user allows could finish a checkout within a set limit. On 1 December routines became steadier when a Gmail trigger cannot read mail, and a home-screen widget was added. On 2 December dozens of connectors were added, including QuickBooks, PayPal, NetSuite, Microsoft Teams, Google Search Console and Databricks. On 3 December Pages gained comments on any part of a page, data from connected apps, buttons that run routines, and availability on Enterprise teams. On 4 December the Bot could read Apple Health data the user allows, and flight searches appeared as cards.",
+      "sources": [
+        {
+          "name": "Grok Bot changelog",
+          "url": "https://grok.com/product/bot/changelog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "Tesla and SpaceX end merger talks after their special committees fail to agree on terms, including valuation; Grok Build adds multiplayer cloud agents",
+      "lead": "Tesla and SpaceX ended merger talks on Monday, 7 December, after their special committees failed to agree on terms, including valuation (Los Angeles Times).",
+      "text": "The combination would have joined the leading rocket and satellite-internet company with the second-largest electric-vehicle maker. SpaceX said the sides were \"unable to reach agreement on price and other terms.\" Analyst Dan Ives said Tesla \"had to be valued above $475 per share for a deal to get done.\" Tesla shares fell 10 percent to $368.12, and SpaceX shares closed at $128.20, down 3 percent. Neither side owes a breakup fee. The same day, the Cursor changelog, now under Grok Build, announced \"Multiplayer Agents Everywhere you Work\": teammates can mention @Build in Slack or Microsoft Teams, or @cursor on GitHub pull requests, and steer a running cloud agent, which runs under a team-owned service account.",
+      "sources": [
+        {
+          "name": "Los Angeles Times: why Tesla and SpaceX called off merger talks",
+          "url": "https://www.latimes.com/business/story/2026-12-07/tesla-spacex-call-off-merger-talks"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "The New York Times sues SpaceX, alleging Grok was designed to copy its articles and reconstruct its news",
+      "lead": "The New York Times sued SpaceX around midnight on Monday, 7 December, alleging that its chatbot Grok was designed to take breaking news in real time and reconstruct articles (Ars Technica).",
+      "text": "The suit alleges that Grok is marketed as a news substitute, gives users instructions to bypass paywalls, and makes copies of Times articles in real time to ground its answers, and that the Times had put SpaceX Super Intelligence on notice without change. Ars Technica reported that the Times wants Grok models trained on its articles destroyed. These are the Times's allegations; no company response was read.",
+      "sources": [
+        {
+          "name": "Ars Technica: New York Times sues SpaceX over Grok",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "Grok Bot changelog, 8 to 14 December: an in-chat cart, Team Bots, Point and Chat on macOS, restaurant booking, finance cards, and Bots that can publish web apps",
+      "lead": "The changelog for 8 December added an in-chat cart, clearer flight bag and change rules, and trusted certificate settings.",
+      "text": "On 9 December users could hide Bots, and the Bot was set not to call numbers on the Do Not Call list. On 10 December Settings was redesigned, Team Bots could be shared with another team or the whole organization, and routine purchase offers appeared as cards. On 11 December Point and Chat arrived on macOS, Pages gained interactive street maps, and purchase auto-approve could be turned on in chat. On 12 December restaurant picks gained a Reserve button that books a table. On 13 December replies about money could show Spending, Balances and Transactions cards. On 14 December Bots could build and publish web apps from chat, routines could start when new Outlook mail arrives, OneNote could be connected, and people on the X Premium plan got a Bot computer and routines with a weekly allowance.",
+      "sources": [
+        {
+          "name": "Grok Bot changelog",
+          "url": "https://grok.com/product/bot/changelog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "Grok Bot changelog, 15 to 20 December: an Apple Watch app, pull request cards, Read aloud, skill files, and @Bot in Slack threads",
+      "lead": "On 15 December Grok Bot gained an Apple Watch app with complications such as Call your Bot, and product pages gained Similar products.",
+      "text": "On 16 December pull request links began showing a card with status, branches and changed lines, and the 3D viewer gained a cross-section tool. On 18 December Bot replies gained Read aloud, Bots could save skills and notes with files, and a Bot in Microsoft Teams could follow every post in a channel once an admin approves. On 20 December, the latest update listed, users could tag @Bot in any Slack thread and have their own Bot reply there, message @Bot directly in Slack, and use Erase computer in Settings to wipe the Bot's computer so it starts fresh. Most of these features require specific desktop, iPhone or Android versions.",
+      "sources": [
+        {
+          "name": "Grok Bot changelog",
+          "url": "https://grok.com/product/bot/changelog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "Musk and SpaceX deposit two SpaceX shares into the Trump Accounts of more than 9 million children",
+      "lead": "Two shares of SpaceX stock were deposited into the Trump Accounts of more than 9 million children, the Treasury Department announced on Monday, 21 December (CBS News).",
+      "text": "Each active account received one share donated by Elon Musk and one from SpaceX. Children with unclaimed accounts born by 31 December 2026 may still receive the gift if their accounts are claimed by December 2028. CBS News said that if all 70 million eligible accounts are claimed, the donation would exceed $21 billion. A third share was donated earlier in December by SpaceX president Gwynne Shotwell and her husband for children in lower-income areas.",
+      "sources": [
+        {
+          "name": "CBS News: SpaceX shares donated by company and Musk land in Trump Accounts",
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "Starship Flight 16 catches both the booster and the ship, the first time both stages of an orbital rocket have been recovered",
+      "lead": "SpaceX caught its Starship upper stage on Tuesday afternoon, 22 December, just more than 22 hours after catching the Super Heavy booster, the first time it has recovered both parts of the rocket on one mission (Spaceflight Now).",
+      "text": "Flight 16 began a day late after a scrub on Sunday caused by \"a significant leak\" in the ground fueling system. The rocket lifted off from Pad 2 at Starbase, Texas, on Monday, 21 December, at 4:13 p.m. Eastern time. Booster 23 was caught about six and a half minutes later, SpaceX's first catch of a Version 3 booster. Musk wrote on X that it was \"the first time in history that an orbital rocket has been recovered in its entirety\" and that both ship and booster \"will be reflown.\" SpaceX has not yet reflown a Starship upper stage.",
+      "sources": [
+        {
+          "name": "Spaceflight Now: double catch on Starship Flight 16",
+          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-spacex-xai-and-cursor-1",
+      "edition": "2026-12-25",
+      "section": "spacex-xai-and-cursor",
+      "headline": "SpaceX acknowledges for the first time that it slowed Starlink in Ukraine in October, saying Ukraine used it for drones without permission; Kyiv rejects that explanation",
+      "lead": "SpaceX acknowledged on Wednesday, 23 December, that it imposed speed limits on Ukraine's use of Starlink in October, saying Kyiv did not have permission to use the network for drone warfare (Al Jazeera).",
+      "text": "SpaceX said it acted after learning that connections supplied under a US Air Force contract were possibly being used for drone operations, and that the agreement \"explicitly\" prohibited such use. Ukraine said drones had been included in its contracts and that it had never been told it was misusing the service. Al Jazeera reported that when the limits appeared in mid-October, Ukrainian drones became too slow to intercept jet-powered Russian drones. The earlier edition recorded Musk saying the limits applied to commercial Starlink and that Starshield is run by the US government.",
+      "sources": [
+        {
+          "name": "Al Jazeera: SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-trump-and-xi-1",
+      "edition": "2026-12-25",
+      "section": "trump-and-xi",
+      "headline": "A week after the Shenzhen summit, the US proposes new Section 301 tariffs of up to 20 percent on China over excess industrial capacity",
+      "lead": "The United States proposed additional tariffs on 14 economies, including China, on Wednesday, 25 November, a week after Xi Jinping met Donald Trump in Shenzhen (South China Morning Post).",
+      "text": "The proposed duties, from a Section 301 investigation into excess industrial capacity, would add to existing 10 or 12.5 percent duties imposed in July over forced labor, bringing total levies on targeted economies to between 15 and 20 percent. China faces up to 20 percent, while the European Union, Japan and South Korea are capped at 15 percent. These were proposals, and the sources read did not say whether they have since taken effect.",
+      "sources": [
+        {
+          "name": "South China Morning Post: US proposes new tariffs on China",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3375801/us-proposes-new-20-tariffs-china-week-after-trump-xi-summit"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-trump-and-xi-1",
+      "edition": "2026-12-25",
+      "section": "trump-and-xi",
+      "headline": "At the G20 in Florida, Trump and Xi hold a private dinner of more than two and a half hours; Washington later calls Beijing's account of Trump's Taiwan remarks \"inaccurate\"",
+      "lead": "During a private dinner with Xi Jinping lasting more than two and a half hours at the G20 summit in Florida, Trump signaled that Washington was open to expanding chip exports to China, according to a statement released by Beijing (South China Morning Post).",
+      "text": "Beijing's statement said Trump stated that US policy toward Taiwan remains unchanged and that \"the United States does not support the ideas and actions of the leader of the Taiwan region.\" On 17 December a US State Department official said, \"that is an inaccurate quote from China's foreign ministry,\" and that \"our policy on Taiwan has not changed\" (Taipei Times). Trump told Reuters that Taiwan was not much discussed. China's Foreign Ministry said it had already released its statement and had nothing to add. The dinner was the leaders' fourth meeting of 2026.",
+      "sources": [
+        {
+          "name": "South China Morning Post: Beijing says Trump offered Xi more chips",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
+        },
+        {
+          "name": "Taipei Times: US says China inaccurately quoted Trump on Taiwan",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869728"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-trump-and-xi-1",
+      "edition": "2026-12-25",
+      "section": "trump-and-xi",
+      "headline": "The US and China extend their trade truce by six months, to 10 July 2027",
+      "lead": "The United States and China extended their trade truce by six months, to 10 July 2027, Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said on Wednesday, 23 December (CNN).",
+      "text": "Bessent and Greer said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.\" China's Ministry of Commerce said on Thursday that the two sides agreed to extend the joint arrangements reached in Kuala Lumpur, which the two leaders confirmed in Busan in October 2025, from 10 January 2027 to 10 July 2027, \"under the strategic guidance\" of the consensus reached at their meeting in Miami (gov.cn). CNN reported that Beijing's ministry said the extension would \"inject greater certainty and stability\" into trade ties, and that under the 2025 deal the US held off on tech restrictions and China backed down on rare earth controls. CNN calls the arrangement the Busan Agreement.",
+      "sources": [
+        {
+          "name": "CNN: US and China extend trade truce by another six months",
+          "url": "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce"
+        },
+        {
+          "name": "gov.cn: China, U.S. agree to extend arrangement to July 2027",
+          "url": "https://english.www.gov.cn/news/202612/24/content_WS6b2cce2ac6d00ca5f9a0f182.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-trump-and-xi-1",
+      "edition": "2026-12-25",
+      "section": "trump-and-xi",
+      "headline": "Trump says he will sign the export-control bill restricting advanced AI chips, despite reservations; no report of the signature was found by 25 December",
+      "lead": "President Trump told NBC News on Thursday, 24 December, that despite his misgivings he will sign sweeping new export controls that Congress passed unanimously: \"I think it's a bill that can cause lots of problems but I'm going to sign it.\"",
+      "text": "Trump said he would sign \"soon, as it gets sent to me.\" He had earlier warned that the bill could cause a trade war. At Mar-a-Lago he said, \"a lot of the details are up to the president,\" and \"we want to guard our elite chips. But other chips we want to sell\" (CNN). China had warned of countermeasures after Congress passed the bill, according to several outlets' headlines. No report that Trump had signed the bill was found in searches on 25 December, so whether it has been signed is unconfirmed.",
+      "sources": [
+        {
+          "name": "NBC News: Trump will sign export controls bill despite reservations",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        },
+        {
+          "name": "CNN: Trump says he'll sign bill restricting export of advanced chips",
+          "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-17-belle-burden-2",
+      "edition": "2026-12-25",
+      "section": "belle-burden",
+      "headline": "\"Strangers\" is named one of TIME's 100 Must-Read Books of 2026, and Audible lists its audiobook among its best of 2026",
+      "lead": "TIME included Belle Burden's memoir \"Strangers: A Memoir of Marriage\" in its 100 Must-Read Books of 2026, published on 17 November. The next day, Kirkus Reviews reported that Audible had named the audiobook, written and narrated by Burden, among its best audiobooks of 2026.",
+      "text": "These are year-end list placements, not new reporting about Burden herself. No new news about the Netflix adaptation was found after 17 November.",
+      "sources": [
+        {
+          "name": "TIME",
+          "url": "https://time.com/collection/must-read-books/2026/strangers/"
+        },
+        {
+          "name": "Kirkus Reviews",
+          "url": "https://www.kirkusreviews.com/news-and-features/articles/audible-names-best-audiobooks-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-belle-burden-1",
+      "edition": "2026-12-25",
+      "section": "belle-burden",
+      "headline": "Vogue's Best Books of 2026 includes \"Strangers\" and says it became \"the volume in everyone's bag\"",
+      "lead": "Vogue's year-end list, \"The Best Books of 2026,\" dated 22 December, includes \"Strangers: A Memoir of Marriage.\" The introduction says 2026 \"was the same year that Belle Burden's Strangers became the volume in everyone's bag.\"",
+      "text": "The review says the book grew out of Burden's 2023 essay in The New York Times series Modern Love, and notes that she is the granddaughter of Babe Paley.",
+      "sources": [
+        {
+          "name": "Vogue",
+          "url": "https://www.vogue.com/article/best-books-of-2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-colombia-and-israel-1",
+      "edition": "2026-12-25",
+      "section": "colombia-and-israel",
+      "headline": "El País: the rush to open Colombia's embassy in Jerusalem left consular services in Tel Aviv, and Colombia paid rent on both sites for October and November",
+      "lead": "El País reported on 21 November that Colombia's embassy in Jerusalem was inaugurated on 14 October, but consular services for Colombians were still being provided in Tel Aviv, about 66 kilometers away.",
+      "text": "The paper says Colombia paid rent on both the former embassy in Tel Aviv and the new one in Jerusalem during October and November, and that the two months together cost more than $80,000.",
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/america-colombia/2026-11-21/la-premura-por-abrir-la-embajada-en-jerusalen-plantea-dudas-sobre-el-servicio-a-los-colombianos-en-israel.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-colombia-and-israel-1",
+      "edition": "2026-12-25",
+      "section": "colombia-and-israel",
+      "headline": "Israel and Colombia hold their first senior-level defense talks in three years in Bogotá, and Tania Gilinski presents her credentials as Colombia's ambassador to Israel",
+      "lead": "Israel's Defense Ministry said an Israeli delegation led by Brig. Gen. (res.) Yair Kulas, head of its International Defense Cooperation Directorate (SIBAT), held a strategic defense dialogue in Bogotá with Colombian Defense Minister Gen. (ret.) Jorge Eduardo Mora. The ministry described it as the first senior-level defense meeting of its kind between the two countries in three years (The Jerusalem Post, 30 November).",
+      "text": "Defensa.com says the talks covered how to counter drone threats, methods for integrating military capabilities, and cooperation with Colombian industry, and that the two sides agreed on a roadmap. On 30 November, Tania Gilinski presented her credentials as Colombia's ambassador to Israel to President Isaac Herzog (Semana).",
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-916544"
+        },
+        {
+          "name": "Defensa.com",
+          "url": "https://www.defensa.com/colombia/israel-colombia-retoman-cooperacion-militar-tras-tres-anos-hoja"
+        },
+        {
+          "name": "Semana",
+          "url": "https://www.semana.com/mundo/articulo/tania-gilinski-presento-sus-credenciales-como-embajadora-de-colombia-en-israel/202612/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-colombia-and-israel-1",
+      "edition": "2026-12-25",
+      "section": "colombia-and-israel",
+      "headline": "Colombia's Council of State annuls the decrees that banned coal exports to Israel",
+      "lead": "Colombia's Council of State, the country's highest court for disputes over government decisions, annulled decrees 1047 of 2024 and 949 of 2025, which had banned thermal coal exports to Israel under former president Gustavo Petro (El Espectador, 5 December).",
+      "text": "Seguimiento reports that the ruling was issued on 26 November. The court found that the government had exceeded its powers and had disregarded the free trade agreement between Colombia and Israel. The case was brought by the Fundación para el Estado de Derecho and the late senator Miguel Uribe Turbay, among others. The De la Espriella government had already lifted the ban by decree in October, so the ruling removes the legal basis of the ban rather than reopening trade for the first time.",
+      "sources": [
+        {
+          "name": "El Espectador",
+          "url": "https://www.elespectador.com/judicial/consejo-de-estado-anula-decretos-con-los-que-petro-prohibio-exportar-carbon-a-israel/"
+        },
+        {
+          "name": "Seguimiento",
+          "url": "https://seguimiento.co/colombia/2026/12/04/consejo-de-estado-anulo-los-decretos-que-prohibian-exportar-carbon-colombiano-a-israel"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-colombia-and-israel-1",
+      "edition": "2026-12-25",
+      "section": "colombia-and-israel",
+      "headline": "After Israel's change of government, Israel's ambassador says relations with Colombia have tightened, and the Palestinian ambassador says she is concerned by Colombia's decisions in Israel's favor",
+      "lead": "Israel's ambassador to Colombia, Vivian Aisen, told Caracol Radio on 11 December that relations between Israel and Colombia have tightened since ties were restored, and said she hoped the new Israeli government would succeed in recovering Israel's image in the world.",
+      "text": "On 16 December, the ambassador of the State of Palestine to Colombia, Suad Ahmad Hasan Soboh, told the same program that she was concerned by decisions of the De la Espriella government in Israel's favor. She pointed to Colombia's vote against a UN committee resolution on Palestinian sovereignty over natural resources and to the move of the embassy to Jerusalem.",
+      "sources": [
+        {
+          "name": "Caracol Radio (Israeli ambassador)",
+          "url": "https://caracol.com.co/2026/12/11/ojala-el-nuevo-gobierno-logre-recuperar-la-imagen-de-israel-en-el-mundo-embajadora-en-colombia/"
+        },
+        {
+          "name": "Caracol Radio (Palestinian ambassador)",
+          "url": "https://caracol.com.co/2026/12/16/embajadora-de-palestina-manifesto-preocupacion-por-decisiones-de-colombia-a-favor-de-israel/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-colombia-and-israel-1",
+      "edition": "2026-12-25",
+      "section": "colombia-and-israel",
+      "headline": "Presidents De la Espriella and Herzog speak by phone: Herzog condemns the attack in Pasto, and the two agree to strengthen security cooperation",
+      "lead": "On 18 December, Colombian President Abelardo de la Espriella spoke by phone with Israeli President Isaac Herzog. Herzog condemned the attack on De la Espriella in Pasto on 9 December and offered Israel's experience in security (Caracol Radio).",
+      "text": "Caracol Radio says the two agreed to move forward on cooperation in security and the fight against terrorism. The same day, De la Espriella also spoke with Ukrainian President Volodymyr Zelensky about an anti-drone shield for Colombia (El Espectador).",
+      "sources": [
+        {
+          "name": "Caracol Radio",
+          "url": "https://caracol.com.co/2026/12/18/escudo-antidrones-y-lucha-antiterrorista-detalles-de-llamadas-con-ucrania-e-israel/"
+        },
+        {
+          "name": "El Espectador",
+          "url": "https://www.elespectador.com/politica/avanzamos-en-cooperacion-para-un-escudo-antidrones-de-la-espriella-hablo-con-zelenski-de-ucrania-y-con-isaac-herzog-de-israel/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-israeli-data-centers-2",
+      "edition": "2026-12-25",
+      "section": "israeli-data-centers",
+      "headline": "Mega Or signs a third agreement with Nebius, for 134 megawatts of data-center capacity in Beit Shemesh and Masmiya",
+      "lead": "Mega Or signed an additional agreement with the cloud company Nebius to provide 134 megawatts of computing capacity across two data centers, one under construction in Beit Shemesh and one planned in Masmiya in the Yoav Regional Council (CTech, 19 November).",
+      "text": "Mega Or estimates the new agreement will bring in about NIS 550 million a year once the sites are full, and expects both to be completed by the end of the second quarter of 2028. CTech notes that the Masmiya site does not yet have approval for a grid connection, and that the Electricity Authority has frozen the handling of that application. This item is dated the same day as the last earlier item in this section and was not included then.",
+      "sources": [
+        {
+          "name": "CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/zrt5oaw9s"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nebius-expands-israel-data-center-lease-with-mega-or-by-134mw/"
+        },
+        {
+          "name": "Map: Beit Shemesh (OpenStreetMap coordinates)",
+          "url": "https://www.google.com/maps/search/?api=1&query=31.7462140,34.9886825"
+        },
+        {
+          "name": "Map: Masmiya junction (approximate, OpenStreetMap coordinates)",
+          "url": "https://www.google.com/maps/search/?api=1&query=31.7605940,34.7846896"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-israeli-data-centers-1",
+      "edition": "2026-12-25",
+      "section": "israeli-data-centers",
+      "headline": "Yavne: businessman Eitan Yohananoff bought a 65-dunam site in the northern industrial zone for NIS 393 million to build a large data center",
+      "lead": "The local site Yavne Sheli reported on 26 November that businessman Eitan Yohananoff, known for the supermarket chain that bears his name, bought a site of about 65.5 dunams in Yavne's northern industrial zone for NIS 393 million, with the aim of building a large data center there.",
+      "text": "The site says economic media reported that the planned data center would use tens of megawatts, with the potential to exceed 100 megawatts. Eight members of the city council warned of heavy strain on the electricity system, harm to reliable supply for residents, and worse air pollution.",
+      "sources": [
+        {
+          "name": "Yavne Sheli (Hebrew)",
+          "url": "https://www.myavne.co.il/articles/%D7%A2%D7%9C-%D7%A9%D7%98%D7%97-%D7%A9%D7%9C-65-%D7%93%D7%95%D7%A0%D7%9D-%D7%97%D7%95%D7%95%D7%AA-%D7%A9%D7%A8%D7%AA%D7%99%D7%9D-%D7%A2%D7%A0%D7%A7%D7%99%D7%AA-%D7%9E%D7%AA%D7%95%D7%9B%D7%A0%D7%A0/"
+        },
+        {
+          "name": "Map: Yavne (OpenStreetMap coordinates)",
+          "url": "https://www.google.com/maps/search/?api=1&query=31.8768863,34.7382974"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-israeli-data-centers-1",
+      "edition": "2026-12-25",
+      "section": "israeli-data-centers",
+      "headline": "Nvidia commits to supply 200,000 processors to four companies that lease data-center space in Israel by 2030",
+      "lead": "Nvidia announced agreements with four AI cloud companies, Nebius, Crusoe, Highrise AI and SDS, to deploy more than 200,000 Nvidia processors in Israel in stages by 2030 (Globes, 30 November; Data Center Dynamics, 1 December).",
+      "text": "Globes estimates the deals at 450 to 500 megawatts and $25 billion to $30 billion, and says about half the processors, 100,000, are expected to go to SDS by 2029. Globes also reported that the Electricity Authority stopped issuing electricity licenses to data-center developers in July and that these had not yet resumed. The earlier item of 11 November covered the national AI strategy's goal of about 300,000 processors; this is Nvidia's own supply commitment.",
+      "sources": [
+        {
+          "name": "Globes (English)",
+          "url": "https://en.globes.co.il/en/article-nvidia-to-fuel-massive-ai-infrastructure-expansion-in-israel-1001565656"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-israeli-data-centers-1",
+      "edition": "2026-12-25",
+      "section": "israeli-data-centers",
+      "headline": "The National Economic Council attacks the Electricity Authority's freeze on data-center connections and proposes a \"bring your own power\" policy",
+      "lead": "On 2 December the National Economic Council, headed by Avi Simhon, published its position on data centers. It accused the Electricity Authority of a \"regime of complete freeze\" in handling requests to connect new data centers, and called for the freeze to be lifted as quickly as possible (Globes).",
+      "text": "The council proposed that data centers that supply their own additional power, such as solar power with storage or a gas-fired plant, should get priority access to the grid. Lobby 99, a public-interest lobbying group, published the opposite position: keep the freeze until a new government makes a basic decision, and allow data centers only in the periphery. Globes said the Authority had published a hearing on a policy that would allow 1,300 megawatts of additional connections beyond the 2,000 already approved, but that it had not yet taken effect. No report of a final Authority decision after the freeze's planned end on 7 December was found.",
+      "sources": [
+        {
+          "name": "Globes (Hebrew)",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001565973"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-israeli-data-centers-1",
+      "edition": "2026-12-25",
+      "section": "israeli-data-centers",
+      "headline": "The Finance Ministry and the National AI Directorate sign a NIS 2.59 billion, six-year deal with Nebius for AI computing power, to be supplied from outside Israel",
+      "lead": "The Finance Ministry and the National AI Directorate signed an agreement worth NIS 2.59 billion with the cloud provider Nebius, Globes reported on 22 December. Over six years the state will buy access to computing power based on advanced Nvidia processors, for researchers, public bodies and companies, with service expected from November 2027.",
+      "text": "Globes says the infrastructure that will provide the service will operate outside Israel, in order to reduce dependence on local infrastructure, and that an interim site in Israel will be used if the overseas site cannot deliver on time. The announcement did not name the country where the site will be.",
+      "sources": [
+        {
+          "name": "Globes (Hebrew)",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001568450"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-israeli-data-centers-1",
+      "edition": "2026-12-25",
+      "section": "israeli-data-centers",
+      "headline": "Serverz, the Kfar Saba data center owned by Rani Zim and Kardan-Gav Yam, signs a hosting deal worth about NIS 8 million a year",
+      "lead": "Serverz, a data center in Kfar Saba owned jointly by Rani Zim Shopping Centers (50 percent) and Kardan-Gav Yam, signed a hosting agreement with a company belonging to an international technology group traded on Nasdaq, the real-estate site Zirat Nadlan reported on 24 December.",
+      "text": "The customer will receive 1.8 megawatts, delivered in three stages between 1 January and 1 June 2027, for expected revenue of about NIS 8 million a year. The customer has an exclusive option to expand to 4 megawatts, which would raise revenue to about NIS 18 million a year. The customer was not named.",
+      "sources": [
+        {
+          "name": "Zirat Nadlan (Hebrew)",
+          "url": "https://zirat-nadlan.co.il/articles/%D7%94%D7%A1%D7%9B%D7%9D-%D7%90%D7%99%D7%A8%D7%95%D7%97-%D7%97%D7%93%D7%A9-%D7%9C%D7%97%D7%95%D7%95%D7%AA-%D7%94%D7%A9%D7%A8%D7%AA%D7%99%D7%9D-%D7%A9%D7%9C-%D7%A8%D7%A0%D7%99-%D7%A6%D7%99%D7%9D-%D7%95"
+        },
+        {
+          "name": "Map: Kfar Saba (OpenStreetMap coordinates)",
+          "url": "https://www.google.com/maps/search/?api=1&query=32.1773471,34.9074590"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-uk-breakup-politics-1",
+      "edition": "2026-12-25",
+      "section": "uk-breakup-politics",
+      "headline": "Project Scotland, a new Scottish independence network formed by Independence Forum Scotland and Yes United, launches on St Andrew's Day",
+      "lead": "The National reported on 29 November that Project Scotland, formed by the existing groups Independence Forum Scotland and Yes United, would be launched the next day, St Andrew's Day, to build a \"national network\" of pro-independence groups.",
+      "text": "The group is overseen by unpaid trustees rather than a single leader, including former SNP minister Alex Neil and former SNP MSP Dave Thompson. It says the independence cause is \"stalled\" and that it wants to unify and re-energize the movement.",
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenational.scot/news/26772607.new-scottish-independence-organisation-project-scotland-launched/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-uk-breakup-politics-1",
+      "edition": "2026-12-25",
+      "section": "uk-breakup-politics",
+      "headline": "Wales: Prime Minister Burnham rejects further powers for the Welsh Government, YesCymru protests, and constitutional experts challenge his decision",
+      "lead": "In a letter to First Minister Rhun ap Iorwerth, Prime Minister Andy Burnham said he was \"not persuaded\" by the case for transferring policing, justice, the Crown Estate or rail infrastructure to Wales, Nation.Cymru reported on 21 November. YesCymru, the Welsh independence campaign, said Wales was being treated \"like a child.\"",
+      "text": "On 26 November the BBC reported that four constitutional experts who led earlier reviews of Wales's constitution, Professor Laura McAllister, Sir Paul Silk, Lord Thomas of Cwmgiedd and Lord Rowan Williams, wrote that Burnham had given no evidence-based argument against further devolution. Burnham offered deeper devolution of employment support instead. The dispute is about devolution rather than a referendum; Plaid Cymru has ruled out seeking an independence referendum in this Senedd term.",
+      "sources": [
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nation.cymru/news/wales-is-not-a-child-westminster-is-not-our-parent-campaigners-condemn-burnhams-rejection-of-further-powers-for-wales/"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c6wy4kld882zo"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-uk-breakup-politics-1",
+      "edition": "2026-12-25",
+      "section": "uk-breakup-politics",
+      "headline": "MPs vote down an SDLP bill that would have required the Northern Ireland Secretary to set out the criteria for calling a border poll",
+      "lead": "MPs rejected a bill from the SDLP, the nationalist party led by Claire Hanna, that would have required the Northern Ireland Secretary to lay before Parliament the criteria for calling a referendum on whether Northern Ireland stays in the United Kingdom or joins a united Ireland (The National, 8 December).",
+      "text": "The law requires a border poll if the Northern Ireland Secretary believes a majority would likely support reunification, but it does not define how that judgment is made. Hanna said the bill was \"no attempt to move the goalposts but simply to clarify the rules of the game.\"",
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenational.scot/news/26799735.mps-vote-call-exact-criteria-irish-reunification-poll/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-uk-breakup-politics-1",
+      "edition": "2026-12-25",
+      "section": "uk-breakup-politics",
+      "headline": "The Scottish Government consults on making voting compulsory, which could apply to a future independence referendum held under an act of the Scottish Parliament",
+      "lead": "A Scottish Government consultation on electoral reform includes the option of compulsory voting in Scottish Parliament elections, council elections and referendums held under an act of the Scottish Parliament, The National reported on 16 December.",
+      "text": "The National notes that the 2014 independence referendum was held under an act of the Scottish Parliament after Westminster granted the power, so a future referendum run the same way could become compulsory. The consultation says the SNP government does not have a \"set view\" on the issue.",
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenational.scot/news/26824317.snp-consider-compulsory-voting-holyrood-elections-indyref2/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-uk-breakup-politics-1",
+      "edition": "2026-12-25",
+      "section": "uk-breakup-politics",
+      "headline": "Twenty-one members of the US Congress ask Northern Ireland Secretary Chris Bryant to spell out what would trigger a border poll; the Irish government welcomes US support",
+      "lead": "Twenty-one members of the US Congress, Democrats and Republicans, wrote to Chris Bryant, the Secretary of State for Northern Ireland, asking him to state which conditions must be met before he calls a border poll, RTÉ reported on 17 December. The letter was led by Congressman Brendan Boyle.",
+      "text": "On 18 December an Irish government spokesperson welcomed the support of the US Congress for the Good Friday Agreement, and said the agreement makes it the Northern Ireland Secretary's role to judge whether the condition for holding a border poll is met.",
+      "sources": [
+        {
+          "name": "RTÉ (letter)",
+          "url": "https://www.rte.ie/news/world/2026/1217/1603306-united-ireland-us/"
+        },
+        {
+          "name": "RTÉ (Irish government response)",
+          "url": "https://www.rte.ie/news/ireland/2026/1218/1603433-us-good-friday-agreement/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-greenland-2",
+      "edition": "2026-12-25",
+      "section": "greenland",
+      "headline": "The Danish parliament approves the US–Greenland–Denmark defense agreement by 109 votes to 0",
+      "lead": "On Thursday, 19 November, the Danish parliament (the Folketing) approved the security and defense agreement between Denmark, Greenland and the United States. Danish public broadcaster DR reported that 109 members voted in favor and none against.",
+      "text": "The agreement, signed in New York on 22 September, amends and supplements the 1951 defense agreement and opens the way for American defense areas at Narsarsuaq and Mestersvig. DR and Arctic Today say approval by the two parliaments does not let the United States decide on its own to build new military facilities, and that the terms for the two defense areas still have to be agreed. Greenland's parliament had approved the agreement earlier in November by 16 votes to none, with seven abstentions (Arctic Today). The official parliament website refused automated reading, so the vote count is taken from DR and Arctic Today.",
+      "sources": [
+        {
+          "name": "DR (Danish)",
+          "url": "https://www.dr.dk/nyheder/politik/folketinget-stemmer-groenland-aftale"
+        },
+        {
+          "name": "Arctic Today",
+          "url": "https://www.arctictoday.com/danish-parliament-ratifies-expanded-us-military-access-to-greenland/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-greenland-1",
+      "edition": "2026-12-25",
+      "section": "greenland",
+      "headline": "Greenland's prime minister says the United States has given no details on the two planned bases, as implementation talks begin",
+      "lead": "Greenlandic Prime Minister Jens-Frederik Nielsen told AFP that the United States had not yet said how large the two new bases at Narsarsuaq and Mestersvig would be, what they are for, or when they would be built, The Local Denmark reported on 10 December.",
+      "text": "Nielsen said the parties were \"in an implementing phase\" and that discussions were under way in the permanent committee on how to move forward. Diplomats from Greenland, Denmark and the United States met for the first time on 8 December to discuss the way forward. Reuters reported on 9 December that Greenland was also seeking a permanent NATO mission on the island; the Reuters page could not be opened, so that point rests on the headline and search excerpts.",
+      "sources": [
+        {
+          "name": "The Local Denmark",
+          "url": "https://www.thelocal.dk/20261210/greenland-pm-needs-to-know-american-intentions-for-new-military-bases"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-greenland-1",
+      "edition": "2026-12-25",
+      "section": "greenland",
+      "headline": "Trump says Greenland is \"now ours\" forever; Prime Minister Nielsen replies that the agreement \"contains NOTHING about ownership or control\"",
+      "lead": "At the end of the G20 summit in Florida on 15 December, US President Donald Trump said, \"Greenland is now ours,\" and \"We have Greenland now forever\" (Arctic Today, 16 December).",
+      "text": "Nielsen wrote on Facebook the next day: \"Greenland does not belong to the U.S. Not now and not forever.\" He said the September agreement is about security and cooperation and \"contains NOTHING about ownership or control. NOTHING.\" Arctic Today notes that the agreement does not transfer territory and reaffirms the sovereignty of the Kingdom of Denmark, but that it has no end date.",
+      "sources": [
+        {
+          "name": "Arctic Today",
+          "url": "https://www.arctictoday.com/trump-says-greenland-is-now-ours-forever-pm-says-deal-gives-us-no-ownership/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-greenland-1",
+      "edition": "2026-12-25",
+      "section": "greenland",
+      "headline": "Greenland's prime minister says his government prepared for the possibility that the United States might seize him during the crisis",
+      "lead": "Jens-Frederik Nielsen told DR that during the crisis with the United States, his government prepared for scenarios in which the United States might take him, Sermitsiaq reported on 21 December, citing Ritzau.",
+      "text": "Nielsen said, \"We must be able to run the country no matter what happens.\" Foreign Minister Múte B. Egede said the leaders had planned not to be in the same place at the same time. Both said concern grew after the US operation in Venezuela in January, when American forces took Nicolás Maduro to the United States.",
+      "sources": [
+        {
+          "name": "Sermitsiaq (Danish)",
+          "url": "https://www.sermitsiaq.ag/samfund/naalakkersuisut-formand-forberedte-sig-pa-amerikansk-kidnapning/2460729"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-greenland-1",
+      "edition": "2026-12-25",
+      "section": "greenland",
+      "headline": "In a Christmas call with US troops, Trump says the United States has \"total control\" of Greenland: \"You call it ownership if you like\"",
+      "lead": "During a Christmas call with US service members, President Trump said, \"Now we have total control. You call it ownership if you like, but we've signed an agreement, lock, stock and barrel forever. It's a permanent agreement\" (Anadolu Agency, 25 December).",
+      "text": "Anadolu notes that the agreement allows new US defense areas at Narsarsuaq and Mestersvig and bars non-NATO countries from military installations in Greenland, but does not transfer sovereignty. This repeats the ownership claim Nielsen rejected on 16 December.",
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.anews.com.tr/world/2026/12/25/trump-claims-greenland-deal-gives-us-total-control"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-non-latin-script-digitization-1",
+      "edition": "2026-12-25",
+      "section": "non-latin-script-digitization",
+      "headline": "A Syriac grammar by Bar Ebroyo, long thought lost, is identified in a digitized manuscript from a monastery in Kerala",
+      "lead": "The Institute of Semitic Studies at Freie Universität Berlin announced on 9 December that a grammatical poem by the Syriac Orthodox scholar Bar Ebroyo (Bar Hebraeus), long regarded as lost, had been identified in a manuscript in the digital collections of the Hill Museum and Manuscript Library.",
+      "text": "The work, \"Kṯoḇo da-Bleṣuṣiṯo\" (\"The Book of the Spark\"), was found by Dr. Yousef Kouriyhe. The manuscript is dated 25 January 1910, was copied by Mathew Konat, and is held at Gethsemane Dayra Monastery in Piramadom, Kerala. The poem has 161 stanzas on Syriac grammar.",
+      "sources": [
+        {
+          "name": "Freie Universität Berlin",
+          "url": "https://www.geschkult.fu-berlin.de/en/e/semitistik/aktuelles/2026-12-09-kthobo-da-blesusito.html"
+        },
+        {
+          "name": "SyriacPress",
+          "url": "https://syriacpress.com/blog/2026/12/15/long-lost-work-by-syriac-scholar-bar-%CA%BFebroyo-bar-hebraeus-rediscovered-in-indian-manuscript-collection/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-non-latin-script-digitization-1",
+      "edition": "2026-12-25",
+      "section": "non-latin-script-digitization",
+      "headline": "The MiDRASH project makes the full text of more than 3,000 Hebrew-script manuscripts from Paris, Oxford and the Vatican searchable online",
+      "lead": "The MiDRASH project, funded by the European Research Council, announced on 13 and 14 December that anyone can now read and search the full text of more than 3,000 manuscripts written in Hebrew characters from the Bibliothèque nationale de France, the Bodleian Library in Oxford and the Vatican Apostolic Library.",
+      "text": "The project says the texts include about 39 million words that have never been published, across science, philosophy, commentary, mysticism, grammar, ethics and law, as well as translations from Arabic and Latin. The partners are the École Pratique des Hautes Études, Tel Aviv University and Bar-Ilan University, with the National Library of Israel and the University of Haifa. The results were presented at a conference at Tel Aviv University on 13 and 14 December.",
+      "sources": [
+        {
+          "name": "MiDRASH project",
+          "url": "https://www.midrash.eu/2026/12/14/ai-reveals-treasures-of-thousands-of-medieval-manuscripts-in-the-erc-synergy-project-midrash/"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/history/article-918305"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-non-latin-script-digitization-1",
+      "edition": "2026-12-25",
+      "section": "non-latin-script-digitization",
+      "headline": "India tells Parliament that more than 1.35 million manuscripts have been digitized under Gyan Bharatam, but only about 260 are machine-readable",
+      "lead": "Culture Minister Gajendra Singh Shekhawat told the Lok Sabha, the lower house of India's parliament, that as of 16 December the National Digital Repository held more than 1.35 million (13.5 lakh) digitized manuscripts, of which only 260 had machine-readable text produced by optical character recognition (Hindustan Times, 22 December).",
+      "text": "The Hindustan Times says that is about two in every 10,000 digitized manuscripts, and that the rest exist only as scanned images. The ministry said a separate portal for public participation in transcription is \"not under consideration.\" Swarajya later reported the ministry's figures as of 18 December: more than 1.374 million digitized manuscripts, including 270 with machine-readable text.",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/scanned-not-read-just-260-of-indias-13-5-lakh-digitised-manuscripts-are-machine-readable-centre-says-101797931239282.html"
+        },
+        {
+          "name": "Swarajya",
+          "url": "https://swarajyamag.com/culture/gyan-bharatam-mission-over-1374-lakh-manuscripts-digitised-270-converted-into-machine-readable-text"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-trenton-1",
+      "edition": "2026-12-25",
+      "section": "trenton",
+      "headline": "Trenton is on track to record its fewest homicides in 27 years, with nine so far in 2026",
+      "lead": "Trenton is set to record its fewest homicides in 27 years, according to Mayor Reed Gusciora, PIX11 reported on 19 November. Nine homicides had been recorded in 2026, and the city was on track to finish the year with its lowest homicide rate since 1999.",
+      "text": "The mayor's office credits a larger police force, with 52 officers added since 2025, the Trenton Community Street Teams run with Isles Inc., and a Real Time Crime Center shared with county and state police. The figures come from the mayor's office.",
+      "sources": [
+        {
+          "name": "PIX11",
+          "url": "https://pix11.com/news/trenton-n-j-to-record-fewest-homicides-in-27-years/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-trenton-1",
+      "edition": "2026-12-25",
+      "section": "trenton",
+      "headline": "Novella Center for Entrepreneurship holds the second Demo Day for its Trenton startup accelerator",
+      "lead": "On 17 December the Novella Center for Entrepreneurship held the second Demo Day for the Trenton cohort of its Conscious Venture Lab accelerator, where founders pitched to investors and community partners, the Trenton Journal reported on 18 December.",
+      "text": "The event was held at Mill One in neighboring Hamilton Township. The Journal notes that the first cohort included 13 startups, four of them based in Trenton, and that MyMonitor.AI moved from Philadelphia to Trenton after taking part. The article does not say how many companies in the second cohort are based in Trenton.",
+      "sources": [
+        {
+          "name": "Trenton Journal",
+          "url": "https://trentonjournal.com/novella-center-for-entrepreneurship-hosts-2nd-trenton-demo-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-trenton-1",
+      "edition": "2026-12-25",
+      "section": "trenton",
+      "headline": "Trenton prepares Patriots Week for 26 to 31 December, marking 250 years since the Battles of Trenton",
+      "lead": "Trenton is preparing a Patriots Week from 26 to 31 December 2026 for the 250th anniversary of George Washington's crossing of the Delaware and the Battles of Trenton, the Trenton Journal reported on 10 December. More than 800 historical reenactors are expected across the regional commemorations.",
+      "text": "The program includes reenactments of the First and Second Battles of Trenton on 26 December, guided battlefield tours, lectures and period music. It is a community history event expected to bring visitors to the city.",
+      "sources": [
+        {
+          "name": "Trenton Journal",
+          "url": "https://trentonjournal.com/trenton-prepares-for-historic-patriots-week-and-celebration-of-americas-250th-anniversary/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-hashiloach-1",
+      "edition": "2026-12-25",
+      "section": "hashiloach",
+      "headline": "HaShiloach publishes issue 47 (Tevet 5787, December 2026), including an essay on Israel's \"security trilemma\" that also appears in English",
+      "lead": "The Hebrew journal HaShiloach has published issue 47, dated Tevet 5787 (December 2026). Its site posted articles from the issue on 16 December. This is the first item in this section.",
+      "text": "The issue includes Yehoshua Weinstein on a biblical alternative to the Greek theory of regimes; Danny Orbach and Yitzhak Karov on Israel's \"security trilemma,\" the argument that Israel can achieve only two of three aims at once: protecting its citizens, protecting its soldiers, and preventing its enemies from growing stronger; Efraim Podoksik on 130 years since the first HaShiloach; Eyal Hashkes on economic sanctions against Israel; Raphael Ben Levi on the Middle East after the war with Iran; and Yehuda Taub on the failure of Israeli industrialization. The English edition published \"Israel's Security Trilemma\" on 22 December.",
+      "sources": [
+        {
+          "name": "HaShiloach, issue 47 (Hebrew)",
+          "url": "https://hashiloach.org.il/issue/hashiloach-issues/issue-47/"
+        },
+        {
+          "name": "HaShiloach English: Israel's Security Trilemma",
+          "url": "https://en.hashiloach.org.il/israels-security-trilemma/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-carney-case-1",
+      "edition": "2026-12-25",
+      "section": "carney-case",
+      "headline": "Jordan will allow Gardaí to testify in any trial there over the killing of Jamey Carney",
+      "lead": "Jordan will allow Irish police (Gardaí) to testify in any potential prosecution in Jordan relating to the murder of Jamey Carney in Killarney, Radio Kerry reported on 24 December, citing the Irish Independent.",
+      "text": "Radio Kerry says Jordan has indicated that any prosecution should take place in Amman, and that Irish authorities are attempting to extradite Ahmad al-Saqar, a 28-year-old Jordanian national who is a person of interest. He has been detained in Jordan for almost five months. According to the Irish Independent, as cited by Radio Kerry, Jordan will consider evidence gathered by the Gardaí, including officers giving evidence by video link or in person. The Irish Independent page could not be opened directly.",
+      "sources": [
+        {
+          "name": "Radio Kerry",
+          "url": "https://www.radiokerry.ie/news/gardai-to-be-allowed-testify-in-potential-trial-in-jordan-relating-to-murder-of-woman-in-killarney-511492"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-cypherboria-4",
+      "edition": "2026-12-25",
+      "section": "cypherboria",
+      "headline": "Weekly check of secondary sources: GematResearch publishes a Sarkonian mesh-tag calculator, chi calls Land \"too orthodox,\" and Colder Cybernetics writes on the CCRU and Gnostic Calvinism",
+      "lead": "GematResearch posted on 22 November that it had published a new CCRU-related tool, a Sarkonian mesh-tag calculator, online and as a code repository, and on 18 December posted an Android version of the calculator that it said it made with Claude.",
+      "text": "On 19 December, chi (@chithinksonline) wrote: \"Nick Land is unfortunately too orthodox to recognize the evil God.\" Colder Cybernetics (@cold_cyber_) posted on the section's themes several times: on 23 November that accelerationism is about the time structure of capitalism, as opposed to \"transcendental miserablism\"; on 5 December that \"90s drum and bass was always the music of Ccru/accelerationism\"; on 11 December that future nonhuman intelligence acting \"retrochronically\" is \"the same as a Gnostic-Calvinist phenomenon\"; and on 18 December, \"The right answer surely is in Gnostic Calvinism.\" Nothing new was found from @Mortal_Series (latest post 15 November), PHYTHAGRAM (latest 9 November), D.W. Pasulka (latest 14 November), ReynoldsRetro (newest post still 11 October), Retrochronic, Brandon Peterson's Truth is Christ site since the KJV Compare refresh already covered, or Jacques Vallée's site. AOElection posted mainly gematria replies. AmurakaHidden's invitation to Land was already covered through Land's reply on 16 December. Eric Hadley, @4dimensionapp and @thenightshirt posted nothing on the section's themes. The Night Sea Journey episode on Land and the CCRU (20 December) was already covered on 21 December.",
+      "sources": [
+        {
+          "name": "GematResearch on X: Sarkonian mesh-tag calculator",
+          "url": "https://x.com/GematResearch/status/2124559388484743666"
+        },
+        {
+          "name": "GematResearch on X: Android calculator",
+          "url": "https://x.com/GematResearch/status/2133988807401685043"
+        },
+        {
+          "name": "chi on X",
+          "url": "https://x.com/chithinksonline/status/2134154577192894786"
+        },
+        {
+          "name": "Colder Cybernetics on X: drum and bass",
+          "url": "https://x.com/cold_cyber_/status/2129245053193433456"
+        },
+        {
+          "name": "Colder Cybernetics on X: Gnostic Calvinism",
+          "url": "https://x.com/cold_cyber_/status/2133832294272303115"
         }
       ]
     }

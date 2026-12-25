@@ -1,53 +1,464 @@
 {
  "title": "Mars Tracker",
- "updated": "2026-11-22 06:07",
- "checked": "22 Nov 2026",
+ "updated": "2026-12-25 14:30",
+ "checked": "25 Dec 2026",
  "course_url": "https://tomgassistant-png.github.io/scholar/mars-exploration-course.html",
  "narrative": [
-  "Where things stand on 22 November 2026. Two NASA rovers are on the surface: Curiosity and Perseverance. New on 22 November: NASA said on 19 November that Perseverance has paused its science work. On 30 October its main UHF radio (the radio that sends large amounts of data through orbiters passing overhead) stopped responding, and the backup radio turned out to send at only about half power; the rover is stable and talks straight to NASA's big antennas on Earth at a much lower data rate, and NASA hopes it returns to science by the end of November. In the same update NASA said the Mars Odyssey orbiter, at Mars since 2001, has its instruments off because one of its reaction wheels (spinning wheels that turn the spacecraft) stopped; if the wheel cannot be recovered, Odyssey has fuel to steer with its thrusters for only one to two months, and NASA aims to bring it back to work in the last week of November (NASA; Space.com, 20 November). Curiosity is driving again: its team blog (posted 17 November) says the drilling work at \"Nazca\" is done and the rover is climbing Mount Sharp again, past rocks crossed by small polygon-shaped ridges. Earlier: Perseverance set a new distance record on 11 October (45.22 km, past the 45.16 km that NASA's Opportunity rover drove), and on 24 October it drilled its first new rock sample in more than a year, \"Singita\", which NASA's team blog (posted 9 November) says may be among the oldest rocks in the rover's collection. Curiosity drilled a new hole at a block called \"Nazca\" on 20 October, its 49th (NASA blog, posted 9 November; a NASA picture collage of all 49 holes, published 16 November U.S. time, now agrees, though the mission page's older feature picture still shows 42); a newer blog (posted 11 November) says the team finished its work at Nazca and planned, on 6 November, to drive away and rejoin its route south. New on 17 November: NASA's Perseverance team blog (posted 16 November) says a cluster of very bright rocks at \"Idubi\" is rich in hydrated silica (silica, the material of quartz and opal, with water bound into it), which forms in water and is good at preserving traces of tiny life; a close study is under way. A study published on 16 November in PNAS (Proceedings of the National Academy of Sciences, a U.S. science journal), led by Heather Franz of NASA Goddard, uses 13 years of Curiosity's measurements of carbon dioxide in the air of Gale crater to argue that extremely thin films of water form on the surface or in the soil in the warm seasons (indirect evidence; Crossref record of the paper; Gizmodo). Japan's Martian Moons eXploration probe (MMX) launched on 20 October and is on its way; JAXA says its critical first days in space are done and the spacecraft is healthy, and on 10 November Japan's public broadcaster NHK reported that JAXA's MMX development lead told a Japanese space conference the probe is about 6 million km from Earth and flying smoothly; on 30 October the French space agency CNES woke the small Idefix rover riding on MMX for a planned test, which went well. Arrival at Mars is August 2027 per ESA, NASA and NASASpaceFlight; JAXA's press kit gives only \"fiscal year 2027\" (April 2027 to March 2028). NASA published (26 October) the first measurements on Mars of the very fine dust that future crews would have to deal with. NASA's four-person, yearlong Mars simulation on Earth (CHAPEA) ended on 31 October, when the crew left the pretend Mars base in Houston after 378 days; NASA says a follow-on program could start as soon as August 2027 [aspirational]. NASA's twin ESCAPADE orbiters are now on their way to Mars: each flew close past Earth and fired its engine for about 9 minutes, the first on 7 November and the second on 9 November, and NASA says both maneuvers went flawlessly (NASA, 9 November; UC Berkeley, which runs the mission, agrees). They reach Mars on 7 and 9 September 2027. NASA now says on the record that it will study new ways to bring Perseverance's samples to Earth: at a NASA town hall for planetary scientists on 12 November, George Tahu, NASA's program executive for Mars exploration, said an internal team, the Perseverance Sample Retrieval Architecture (PSRA) team, starts in January 2027 and should give a high-level plan and recommendations by the end of 2027, and a NASA spokesperson described the team in a statement (both reported by SpacePolicyOnline, 12 November). This is a study, not a funded mission. Two space reporters, Irene Klotz of Aviation Week (9 November) and Leonard David (10 and 11 November), had first reported the plan from a 9 November NASA talk. New on 15 November: SpaceX caught the upper stage of its Starship rocket (the \"ship\") with the arms of its Texas launch tower at about 23:20 Israel time on 14 November (4:20 PM U.S. Eastern), after 14 trips around Earth on Flight 15, an Earth-orbit test. It is the first time a Starship upper stage has come back from orbit and been caught (SpaceX; Space.com; CNBC; SpacePolicyOnline). The booster was not caught: it ended an engine burn early because of a low-fuel alarm and came down in the Gulf of Mexico, cause still under study (SpaceX). Flight 15 had launched at 00:47 Israel time on 14 November. Starship is the rocket SpaceX says it will one day fly to Mars; refueling it in orbit, which a Mars trip needs, has not yet been shown (SpacePolicyOnline) [aspirational]. New on 13 November: SpaceNews reported (12 November) that a privately funded Mars orbiter from the rocket company Relativity Space, planned for launch in 2028 and carrying NASA's Aeolus instruments for Martian weather, will offer powerful onboard computing and communications for its instruments; Relativity's own page adds a radar to map shallow underground ice and a radio relay for rovers [aspirational]. On 7 November NASA said JPL will build a nuclear-powered Moon rover, PROMISE, from spare parts and test models of the Curiosity and Perseverance Mars rovers, for launch in late 2028 [aspirational]. ESA marked ten years of its Trace Gas Orbiter (TGO) at Mars on 19 October. New on 29 October: a NASA-funded study in the journal Science dates a meteorite from Mars found in the Sahara, \"Teghaza 001\", to more than 4.1 billion years ago, making it one of the oldest pieces of Mars known. New on 4 November: ESA's Trace Gas Orbiter has found hydrogen chloride gas coming from fresh cracks on the Alba Mons volcano, a possible sign that Mars still has warm magma underground (not proof of eruptions). NASA's review board report on the lost MAVEN orbiter blames a computer reboot followed by a faulty gyroscope.",
-  "Budget and Congress: a stopgap funding law keeps NASA at its 2026 level of $24.4 billion through 11 December 2026. The White House asked for $18.8 billion for 2027, and the House committee bill kept NASA flat at $24.4 billion. New on 13 November: the Senate Appropriations Committee released its own 2027 bill for NASA (a draft from its Commerce-Justice-Science subcommittee, not yet voted on): $24.874 billion, a little above 2026, with $7.43 billion for science (SpacePolicyOnline; AIP). For Mars, the committee's report, as quoted by SpacePolicyOnline, rejects the proposed shutdown of the Mars Odyssey orbiter and of U.S. support for Mars Express, gives $98.6 million for NASA's part in ESA's Rosalind Franklin rover and the requested $110 million for Mars Future Missions including SkyFall, and supports Mars Sample Return only as part of the Moon-to-Mars human program, \"rather than as a standalone science mission\". Mars Sample Return (bringing Perseverance's rock tubes to Earth) was cancelled and has no replacement plan; NASA's Mars program executive George Tahu said on 12 November that a one-year NASA study of new ways to return the samples (PSRA) begins in January 2027, with recommendations by the end of 2027 (SpacePolicyOnline; a study, not a funded mission). Two bid protests (formal challenges to a contract award) are now open at the Government Accountability Office (GAO) against NASA's Mars Telecommunications Network award to Blue Origin; the second was filed on 23 October. Democrats won both the House and the Senate in the 3 November elections and take over on 3 January 2027; the current Republican-led Congress, back at work on 9 November, still has to pass the 2027 spending bills or extend the stopgap past 11 December; the House plans to stop for the year on 17 December and the Senate on 18 December, dates that could change (SpacePolicyOnline, 8 November). A White House proclamation on 3 November speaks of Americans on Mars but sets no date or money. Checked 22 November: no vote and no new figure for NASA this week; Congress.gov's status table (updated 17 November) shows no 2027 spending bill enacted, so the 11 December deadline stands. On 18 November the Senate Commerce Committee approved the nominees for NASA's chief financial officer and inspector general (SpacePolicyOnline).",
+  "Where things stand on 25 December 2026. Two NASA rovers are on the surface: Curiosity and Perseverance. The biggest change since 22 November is in orbit: NASA's Mars Odyssey orbiter, at Mars since 2001 and the longest-working spacecraft at another planet, ran out of fuel and ended its mission on 7 December. After one of its reaction wheels (spinning wheels that turn the spacecraft) stopped in early November, the team had hoped to keep it pointing with its thrusters, but on 6 December a pressure drop in the fuel tanks showed the fuel was nearly gone, and engineers sent an end-of-mission command on 7 December (NASA, 8 December; Ars Technica, 9 December). NASA's Mars Reconnaissance Orbiter and ESA's Trace Gas Orbiter remain as the main relays that pass rover data to Earth (Ars Technica).",
+  "Perseverance is back at work. After checkouts in late November, NASA cleared its backup UHF radio (the radio that sends large amounts of data through orbiters passing overhead) for limited use, and science work resumed on 1 December. The backup still sends at about half power but can carry roughly 70 to 80 percent of the normal amount of data. Limited use of the main UHF radio resumed after a full relay test with the Mars Reconnaissance Orbiter on 3 December, and normal use began on 9 December. The team is preparing to grind a small patch into a new rock to study it (NASA, 8 and 11 December). NASA's team blog (18 December) shows that patch, called \"Tsipale\", ground on 10 December (sol 2064; a sol is one Martian day, about 24 hours 39 minutes). On 8 December the rover sent a symbolic thank-you message to Odyssey (NASA, 11 December). NASA's traverse file (a list of the rover's stopping points) shows 45.28 km (28.14 miles) driven by sol 2072 (18 December), and raw pictures run to sol 2078 (24 December).",
+  "Curiosity set a record on 23 December (sol 5112): it passed Opportunity's 5,111 sols and became the longest-operating mission on the surface of Mars, and NASA released a selfie taken on 11 and 17 December to mark it. The selfie shows the rover in a valley nicknamed \"Valle Grande\", where it recently drilled a rock sample studded with rice-grain-size flakes of crystallized sediment (NASA JPL, 23 December). The team blog for the holiday plan (posted 23 December) says the rover is studying a darker, harder layer of bedrock along a ridge and will drive on sol 5123. In Congress, a new stopgap funding law, signed on 12 December, keeps the government funded through 19 March 2027 (SpacePolicyOnline). On 18 December the Government Accountability Office (GAO, the U.S. Congress's audit office, which also rules on challenges to contract awards) denied both protests by Rocket Lab against NASA's award of the Mars Telecommunications Network relay orbiter to Blue Origin (GAO dockets). The same day the Senate passed the NASA Authorization Act of 2026 (H.R. 7273), which the House had passed 413 to 10 on 16 December; it was presented to the President on 22 December (Congress.gov). An authorization bill sets policy but does not provide money. SpacePolicyOnline reports that the bill directs NASA to establish a Mars Sample Return mission to bring back scientifically selected samples and to submit a plan and timeline, but that money cannot be committed until Congress approves the cost estimate. On 15 December ESA's member states, meeting in Rome, said ESA will give priority to the Rosalind Franklin rover, scheduled for launch in 2028, and prepare studies for a future European Mars orbiter and, later, a precision lander (ESA) [aspirational]. Japan's MMX probe, on its way to Mars, finished in-space checks of several instruments, including its first pictures of Mars from about 170 million km away, released on 16 December (JAXA MMX blog). SpaceX's Starship Flight 16, an Earth-orbit test and not a Mars flight, launched on 21 December, and on 22 December SpaceX caught both the booster and the ship with its launch tower, which the company calls the first time an entire orbital launch system was recovered (SpaceX) [aspirational for Mars].",
   "Plans from companies and agencies are goals, not funded schedules, unless the entry says otherwise. They are marked [aspirational]. Facts I could not match to a second source are marked [unconfirmed]. A sol is one Martian day, about 24 hours 39 minutes."
  ],
  "whats_new": [
   {
-   "edition": "2026-11-22",
-   "text": "Perseverance has paused its science work. On 30 October its main UHF radio, which sends large amounts of data through orbiters to Earth, stopped responding, and the backup radio turned out to send at only about half power. The rover is stable and talks directly to NASA's big antennas on Earth at a lower data rate; NASA hopes it returns to science by the end of November.",
+   "edition": "2026-12-25",
+   "text": "NASA's Mars Odyssey orbiter ended its mission on 7 December 2026, after 25 years at Mars, when it ran out of fuel following the failure of a reaction wheel (a spinning wheel that turns the spacecraft).",
    "links": [
     [
-     "NASA: Perseverance and Odyssey technical issues, 19 Nov",
-     "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
+     "NASA, 8 Dec",
+     "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
     ],
     [
-     "Space.com, 20 Nov",
-     "https://www.space.com/astronomy/mars/trouble-at-mars-nasas-perseverance-rover-odyssey-orbiter-halt-science-work-due-to-glitches"
+     "NASA Odyssey mission page",
+     "https://science.nasa.gov/mission/odyssey/"
     ]
    ],
-   "detail_url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
+   "detail_url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
   },
   {
-   "edition": "2026-11-22",
-   "text": "Mars Odyssey, NASA's orbiter at Mars since 2001, has its instruments off because one of its reaction wheels (spinning wheels that turn the spacecraft) stopped. If the wheel cannot be recovered, it has fuel to steer with its thrusters for only one to two months; NASA aims to bring it back to work in the last week of November.",
+   "edition": "2026-12-25",
+   "text": "Perseverance is back at science work: it resumed on 1 December using its backup radio, and normal use of its main radio began on 9 December (NASA).",
    "links": [
     [
-     "NASA: Perseverance and Odyssey technical issues, 19 Nov",
-     "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
+     "NASA, 11 Dec",
+     "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
     ]
    ],
-   "detail_url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
+   "detail_url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
   },
   {
-   "edition": "2026-11-22",
-   "text": "Curiosity is on the move again: its team blog (posted 17 November) says the drilling work at \"Nazca\" is done and the rover is climbing Mount Sharp again, past rocks crossed by small polygon-shaped ridges.",
+   "edition": "2026-12-25",
+   "text": "On 23 December (sol 5112, a sol being one Martian day) Curiosity became the longest-operating mission on the surface of Mars, passing the 5,111 sols of Opportunity (NASA JPL).",
    "links": [
     [
-     "Curiosity blog, sols 5070-5076",
-     "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/"
+     "NASA JPL, 23 Dec",
+     "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
     ]
    ],
-   "detail_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/"
+   "detail_url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+  },
+  {
+   "edition": "2026-12-25",
+   "text": "On 18 December the Government Accountability Office denied both of Rocket Lab's protests against NASA's award of the Mars Telecommunications Network relay orbiter to Blue Origin (GAO dockets).",
+   "links": [
+    [
+     "GAO docket B-424825.1",
+     "https://www.gao.gov/docket/b-424825.1"
+    ],
+    [
+     "GAO docket B-424825.2",
+     "https://www.gao.gov/docket/b-424825.2"
+    ]
+   ],
+   "detail_url": "https://www.gao.gov/docket/b-424825.1"
+  },
+  {
+   "edition": "2026-12-25",
+   "text": "Congress passed the NASA Authorization Act of 2026, which directs NASA to establish a Mars Sample Return mission and submit a plan, with money for building it held back until Congress approves a cost estimate (SpacePolicyOnline). The bill was presented to the President on 22 December (Congress.gov).",
+   "links": [
+    [
+     "SpacePolicyOnline, 18 Dec",
+     "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+    ],
+    [
+     "Congress.gov: H.R. 7273",
+     "https://www.congress.gov/bill/119th-congress/house-bill/7273"
+    ]
+   ],
+   "detail_url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
   }
  ],
  "feed": [
+  {
+   "when": "2026-12-25 14:30",
+   "who": "Grok Bot one-off check (our own check; covers 22 November to 25 December)",
+   "kind": "our own check",
+   "where": "NASA, JPL, JAXA (MMX blog, English and Japanese), ESA, CNSA (Chinese site), UAE, ISRO, SpaceX, Blue Origin, UC Berkeley, GAO, Congress.gov, SpacePolicyOnline, Planetary Society, plus X",
+   "text": "One-off check covering 22 November to 25 December. The main developments are in the items below: Mars Odyssey ended its mission on 7 December; Perseverance resumed science on 1 December and normal use of its main radio on 9 December; Curiosity became the longest-operating mission on the Martian surface on 23 December; a new stopgap funding law runs through 19 March 2027; GAO denied both Rocket Lab protests on 18 December; Congress passed the NASA Authorization Act of 2026, which was presented to the President on 22 December; ESA's ministers set exploration priorities on 15 December; MMX checked its instruments; and Starship Flight 16 recovered both stages. Nothing new found on: Berkeley's ESCAPADE mission-design page (unchanged; both orbiters cruising to Mars for arrival in September 2027); ESA's Mars Express page (newest item still the 18 November picture of Tharsis Tholus); ESA's Trace Gas Orbiter page (no new status); CNSA's Chinese news list (newest items 22 and 24 December, none about Mars) and its Mars mission page; no announcement found that China has chosen the final Tianwen-3 landing site, which Xinhua said in September was expected by the end of 2026 [unconfirmed]; ISRO (no Mars item on its site; no Mars posts on X); the UAE (no Mars posts on X from the UAE Space Agency or the Mohammed bin Rashid Space Centre); Blue Origin's news page (newest 15 December, about Moon missions; nothing on Mars or the Mars Telecommunications Network); SpaceX's Mars page (unchanged: cargo flights to Mars \"no earlier than 2028\" [aspirational]); NASA's Mars Future Plan page (still describes only preliminary talks with industry; no low-cost Mars mission solicitation seen [unconfirmed]); and Daniel Estévez's blog (amateur tracker; December posts on MMX radio ranging, none on Tianwen-1). Counters: Perseverance's traverse file now reaches sol 2072 (18 December), 45.28 km; its raw pictures run to sol 2078 (24 December). Curiosity's raw pictures run to sol 5112 (23 December).",
+   "evidence": "our own check; not finding something is not proof it does not exist",
+   "url": "https://mmx-news.isas.jaxa.jp/",
+   "link_text": "open the MMX blog",
+   "other": "",
+   "links": [
+    [
+     "Berkeley ESCAPADE mission design",
+     "https://escapade.ssl.berkeley.edu/mission-design/"
+    ],
+    [
+     "ESA Mars Express page",
+     "https://www.esa.int/missions/about-us/directorates/science/mars-express"
+    ],
+    [
+     "CNSA news list (Chinese)",
+     "https://www.cnsa.gov.cn/n6758823/n6758838/index.html"
+    ],
+    [
+     "Blue Origin news",
+     "https://www.blueorigin.com/news"
+    ],
+    [
+     "SpaceX Mars page",
+     "https://www.spacex.com/humanspaceflight/mars"
+    ],
+    [
+     "NASA Mars Future Plan",
+     "https://science.nasa.gov/planetary-science/programs/mars-exploration/future-of-mars-plan/"
+    ],
+    [
+     "Daniel Estévez blog (amateur tracker)",
+     "https://destevez.net/"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-25",
+   "who": "JAXA MMX project team, MMX blog (English and Japanese), \"Initial checkout complete for the MMX LIDAR\"",
+   "kind": "primary source",
+   "where": "mmx-news.isas.jaxa.jp (posted 25 December); JAXA MMX team on X, 25 December",
+   "text": "JAXA says the laser altimeter (LIDAR, an instrument that measures distance by timing how long a laser pulse takes to bounce back) on the MMX spacecraft passed its in-space check on 21 December (Japan time) and works normally after launch. The check was done in two steps: on 25 November the low-voltage circuits, and on 21 December the high-voltage test, which confirmed the laser fires normally. The high-voltage test waited until leftover gas inside the spacecraft had cleared, to avoid an electrical discharge. At Phobos, the LIDAR will map the moon's shape and surface reflectance and help choose a landing site. Earlier in the checkout: on 22 December JAXA reported, based on a CNES release, that the French-German Idefix rover and the French MIRS infrared spectrometer on board were woken and found healthy, and that Idefix's cameras photographed parts of the MMX spacecraft itself in space. JAXA's 8 December blog post said MMX is still in its initial checkout phase, checking communications, attitude control and the landing legs, and that it is scheduled to arrive in the Martian sphere in 2027 and return to Earth in 2031.",
+   "evidence": "JAXA's own blog, in English and Japanese. No arrival month is given in these posts.",
+   "url": "https://mmx-news.isas.jaxa.jp/?p=3252",
+   "link_text": "open the MMX blog post on the LIDAR",
+   "other": "",
+   "links": [
+    [
+     "MMX blog: Idefix and MIRS, 22 Dec",
+     "https://mmx-news.isas.jaxa.jp/?p=3231"
+    ],
+    [
+     "MMX blog: initial checkout, 8 Dec",
+     "https://mmx-news.isas.jaxa.jp/?p=3035"
+    ],
+    [
+     "MMX team on X, 25 Dec (Japanese)",
+     "https://x.com/mmx_jaxa_jp/status/2136313484790902796"
+    ]
+   ],
+   "photo_link": {
+    "url": "https://mmx-news.isas.jaxa.jp/?p=3252",
+    "label": "JAXA picture of the LIDAR flight model on the MMX blog (JAXA pictures are linked, not copied)"
+   }
+  },
+  {
+   "when": "2026-12-23",
+   "who": "NASA Jet Propulsion Laboratory, \"NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission\"",
+   "kind": "primary source (NASA on its own mission)",
+   "where": "jpl.nasa.gov (23 December)",
+   "text": "NASA says Curiosity broke the record for the longest-operating mission on the Martian surface on Wednesday, 23 December, the 5,112th sol (Martian day) of the mission, one more than NASA's Opportunity rover. To mark it, the rover took a selfie, its first in five years, from pictures taken on 11 and 17 December (sols 5101 and 5106). The selfie shows the dust-covered rover in a valley nicknamed \"Valle Grande\", with a butte nicknamed \"Cordillera\" behind it. NASA says Curiosity recently drilled a rock sample there, where scientists noticed rice-grain-size flakes made from crystallized sediment. The rover driver Joseph Carsten adapted the selfie routine to limit wear on the arm's brakes. The team blog for the holiday plan (posted 23 December, written by Lucy Thompson) says the rover is studying a darker, harder bedrock layer along a ridge and plans to drive on sol 5123.",
+   "evidence": "NASA JPL's own release and the team blog. Neither gives a drive distance.",
+   "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "link_text": "open the NASA JPL release",
+   "other": "",
+   "links": [
+    [
+     "Curiosity blog, sols 5111-5124, 23 Dec",
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-22 21:46",
+   "who": "SpaceX (company; an interested party), Starship Flight 16 page and X; reported by Space.com (Josh Dinner)",
+   "kind": "interested party and named reporter",
+   "where": "spacex.com (Flight 16 page); space.com (21 December, updated 22 December); SpacePolicyOnline calendar",
+   "image": "img/starship-flight6.jpg",
+   "image_alt": "Aerial view of a rocket's white smoke trail rising from the Texas coast over the ocean",
+   "image_caption": "File photo, not the latest flight: the smoke trail of Starship's sixth test flight (19 November 2024) seen from the International Space Station",
+   "image_credit": "NASA/Don Pettit, NASA photo (generally not copyrighted), via Wikimedia Commons",
+   "image_url": "https://commons.wikimedia.org/wiki/File:Launch_of_SpaceX_Starship_6_rocket_seen_from_the_International_Space_Station_(iss072e220043,_cropped).jpg",
+   "text": "SpaceX launched Starship Flight 16 from Starbase, Texas, at 4:13 PM U.S. Eastern on 21 December (23:13 Israel time), a day after a scrub caused by a leak in the ground fueling system. The launch tower caught the Super Heavy booster about 6.5 minutes after liftoff, the first catch of a Version 3 booster (Space.com). After about 22 hours in orbit and deploying 24 Starlink satellites, the ship came back and was caught by the tower on 22 December. SpaceX says this was \"the first time that an orbital rocket has been recovered in its entirety\" and calls it \"the fundamental breakthrough needed to make life multiplanetary\". This was an Earth-orbit test, not a Mars flight. SpaceX's Mars page still says cargo flights to the Martian surface start no earlier than 2028 [aspirational].",
+   "evidence": "SpaceX's own page and posts; Space.com gives the launch time and confirms the booster catch. Refueling in orbit, which a Mars trip needs, was not part of this flight.",
+   "url": "https://www.spacex.com/launches/starship-flight-16",
+   "link_text": "open SpaceX's Flight 16 page",
+   "other": "",
+   "links": [
+    [
+     "Space.com, Josh Dinner, 21 Dec",
+     "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    ],
+    [
+     "SpaceX on X, 22 Dec",
+     "https://x.com/SpaceX/status/2135491927021932996"
+    ],
+    [
+     "SpaceX Mars page",
+     "https://www.spacex.com/humanspaceflight/mars"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-22",
+   "who": "Congress.gov (Library of Congress), bill record for H.R. 7273, NASA Authorization Act of 2026",
+   "kind": "primary source",
+   "where": "congress.gov",
+   "text": "Congress.gov lists the latest action on H.R. 7273 as \"Presented to President\" on 22 December 2026. The House had passed it 413 to 10 on 16 December, and the Senate passed it without amendment by unanimous consent on 18 December. No signature or veto was listed when checked on 25 December.",
+   "evidence": "Congress.gov bill page, opened 25 December. Congress.gov's all-actions page timed out, and a later plain download was refused (403).",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+   "link_text": "open the Congress.gov bill page",
+   "other": "",
+   "links": [
+    [
+     "SpacePolicyOnline, 18 Dec",
+     "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-18",
+   "who": "U.S. Government Accountability Office (GAO), bid protest dockets B-424825.1 and B-424825.2, Rocket Lab USA, Inc.",
+   "kind": "primary source",
+   "where": "gao.gov",
+   "text": "GAO denied both of Rocket Lab's protests against NASA's award of the Mars Telecommunications Network (a planned relay orbiter to carry data between Mars and Earth) to Blue Origin, under NASA solicitation 80GSFC26R0011. The first protest was filed on 11 September and the second on 23 October. Both docket pages show the outcome \"Denied\" and a decision date of 18 December 2026. Both cases are under a protective order, so GAO says a redacted version of the decision will be posted later. Neither page says when work on the contract resumes.",
+   "evidence": "GAO's own docket pages, opened 25 December. Mars Progress (19 December) reports the same outcome and says Blue Origin must deliver the orbiter by 31 December 2028; that delivery date was not checked on a NASA page.",
+   "url": "https://www.gao.gov/docket/b-424825.1",
+   "link_text": "open GAO docket B-424825.1",
+   "other": "",
+   "links": [
+    [
+     "GAO docket B-424825.2",
+     "https://www.gao.gov/docket/b-424825.2"
+    ],
+    [
+     "Mars Progress, 19 Dec",
+     "https://marsprogress.com/news/gao-rocket-lab-mars-relay-protest/"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-18",
+   "who": "U.S. Senate, passage of H.R. 7273, as reported by SpacePolicyOnline (Marcia Smith) and the Senate Commerce Committee; Planetary Society analysis (advocacy group)",
+   "kind": "named reporter, primary source (Senate committee) and advocacy group",
+   "where": "spacepolicyonline.com (18 December, updated 20 December); commerce.senate.gov (18 December); planetary.org (10 December)",
+   "image": "img/us-capitol.jpg",
+   "image_alt": "The white U.S. Capitol building with its dome, under a clear blue sky",
+   "image_caption": "File photo: the U.S. Capitol, where Congress meets",
+   "image_credit": "Noclip, public domain, via Wikimedia Commons",
+   "image_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "text": "The Senate passed the NASA Authorization Act of 2026 on the evening of 18 December, sending it to the President. SpacePolicyOnline explains that authorization bills set policy and may recommend funding but do not provide money; the bill recommends $26 billion for NASA in 2027. On Mars, SpacePolicyOnline reports that the bill \"directs NASA to establish a Mars Sample Return mission to bring back scientifically selected samples from Mars and submit a plan and timeline, but funding cannot be obligated until Congress approves the cost estimate\". The Planetary Society (an advocacy group that supports the bill) says the plan is due within 180 days and that no money can be spent building the mission until an independent cost estimate is complete and Congress either approves it or appropriates money for it. Mars Sample Return, the plan to bring Perseverance's sealed rock samples to Earth, had been cancelled.",
+   "evidence": "SpacePolicyOnline's report and the Senate committee's release, which lists Moon, space station and planetary defense provisions but does not mention Mars Sample Return. The bill text itself was not opened. Not yet signed into law as far as Congress.gov showed on 25 December.",
+   "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
+   "link_text": "open the SpacePolicyOnline report",
+   "other": "",
+   "links": [
+    [
+     "Senate Commerce Committee release, 18 Dec",
+     "https://www.commerce.senate.gov/press/dem/release/nasa-authorization-act-passes-senate-goes-to-presidents-desk/"
+    ],
+    [
+     "Planetary Society analysis, 10 Dec",
+     "https://www.planetary.org/articles/a-late-push-for-a-nasa-authorization-and-why-it-matters-for-science"
+    ],
+    [
+     "Congress.gov: H.R. 7273",
+     "https://www.congress.gov/bill/119th-congress/house-bill/7273"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-18",
+   "who": "NASA Perseverance team blog, \"Perseverance Update: The Martian Graffiti Artist\", written by Alex Jones (Ph.D. student, Imperial College London)",
+   "kind": "primary source (NASA team blog)",
+   "where": "science.nasa.gov (18 December)",
+   "text": "The team blog describes the shapes Perseverance's grinding tool leaves on the rough, ancient rocks outside Jezero crater. Its latest ground patch, \"Tsipale\", was pictured on 10 December 2026 (sol 2064). The rock is likely an impact breccia, a rock made of angular fragments from a violent impact on early Mars, and the patch is \"one of the most gnarly looking abrasions yet\". The blog also recalls that two tries were needed to collect the \"Singita\" sample because the rock was so hard. The date of the patch shows the rover was doing science work again by 10 December, after the radio problem.",
+   "evidence": "NASA's own team blog. It does not give a distance or a new sample.",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "link_text": "open the Perseverance team blog",
+   "other": "",
+   "links": [
+    [
+     "NASA: normal radio operations, 11 Dec",
+     "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-16",
+   "who": "NASA Science Editorial Team, \"NASA's SkyFall Mission Completes Initial Wind Tunnel Rotor Testing\"",
+   "kind": "primary source (NASA on its own mission)",
+   "where": "science.nasa.gov Mars blog (16 December)",
+   "image": "img/mars-helicopter-blades.jpg",
+   "image_alt": "A thin, slightly curved silver metal test piece of a rotor blade on a stand, in front of a ruler marked in centimeters",
+   "image_caption": "The picture NASA uses for the article: a thin metal rotor-blade test piece beside a ruler. The page does not caption this picture, so I do not know which design it is",
+   "image_credit": "NASA (generally not copyrighted)",
+   "image_url": "https://www.nasa.gov/science-research/aeronautics-research/nasa-experimental-mars-helicopter-blade-designs-target-longer-flights/",
+   "text": "NASA says its SkyFall mission, which plans to send three Ingenuity-class helicopters to Mars, finished a first series of wind-tunnel tests of its rotor design in October and November at NASA's Langley Research Center in Virginia. Unlike Ingenuity, which rode to the surface on the Perseverance rover, SkyFall's three helicopters are to be released while falling through the Martian atmosphere and fly themselves down. The tests measured rotor performance in those fast-descent conditions and in hover and forward flight. The helicopters are meant to scout underground ice, map terrain and assess weather. A second series of tests is planned for 2027. NASA's April slides and a NASA article say SkyFall is planned for launch in 2028 [aspirational].",
+   "evidence": "NASA's own blog. It gives no launch date.",
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+   "link_text": "open NASA's SkyFall blog post",
+   "other": "",
+   "links": [
+    [
+     "NASA Mars on X, 17 Dec",
+     "https://x.com/NASAMars/status/2133357999418991091"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-16",
+   "who": "JAXA MMX project team, MMX blog, \"A first glimpse of Mars from the Super Hi-Vision (SHV) camera onboard MMX!\"; Japanese reporting by Digicam Watch (Yoshiro Miyamoto, 17 December)",
+   "kind": "primary source and named reporter",
+   "where": "mmx-news.isas.jaxa.jp (16 December); dc.watch.impress.co.jp (17 December, Japanese)",
+   "text": "JAXA and the Japanese public broadcaster NHK released the first pictures taken in space by the two Super Hi-Vision cameras (8K and 4K) on MMX. The pictures were taken on 26 November (Japan time) as a test during checkout. The 8K camera photographed the starry sky toward the constellation Taurus, including the Pleiades. The 4K camera photographed Mars, about 170 million km away, together with Jupiter: JAXA calls this MMX's first sight of Mars. At the time the spacecraft was about 9.6 million km from Earth. The pictures are raw, before image processing.",
+   "evidence": "JAXA's own blog; Digicam Watch reports the same release in Japanese.",
+   "url": "https://mmx-news.isas.jaxa.jp/?p=3141",
+   "link_text": "open the MMX blog post",
+   "other": "",
+   "links": [
+    [
+     "Digicam Watch, 17 Dec (Japanese)",
+     "https://dc.watch.impress.co.jp/docs/news/2165726.html"
+    ],
+    [
+     "JAXA English on X, 16 Dec",
+     "https://x.com/JAXA_en/status/2133021421307916444"
+    ]
+   ],
+   "photo_link": {
+    "url": "https://mmx-news.isas.jaxa.jp/?p=3141",
+    "label": "JAXA/NHK pictures of Mars and the starry sky on the MMX blog (linked, not copied)"
+   }
+  },
+  {
+   "when": "2026-12-15",
+   "who": "European Space Agency, \"ESA Member States make historic decision for Europe's future in space exploration\"",
+   "kind": "primary source",
+   "where": "esa.int (15 December)",
+   "text": "Meeting in Rome on 15 December, the ministers of ESA's member states adopted a resolution on European space exploration. For Mars, ESA says it \"will prioritise the Rosalind Franklin mission, scheduled for launch in 2028\", while preparing the next steps in European robotic exploration, including studies and technology development for a future Mars orbiter and, over time, a precision lander [aspirational]. The ministers agreed to move €260 million within money already committed to ESA's exploration program: €100 million for studies toward a European crew vehicle, €100 million for robotic lunar activities, and €60 million for European Service Modules for NASA's Artemis program. ESA says the resolution does not approve the full future program; the main decisions are left to the ministerial council in 2028.",
+   "evidence": "ESA's own release.",
+   "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+   "link_text": "open ESA's release",
+   "other": "",
+   "links": [
+    [
+     "ESA on X, 15 Dec",
+     "https://x.com/esa/status/2132876056092717506"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-12",
+   "who": "U.S. Congress, stopgap funding law, as reported by SpacePolicyOnline (Marcia Smith) and the Committee for a Responsible Federal Budget",
+   "kind": "named reporter and budget research group",
+   "where": "spacepolicyonline.com (11 December, updated 14 December); crfb.org (updated 14 December)",
+   "image": "img/us-capitol.jpg",
+   "image_alt": "The white U.S. Capitol building with its dome, under a clear blue sky",
+   "image_caption": "File photo: the U.S. Capitol, where Congress meets",
+   "image_credit": "Noclip, public domain, via Wikimedia Commons",
+   "image_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+   "text": "A new stopgap funding law (a continuing resolution, which keeps agencies funded at existing levels until full spending bills pass) keeps most of the government, including NASA, funded through 19 March 2027. The House passed it 344 to 74 on 9 December, the Senate 82 to 14 on 11 December, and the President signed it on 12 December, avoiding a shutdown when the previous stopgap ran out on 11 December. SpacePolicyOnline says the law does not give the extra $2 billion for NASA's Artemis Moon program that the White House had asked for, but lets NASA use $2.6 billion set aside for the cancelled Gateway lunar station for other lunar purposes. It does not report a change to NASA's overall funding level. No full-year 2027 spending bill for NASA has been enacted.",
+   "evidence": "SpacePolicyOnline and CRFB agree on the dates and votes. Neither gives a new NASA total in the pages opened.",
+   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/",
+   "link_text": "open the SpacePolicyOnline report",
+   "other": "",
+   "links": [
+    [
+     "CRFB appropriations watch, 14 Dec",
+     "https://www.crfb.org/blogs/appropriations-watch-fy-2027"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-11 20:00",
+   "who": "NASA Science Editorial Team, \"NASA's Perseverance Returns to Normal Radio Operations\"",
+   "kind": "primary source (NASA on its own mission)",
+   "where": "science.nasa.gov Mars blog (posted 1:00 PM U.S. Eastern on 11 December, 20:00 Israel time)",
+   "text": "NASA says Perseverance, after resuming use of its main UHF radio (the radio that sends large amounts of data through orbiters passing overhead), is planning new science activities. Science work had been paused from 30 October, when the main radio stopped sending its regular signals. After checkouts in late November, the backup radio was cleared for limited use and science resumed on 1 December. Limited use of the main radio resumed after a full relay test with the Mars Reconnaissance Orbiter on 3 December, and normal use began on 9 December. The backup radio remains available if needed. The science team is preparing to grind a small patch into a new rock to study its makeup. The picture NASA published with the update is a rear hazard-camera view from 9 December (sol 2063). On 8 December the rover sent a symbolic message to Mars Odyssey, thanking it for more than 25 years of Mars exploration after the orbiter ceased operations the day before.",
+   "evidence": "NASA's own update.",
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+   "link_text": "open NASA's update",
+   "other": "",
+   "links": [
+    [
+     "NASA, 8 Dec: Odyssey ceases operations",
+     "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-09",
+   "who": "JAXA MMX project team, MMX blog, \"Aboard the MMX spacecraft: first-light from OROCHI\"",
+   "kind": "primary source",
+   "where": "mmx-news.isas.jaxa.jp (9 December)",
+   "text": "JAXA released the first-light picture from OROCHI, MMX's wide-angle camera that takes pictures in several color bands. The initial performance check is complete and the camera works normally. The picture, taken on 8 November (Japan time), shows stars toward Taurus, including the Pleiades, and more than 2,000 stars were identified in it. JAXA plans to finish preparing for image analysis before MMX arrives at Mars.",
+   "evidence": "JAXA's own blog.",
+   "url": "https://mmx-news.isas.jaxa.jp/?p=3050",
+   "link_text": "open the MMX blog post",
+   "other": "",
+   "links": [],
+   "photo_link": {
+    "url": "https://mmx-news.isas.jaxa.jp/?p=3050",
+    "label": "OROCHI first-light picture on the MMX blog (linked, not copied)"
+   }
+  },
+  {
+   "when": "2026-12-08 19:05",
+   "who": "NASA Science Editorial Team, \"NASA's 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science\"; reported by Ars Technica (Stephen Clark, 9 December)",
+   "kind": "primary source (NASA on its own mission) and named reporter",
+   "where": "science.nasa.gov Mars blog (posted 12:05 PM U.S. Eastern on 8 December, 19:05 Israel time); arstechnica.com (9 December)",
+   "image": "img/mars-odyssey-concept.jpg",
+   "image_alt": "Drawing of the Mars Odyssey spacecraft: a gold-wrapped box with three solar panels, a dish antenna and a long thin boom, on a black background",
+   "image_caption": "NASA artist's drawing of the 2001 Mars Odyssey orbiter (a drawing, not a photo)",
+   "image_credit": "NASA, public domain, via Wikimedia Commons",
+   "image_url": "https://commons.wikimedia.org/wiki/File:Mars_Odyssey_spacecraft_model.png",
+   "text": "NASA says Mars Odyssey has come to the end of its mission. After many tests, the team decided the reaction wheel (a spinning wheel that turns the spacecraft) that failed in early November can no longer be used. Odyssey launched with four wheels, lost one in 2013, and needs at least three, so it was left with two. The team had hoped to point the spacecraft with its thrusters, and first estimated one to two months of fuel for that, but the estimate was uncertain. On 6 December the team saw a pressure drop in the fuel tanks that was expected when they were almost empty, and engineers sent an end-of-mission command sequence on 7 December. Odyssey launched on 7 April 2001 and reached Mars on 24 October 2001; NASA's mission page calls it the longest continually active mission in orbit around another planet, with more than 110,000 orbits. Ars Technica quotes Tiffany Morgan, head of NASA's Mars Exploration Program, saying Odyssey \"was originally designed to last two and a half years, and it has lasted over 25\", and reports that NASA's Mars Reconnaissance Orbiter and ESA's Trace Gas Orbiter remain as relay orbiters. In the same update NASA said Perseverance resumed science operations on 1 December using its backup radio, which sends at about half power but can carry roughly 70 to 80 percent of the normal data.",
+   "evidence": "NASA's own update and mission page; Ars Technica reports the same end date.",
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+   "link_text": "open NASA's update",
+   "other": "",
+   "links": [
+    [
+     "NASA Odyssey mission page",
+     "https://science.nasa.gov/mission/odyssey/"
+    ],
+    [
+     "Ars Technica, Stephen Clark, 9 Dec",
+     "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+    ],
+    [
+     "JPL: Odyssey's final images, 21 Dec",
+     "https://www.jpl.nasa.gov/news/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+    ]
+   ]
+  },
+  {
+   "when": "2026-12-08",
+   "who": "NASA Jet Propulsion Laboratory, \"NASA's Mars Rovers Close Out Year of Records, New Science\"",
+   "kind": "primary source (NASA on its own mission)",
+   "where": "jpl.nasa.gov (8 December), from a news briefing at the American Geophysical Union meeting in San Francisco",
+   "text": "At a briefing on 8 December, NASA's rover teams reviewed the year. Perseverance spent the year west of Jezero crater's rim, in terrain more than 3.7 billion years old. At \"Idubi\" it found volcanic rocks and impact breccias (rocks made of fragments fused in a collision) that show melting unlike anything the mission has seen before. After collecting one rock core there, the team hopes to add at least one more, though the rocks are hard to sample. Perseverance has five empty sample tubes left, and three of its filled tubes remain unsealed. Its next stops are \"Gardevarri\", \"Singing Canyon\" and, farther south, \"Rainbow Falls\". Curiosity's project scientist Ashwin Vasavada said a rock covered with flakes about the size of rice grains is \"unlike anything we had found in more than 14 years on Mars\" and is the latest sign that the start of Mars's drier era was surprisingly wet. Curiosity is headed for a band of wind-carved cliffs called yardangs, which it should reach within 18 months.",
+   "evidence": "NASA JPL's own release.",
+   "url": "https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science/",
+   "link_text": "open the NASA JPL release",
+   "other": "",
+   "links": []
+  },
+  {
+   "when": "2026-12-04",
+   "who": "European Space Agency, \"Mars reentry: 100 tiles, 6 minutes, 1 heat shield\"",
+   "kind": "primary source",
+   "where": "esa.int (4 December)",
+   "text": "ESA describes the front heat shield of the descent module that will carry its Rosalind Franklin rover to Mars. It is made of almost 100 tiles of more than 10 shapes, each about 1 cm thick, and must withstand temperatures up to 1,800 degrees Celsius during a six-minute entry. The heat shields are at ArianeGroup in Bordeaux; next they go to Thales Alenia Space in Cannes to be sterilized, and final assembly with the rest of the spacecraft is planned in Turin at the beginning of 2027. ESA says the descent comes at the end of a 20-month journey in 2030.",
+   "evidence": "ESA's own page.",
+   "url": "https://www.esa.int/media/about-us/directorates/science/human-and-robotic-exploration/mars-reentry-100-tiles-6-minutes-1-heat-shield",
+   "link_text": "open ESA's page",
+   "other": "",
+   "links": [
+    [
+     "ESA exploration on X, 4 Dec",
+     "https://x.com/esaspaceflight/status/2128802216668545341"
+    ]
+   ]
+  },
   {
    "when": "2026-11-22 06:07",
    "who": "Grok Bot daily check (our own check; this week's run)",
@@ -2183,9 +2594,21 @@
    [
     {
      "m": "Curiosity (NASA)",
-     "s": "Working. Drilled \"Nazca\", a block with possible crystal shapes, on sol 5050 (20 Oct), its 49th drill hole: the team blog says so, and NASA's picture collage of all 49 holes (published 16 Nov, U.S. time) agrees; the mission page's older feature picture still shows 42. Powder went to the CheMin and SAM labs; the rover then rested to recharge (NASA blogs, posted 9 Nov). The drilling campaign is now done: more powder went to SAM, and the 6 Nov plan drove the rover away from Nazca toward its route south (NASA blog, posted 11 Nov). Before that it finished drilling at Basque Lakes. Climbing Mount Sharp; 1 km of elevation gain reached 26 Aug 2026. FY2027 request keeps it funded at $38.0M. NASA's raw-image feed now shows pictures through sol 5073 (13 Nov): a large Mastcam set on sol 5072 and Navcam frames on sol 5073 with two more new drive numbers, a hint that it is driving again [our own reading]. New on 17 Nov: a PNAS study led by Heather Franz (NASA Goddard) uses the rover's 2012-2025 air measurements to argue that extremely thin films of water form at the surface or in the soil in warm seasons (indirect evidence). On 7 Nov NASA said spare parts and test models from Curiosity and Perseverance will be used to build PROMISE, a Moon rover. New on 22 Nov: driving again. The team blog (posted 17 Nov) says the Nazca work is done and the rover is climbing Mount Sharp toward the \"Yardang unit\", past rocks crossed by small polygon-shaped ridges; raw images run to sol 5081 (21 Nov), with a new position number from sol 5079 [our own reading].",
-     "d": "22 Nov 2026 (blog posted 17 Nov; raw images to sol 5081; NASA twilight-cloud pictures, 20 Nov)",
+     "s": "Working. New on 23 December: Curiosity became the longest-operating mission on the Martian surface, on sol 5112, one sol more than Opportunity's 5,111; NASA JPL released a selfie taken on 11 and 17 December in a valley nicknamed \"Valle Grande\", where the rover recently drilled a rock sample studded with rice-grain-size flakes of crystallized sediment (NASA JPL, 23 December). The holiday team blog (posted 23 December) says it is studying a darker, harder bedrock layer along a ridge and plans to drive on sol 5123. Raw images run to sol 5112 (23 December). Earlier: drilled \"Nazca\", a block with possible crystal shapes, on sol 5050 (20 Oct), its 49th drill hole: the team blog says so, and NASA's picture collage of all 49 holes (published 16 Nov, U.S. time) agrees; the mission page's older feature picture still shows 42. Powder went to the CheMin and SAM labs; the rover then rested to recharge (NASA blogs, posted 9 Nov). The drilling campaign is now done: more powder went to SAM, and the 6 Nov plan drove the rover away from Nazca toward its route south (NASA blog, posted 11 Nov). Before that it finished drilling at Basque Lakes. Climbing Mount Sharp; 1 km of elevation gain reached 26 Aug 2026. FY2027 request keeps it funded at $38.0M. NASA's raw-image feed now shows pictures through sol 5073 (13 Nov): a large Mastcam set on sol 5072 and Navcam frames on sol 5073 with two more new drive numbers, a hint that it is driving again [our own reading]. New on 17 Nov: a PNAS study led by Heather Franz (NASA Goddard) uses the rover's 2012-2025 air measurements to argue that extremely thin films of water form at the surface or in the soil in warm seasons (indirect evidence). On 7 Nov NASA said spare parts and test models from Curiosity and Perseverance will be used to build PROMISE, a Moon rover. New on 22 Nov: driving again. The team blog (posted 17 Nov) says the Nazca work is done and the rover is climbing Mount Sharp toward the \"Yardang unit\", past rocks crossed by small polygon-shaped ridges; raw images run to sol 5081 (21 Nov), with a new position number from sol 5079 [our own reading].",
+     "d": "25 Dec 2026 (NASA JPL, 23 Dec; blog posted 23 Dec; raw images to sol 5112)",
      "links": [
+      [
+       "NASA JPL: longest surface mission, 23 Dec",
+       "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      ],
+      [
+       "blog, sols 5111-5124, 23 Dec",
+       "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+      ],
+      [
+       "blog, sols 5104-5110, 21 Dec",
+       "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+      ],
       [
        "blog, sols 5070-5076",
        "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/"
@@ -2226,9 +2649,25 @@
     },
     {
      "m": "Perseverance (NASA)",
-     "s": "Stable, but science paused (NASA, 19 Nov): on 30 Oct its main UHF radio, which sends data through orbiters, stopped responding, and the backup sends at only about half power, so both are off while the team investigates; the rover talks directly to Earth at a low data rate and takes no new pictures. NASA hopes it returns to science by the end of November. Before that: world-record 45.22 km driven by sol 2006 (11 Oct); NASA's traverse file shows 45.25 km by sol 2022 (28 Oct). Exploring Lac de Charmes, outside Jezero's western rim, near the Idubi outcrop. Drilled a new sample, \"Singita\", on sol 2018 (24 Oct), its first in more than a year, about 3.1 cm into a gabbro that may be among its oldest rocks; now confirmed by NASA's team blog (posted 9 Nov), first reported by the Planetary Society. 66 abrasions so far; SuperCam finds tiny corundum (ruby-mineral) grains, likely from impact heating. NASA counted 29 rock and regolith samples before that, none returned; first mission extension began in October, to about end of 2028. FY2027 request would cut operations from $87.5M (2024) to $38.0M. New on 26 Oct: NASA published its dust study from swatches of spacesuit material the rover carries. New on 17 Nov: NASA's team blog (posted 16 Nov) says very bright rocks at Idubi are rich in hydrated silica (silica with water bound into it), a mineral that forms in water and preserves microscopic fossils well; a close study with the arm's instruments is under way.",
-     "d": "22 Nov 2026 (NASA update, 19 Nov; Space.com, 20 Nov; raw images end at sol 2032, 7 Nov; traverse file sol 2022)",
+     "s": "Working again (NASA, 8 and 11 December). Science work resumed on 1 December using the backup UHF radio, which sends at about half power but carries roughly 70 to 80 percent of the normal data; limited use of the main UHF radio resumed after a relay test with the Mars Reconnaissance Orbiter on 3 December, and normal use began on 9 December. The team blog (18 December) shows a patch called \"Tsipale\" ground into a likely impact breccia on 10 December (sol 2064). NASA's traverse file shows 45.28 km (28.14 miles) by sol 2072 (18 December); raw images run to sol 2078 (24 December). At a NASA briefing on 8 December the team said Perseverance has five empty sample tubes left and three filled tubes still unsealed, and named its next stops: \"Gardevarri\", \"Singing Canyon\" and \"Rainbow Falls\". Earlier status: stable, but science paused (NASA, 19 Nov): on 30 Oct its main UHF radio, which sends data through orbiters, stopped responding, and the backup sends at only about half power, so both are off while the team investigates; the rover talks directly to Earth at a low data rate and takes no new pictures. NASA hopes it returns to science by the end of November. Before that: world-record 45.22 km driven by sol 2006 (11 Oct); NASA's traverse file shows 45.25 km by sol 2022 (28 Oct). Exploring Lac de Charmes, outside Jezero's western rim, near the Idubi outcrop. Drilled a new sample, \"Singita\", on sol 2018 (24 Oct), its first in more than a year, about 3.1 cm into a gabbro that may be among its oldest rocks; now confirmed by NASA's team blog (posted 9 Nov), first reported by the Planetary Society. 66 abrasions so far; SuperCam finds tiny corundum (ruby-mineral) grains, likely from impact heating. NASA counted 29 rock and regolith samples before that, none returned; first mission extension began in October, to about end of 2028. FY2027 request would cut operations from $87.5M (2024) to $38.0M. New on 26 Oct: NASA published its dust study from swatches of spacesuit material the rover carries. New on 17 Nov: NASA's team blog (posted 16 Nov) says very bright rocks at Idubi are rich in hydrated silica (silica with water bound into it), a mineral that forms in water and preserves microscopic fossils well; a close study with the arm's instruments is under way.",
+     "d": "25 Dec 2026 (NASA, 8 and 11 Dec; team blog, 18 Dec; traverse file sol 2072; raw images to sol 2078)",
      "links": [
+      [
+       "NASA: normal radio operations, 11 Dec",
+       "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+      ],
+      [
+       "NASA, 8 Dec: Perseverance returns to science",
+       "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
+      ],
+      [
+       "team blog: Martian Graffiti Artist, 18 Dec",
+       "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+      ],
+      [
+       "NASA JPL: year of records, 8 Dec",
+       "https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science/"
+      ],
       [
        "NASA: radio problem, 19 Nov",
        "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
@@ -2275,7 +2714,7 @@
      "image_credit": "NASA/JPL-Caltech/University of Arizona, NASA image (generally not copyrighted), via Wikimedia Commons",
      "image_url": "https://commons.wikimedia.org/wiki/File:Tianwen-1_Lander_and_Zhurong_Rover_in_Southern_Utopia_Planitia.jpg",
      "s": "Asleep since May 2022; it did not wake up. China has not said the mission is over. Zhang Rongqiao, the mission's chief designer, has said dust was the most likely cause (per the Planetary Society and marsprogress.com). New on 3 Nov: a Chinese study (The Astronomical Journal) tracked dust coming and going over the landing site for two Mars years.",
-     "d": "6 Nov 2026 (study of 3 Nov); status from secondary source 6 Oct 2026 [unconfirmed]",
+     "d": "6 Nov 2026 (study of 3 Nov); status from secondary source 6 Oct 2026 [unconfirmed]; 25 Dec 2026: no new Zhurong news found on CNSA's Chinese site",
      "links": [
       [
        "Astronomical Journal study, 3 Nov",
@@ -2299,50 +2738,18 @@
     {
      "m": "Mars Reconnaissance Orbiter, MRO (NASA)",
      "s": "Operating, \"nominal, Extended Mission 5\" (NASA, April 2026). FY2027 request funds it at $26.0M.",
-     "d": "Apr 2026 (NASA MEPAG slides)",
+     "d": "Apr 2026 (NASA MEPAG slides); 25 Dec 2026: no new status found; NASA (11 Dec) used MRO for Perseverance's relay test on 3 Dec",
      "links": [
       [
        "NASA MEPAG slides",
        "https://www.hou.usra.edu/meetings/mepagapril2026/presentations/Tuesday/1330_Morgan.pdf"
-      ]
-     ]
-    },
-    {
-     "m": "Mars Odyssey (NASA)",
-     "image": "img/mars-odyssey-concept.jpg",
-     "image_alt": "Drawing of the Mars Odyssey spacecraft: a gold-wrapped box with three solar panels, a dish antenna and a long thin boom, on a black background",
-     "image_caption": "NASA artist's drawing of the 2001 Mars Odyssey orbiter (a drawing, not a photo)",
-     "image_credit": "NASA, public domain, via Wikimedia Commons",
-     "image_url": "https://commons.wikimedia.org/wiki/File:Mars_Odyssey_spacecraft_model.png",
-     "s": "Instruments off; in trouble (NASA, 19 Nov): one of its reaction wheels (spinning wheels that turn the spacecraft) stopped, and it was in safe mode 4 to 6 Nov. It needs three working wheels and had lost one of four in 2013; with thrusters alone it has fuel for only one to two months. Tests continue; NASA aims to return it to science and relay work in the last week of November. Earlier status: \"nominal\" (NASA, April 2026). Not named in the FY2027 request, which AAS (the American Astronomical Society) reads as another proposal to end it. New on 13 Nov: the Senate committee's draft 2027 bill \"rejects proposed termination of Mars Odyssey Orbiter\" (SpacePolicyOnline's summary of the report; a draft, not a law).",
-     "d": "22 Nov 2026 (NASA update, 19 Nov; Space.com, 20 Nov); Senate draft bill 13 Nov",
-     "links": [
-      [
-       "NASA: reaction wheel, 19 Nov",
-       "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
-      ],
-      [
-       "Space.com, 20 Nov",
-       "https://www.space.com/astronomy/mars/trouble-at-mars-nasas-perseverance-rover-odyssey-orbiter-halt-science-work-due-to-glitches"
-      ],
-      [
-       "NASA MEPAG slides",
-       "https://www.hou.usra.edu/meetings/mepagapril2026/presentations/Tuesday/1330_Morgan.pdf"
-      ],
-      [
-       "AAS budget summary",
-       "https://aas.org/posts/news/2026/04/fy27-presidents-budget-request-nasa-nsf-and-doe-details"
-      ],
-      [
-       "SpacePolicyOnline: Senate bill, 12 Nov",
-       "https://spacepolicyonline.com/news/senate-appropriations-cjs-subcommittee-proposes-24-9-billion-for-nasa-in-fy2027/"
       ]
      ]
     },
     {
      "m": "ExoMars Trace Gas Orbiter, TGO (ESA/Roscosmos program, run by ESA)",
      "s": "Operating, and the main relay for ESA's Rosalind Franklin rover (The Register, 22 Oct). FY2027 request continues U.S. support at $2.0M (AAS). ESA's \"facts and figures\" page (15 Oct) says TGO entered Mars orbit on 19 Oct 2016; it gives no end date. ESA's ten-year story (19 Oct) says TGO now stores surface data during solar conjunctions and that 2024 software limits gyroscope use to save them for Rosalind Franklin; it also gives no end date. New on 4 Nov: a study using TGO data traces hydrogen chloride gas to fresh cracks on the Alba Mons volcano, a possible sign of warm magma below (ESA blog; ESA news release of 5 Nov; Science Advances). New on 22 Nov: ESA says (19 Nov) its New Norcia antenna in Australia now routinely sends commands to TGO and Mars Express at the same time.",
-     "d": "22 Nov 2026 (ESA, 19 Nov); ESA blog of 4 Nov; ESA release of 5 Nov",
+     "d": "22 Nov 2026 (ESA, 19 Nov); ESA blog of 4 Nov; ESA release of 5 Nov; 25 Dec 2026: ESA's TGO page shows no new status (Ars Technica, 9 Dec, lists TGO as an active relay orbiter)",
      "links": [
       [
        "ESA: one antenna, two Mars orbiters, 19 Nov",
@@ -2381,7 +2788,7 @@
     {
      "m": "Mars Express (ESA)",
      "s": "At Mars since 2003 (The Register). ESA lists it among missions extended in June 2026 (no end date in the text). The Register (22 Oct) says the latest extension runs to 2029 and calls it the last [secondary source; not confirmed on an ESA page]. The course had said funding was secure only to end of 2026, with 2029 proposed. New on 13 Nov: the U.S. Senate committee's draft 2027 bill rejects the proposed end of NASA's support for Mars Express (SpacePolicyOnline's summary of the report; a draft, not a law).",
-     "d": "22 Nov 2026 (ESA: Tharsis Tholus picture, 18 Nov; one antenna commands both ESA Mars orbiters, 19 Nov); Senate draft bill 13 Nov; ESA status 22 Oct 2026",
+     "d": "22 Nov 2026 (ESA: Tharsis Tholus picture, 18 Nov; one antenna commands both ESA Mars orbiters, 19 Nov); Senate draft bill 13 Nov; ESA status 22 Oct 2026; 25 Dec 2026: ESA's Mars Express page still lists the 18 Nov picture as its newest item",
      "links": [
       [
        "ESA: Tharsis Tholus, 18 Nov",
@@ -2408,7 +2815,7 @@
     {
      "m": "Hope / Emirates Mars Mission (UAE)",
      "s": "Operating. The UAE Space Agency announced on 17 Feb 2026 that the mission is extended, through 2028. Course: more than 10 terabytes of data returned (The National; WAM; not re-checked for the figure).",
-     "d": "17 Feb 2026; 22 Nov 2026: no Mars posts on X from the UAE Space Agency or the Mohammed bin Rashid Space Centre (Arabic and English searched); websites not re-read",
+     "d": "17 Feb 2026; 22 Nov 2026: no Mars posts on X from the UAE Space Agency or the Mohammed bin Rashid Space Centre (Arabic and English searched); websites not re-read; 25 Dec 2026: again no Mars posts on X from either account",
      "links": [
       [
        "WAM release",
@@ -2419,7 +2826,7 @@
     {
      "m": "Tianwen-1 orbiter (China, CNSA)",
      "s": "Operating. CNSA said in April 2026 it had kept surveying Mars (reported via Xinhua on marsprogress.com). Amateur tracker Daniel Estévez saw a radio gap in Dec 2025, the signal return, and a safe-mode event on 2 Aug 2026 [amateur sourced; China has said little].",
-     "d": "7 Aug 2026 (amateur); 6 Oct 2026 (secondary); 22 Nov 2026: CNSA's Chinese news list (newest item 19 Nov, a satellite launch) has no Mars item; 16 Nov 2026: CNSA's Chinese home page has no Mars item (its news list page timed out; the newest Mars-family notice is a call for instruments for Tianwen-4, which goes to Jupiter, not Mars)",
+     "d": "7 Aug 2026 (amateur); 6 Oct 2026 (secondary); 25 Dec 2026: CNSA's Chinese news list (newest items 22 and 24 Dec) has no Mars item; earlier: 22 Nov 2026: CNSA's Chinese news list (newest item 19 Nov, a satellite launch) has no Mars item; 16 Nov 2026: CNSA's Chinese home page has no Mars item (its news list page timed out; the newest Mars-family notice is a call for instruments for Tianwen-4, which goes to Jupiter, not Mars)",
      "links": [
       [
        "Estévez blog",
@@ -2442,8 +2849,8 @@
    [
     {
      "m": "MMX, Martian Moons eXploration (JAXA, Japan)",
-     "s": "Launched 20 Oct 2026 (04:41 Japan time). Healthy; first critical operations done (solar panels out, steady pointing, antenna released), JAXA 21 Oct; now checking its systems before the cruise. On 10 Nov NHK (Japan's public broadcaster) reported JAXA's development lead telling a Japanese space conference that MMX is about 6 million km from Earth and flying smoothly (no JAXA page yet). JAXA's MMX team account on X (11 Nov) confirms that project manager Kawakatsu gave the latest MMX status there, without repeating the distance. CNES woke the Idefix rover on board for a test on 30 Oct, which went well; next wake-up in a month (CNES on X). Reaches Mars: August 2027 per ESA, NASA and NASASpaceFlight; JAXA's press kit says fiscal year 2027. Phobos sample: no earlier than December 2028 per NASA and NASASpaceFlight, 2030 per ESA [unconfirmed]. Leaves Mars FY2030; samples back on Earth in 2031 (JAXA press kit, NASA, ESA).",
-     "d": "22 Nov 2026: still no new flight status (JAXA English and Japanese 2026 press lists: newest MMX release still 21 Oct; newest MMX blog post is about the science team meeting of 14-16 Oct; MMX talk at the Tanegashima open day on 23 Nov, per @mmx_jaxa_jp). 16 Nov 2026: no new flight status (newest MMX blog post still 13 Nov, about the launch press center); NHK report of 10 Nov; @mmx_jaxa_jp post of 11 Nov; JAXA's newest press release is still 21 Oct (JAXA Japanese and English press lists, MMX blog, @ISAS_JAXA and @mmx_jaxa_jp checked)",
+     "s": "Launched 20 Oct 2026 (04:41 Japan time). In its initial checkout phase (JAXA, 8 December). Since then JAXA has reported successful checks of several instruments: the OROCHI camera's first-light picture of stars (9 December); the first pictures from the 8K and 4K Super Hi-Vision cameras, including MMX's first view of Mars from about 170 million km, taken 26 November and released 16 December; health checks of the Idefix rover and the MIRS spectrometer, with pictures of the spacecraft taken by Idefix (22 December); and the LIDAR laser altimeter, confirmed working on 21 December (posted 25 December). JAXA says MMX is scheduled to arrive in the Martian sphere in 2027. Earlier: healthy; first critical operations done (solar panels out, steady pointing, antenna released), JAXA 21 Oct; now checking its systems before the cruise. On 10 Nov NHK (Japan's public broadcaster) reported JAXA's development lead telling a Japanese space conference that MMX is about 6 million km from Earth and flying smoothly (no JAXA page yet). JAXA's MMX team account on X (11 Nov) confirms that project manager Kawakatsu gave the latest MMX status there, without repeating the distance. CNES woke the Idefix rover on board for a test on 30 Oct, which went well; next wake-up in a month (CNES on X). Reaches Mars: August 2027 per ESA, NASA and NASASpaceFlight; JAXA's press kit says fiscal year 2027. Phobos sample: no earlier than December 2028 per NASA and NASASpaceFlight, 2030 per ESA [unconfirmed]. Leaves Mars FY2030; samples back on Earth in 2031 (JAXA press kit, NASA, ESA).",
+     "d": "25 Dec 2026 (MMX blog posts of 8, 9, 16, 22 and 25 Dec). Earlier: 22 Nov 2026: still no new flight status (JAXA English and Japanese 2026 press lists: newest MMX release still 21 Oct; newest MMX blog post is about the science team meeting of 14-16 Oct; MMX talk at the Tanegashima open day on 23 Nov, per @mmx_jaxa_jp). 16 Nov 2026: no new flight status (newest MMX blog post still 13 Nov, about the launch press center); NHK report of 10 Nov; @mmx_jaxa_jp post of 11 Nov; JAXA's newest press release is still 21 Oct (JAXA Japanese and English press lists, MMX blog, @ISAS_JAXA and @mmx_jaxa_jp checked)",
      "links": [
       [
        "JAXA MMX team on X, 11 Nov (Japanese)",
@@ -2495,7 +2902,7 @@
      "image_credit": "U.S. Space Force photo by Senior Airman Samuel Becker, public domain, via Wikimedia Commons",
      "image_url": "https://commons.wikimedia.org/wiki/File:Blue_Origin_New_Glenn_flight_2.jpg",
      "s": "Launched 13 Nov 2025 on Blue Origin's New Glenn. The Mars departure burn is in November 2026 and arrival is September 2027 per the Berkeley mission-design page. NASA's ESCAPADE blog (2 Nov) gives the powered Earth flybys and engine burns on 7 November (first orbiter, burn at 4:51 AM U.S. Eastern) and 9 November (second, 5:51 AM Eastern), matching Eos (27 Oct, Blue then Gold), and arrival on 7 and 9 September 2027. Result: both burns worked. NASA (9 Nov) says the first craft finished its burn at 5 AM Eastern on 7 Nov, about 1,000 miles up, and the second at 6 AM Eastern on 9 Nov, about 650 miles up (Berkeley names them Blue and Gold), \"flawlessly\"; UC Berkeley agrees. Both are now cruising to Mars, with course corrections on the way and science from June 2028. Berkeley says Blue arrives 9 Sep and Gold 7 Sep, the reverse of NASA's earlier order [unconfirmed]. The news site Starlust had reported the first success early. Rocket Lab, the builder, gave the same burn dates on X (3 Nov). Advanced Space, which designs the path, says Blue passes Earth on the night of 6 Nov (U.S. time) and Gold about 49 hours later, and that binoculars may show them (X, 5 Nov). Each orbiter weighs 535 kg fueled, 209 kg dry (NASA mission page). FY2027 request: $4.5M.",
-     "d": "22 Nov 2026: Berkeley mission-design page unchanged. 11 Nov 2026 (NASA and UC Berkeley, 9 Nov: both burns done; SpaceNews, 10 Nov, quotes lead scientist Rob Lillis: \"executed perfectly\")",
+     "d": "25 Dec 2026: Berkeley mission-design page unchanged; no new cruise news found. Earlier: 22 Nov 2026: Berkeley mission-design page unchanged. 11 Nov 2026 (NASA and UC Berkeley, 9 Nov: both burns done; SpaceNews, 10 Nov, quotes lead scientist Rob Lillis: \"executed perfectly\")",
      "links": [
       [
        "SpaceNews, Jeff Foust, 10 Nov",
@@ -2593,26 +3000,58 @@
      "s": "Silent; end of mission per the course [unconfirmed here].",
      "d": "course",
      "links": []
+    },
+    {
+     "m": "Mars Odyssey (NASA)",
+     "image": "img/mars-odyssey-concept.jpg",
+     "image_alt": "Drawing of the Mars Odyssey spacecraft: a gold-wrapped box with three solar panels, a dish antenna and a long thin boom, on a black background",
+     "image_caption": "NASA artist's drawing of the 2001 Mars Odyssey orbiter (a drawing, not a photo)",
+     "image_credit": "NASA, public domain, via Wikimedia Commons",
+     "image_url": "https://commons.wikimedia.org/wiki/File:Mars_Odyssey_spacecraft_model.png",
+     "s": "Ended. NASA sent an end-of-mission command sequence on 7 December 2026, after a pressure drop in the fuel tanks on 6 December showed the fuel was nearly gone (NASA, 8 December). The reaction wheel that failed in early November could not be recovered, leaving two working wheels of the four it launched with, and it needs three. NASA's mission page calls it the longest continually active mission in orbit around another planet, with more than 110,000 orbits; it launched on 7 April 2001 and reached Mars on 24 October 2001. NASA released some of its final images, including views of Gale crater, on 21 December (JPL). Earlier status: instruments off; in trouble (NASA, 19 Nov): one of its reaction wheels (spinning wheels that turn the spacecraft) stopped, and it was in safe mode 4 to 6 Nov. It needs three working wheels and had lost one of four in 2013; with thrusters alone it has fuel for only one to two months. Tests continue; NASA aims to return it to science and relay work in the last week of November. Earlier status: \"nominal\" (NASA, April 2026). Not named in the FY2027 request, which AAS (the American Astronomical Society) reads as another proposal to end it. New on 13 Nov: the Senate committee's draft 2027 bill \"rejects proposed termination of Mars Odyssey Orbiter\" (SpacePolicyOnline's summary of the report; a draft, not a law).",
+     "d": "25 Dec 2026 (NASA, 8 Dec; NASA mission page; JPL final images, 21 Dec); earlier: 22 Nov 2026 (NASA update, 19 Nov; Space.com, 20 Nov); Senate draft bill 13 Nov",
+     "links": [
+      [
+       "NASA: reaction wheel, 19 Nov",
+       "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
+      ],
+      [
+       "Space.com, 20 Nov",
+       "https://www.space.com/astronomy/mars/trouble-at-mars-nasas-perseverance-rover-odyssey-orbiter-halt-science-work-due-to-glitches"
+      ],
+      [
+       "NASA MEPAG slides",
+       "https://www.hou.usra.edu/meetings/mepagapril2026/presentations/Tuesday/1330_Morgan.pdf"
+      ],
+      [
+       "AAS budget summary",
+       "https://aas.org/posts/news/2026/04/fy27-presidents-budget-request-nasa-nsf-and-doe-details"
+      ],
+      [
+       "SpacePolicyOnline: Senate bill, 12 Nov",
+       "https://spacepolicyonline.com/news/senate-appropriations-cjs-subcommittee-proposes-24-9-billion-for-nasa-in-fy2027/"
+      ]
+     ]
     }
    ]
   ]
  ],
  "perseverance": {
   "image": "img/perseverance-latest.jpg",
-  "image_alt": "Color view of reddish-tan ground covered with pebbles and a few fist-sized rocks",
-  "image_caption": "Latest view: raw color image from the right Mastcam-Z camera, sol 2024 (30 October 2026), pebbly ground near the rover; cropped to remove the black unused edge of the frame. Raw image, not processed or checked",
+  "image_alt": "Black-and-white view of sandy ground with wind-made ripples, scattered pebbles and small rocks, and a pile of broken rocks at the upper left",
+  "image_caption": "Latest view: raw image from the right Mastcam-Z camera, sol 2078 (24 December 2026, about 12:25 Mars local time), rippled sand, pebbles and broken rocks near the rover; cropped to remove the black unused edges of the frame and resized. Raw image, not processed or checked",
   "image_credit": "NASA/JPL-Caltech/ASU, NASA raw image (generally not copyrighted), from NASA's public raw-image feed",
-  "image_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR0_2024_0846621642_145EBY_N0930000ZCAM10058_1100LMJ",
-  "sol": 2022,
-  "sol_date": "28 Oct 2026",
-  "km": 45.25,
-  "mi": 28.11,
+  "image_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR0_2078_0851413597_973ECM_N0940000ZCAM10079_0630LMJ",
+  "sol": 2072,
+  "sol_date": "18 Dec 2026",
+  "km": 45.28,
+  "mi": 28.14,
   "lat": 18.4356,
-  "lon": 77.2332,
-  "area": "\"Lac de Charmes\", outside the western rim of Jezero crater, in the \"South Idubi\" area near \"Idubi\", an olivine-rich outcrop; the rover drilled the \"Singita\" sample here on 24 October (NASA blog) and plans to try for two more (Planetary Society). On sol 2023 (29 October) it studied a pitted light-toned loose rock, \"Nhlanguleni\", at a spot called \"Kapama Karula\" (NASA blog, 4 November). NASA's blog of 16 November says a cluster of very bright rocks at Idubi is rich in hydrated silica, and the rover has begun a close-up study of them. Science work has been paused since a radio fault on 30 October, so the rover has not driven or taken new pictures since early November (NASA, 19 November).",
-  "est_sol": "about 2047",
-  "est_note": "Perseverance's science work is paused because of a radio problem (NASA, 19 November), so NASA's raw-image feed has no frames newer than sol 2032 (7 November, sky-camera frames) when checked on 22 November, and the on-page picture stays sol 2024; the traverse file still ends at sol 2022. 22 November is about fifteen sols after sol 2032, about sol 2047 (our own arithmetic, one sol is about 1.0275 Earth days).",
-  "note": "The distance comes from NASA's public traverse file (a list of the rover's stopping points), because no NASA blog gives a newer figure. That file lags and does not update every day. Its newest point is sol 2022 (28 Oct): 45,245.7 meters in total (45.25 km, 28.11 miles), after a 22-meter drive. The record figure NASA announced was 45.22 km for sol 2006 (11 Oct). If NASA's blog is newer, the daily check uses the blog's numbers.",
+  "lon": 77.2327,
+  "area": "\"Lac de Charmes\", outside the western rim of Jezero crater, in the \"South Idubi\" area near \"Idubi\", an olivine-rich outcrop; the rover drilled the \"Singita\" sample here on 24 October (NASA blog). Science work was paused from 30 October because of a radio problem and resumed on 1 December (NASA, 8 December); normal use of the main radio began on 9 December (NASA, 11 December). The team blog of 18 December shows a patch called \"Tsipale\" ground into a likely impact breccia on 10 December (sol 2064). At a NASA briefing on 8 December the team said the rover has five empty sample tubes left, and named its next stops: \"Gardevarri\", \"Singing Canyon\" and \"Rainbow Falls\". The position above barely changed since 28 October (about 30 meters apart), so the rover is still in the same area [our own reading of the traverse file].",
+  "est_sol": "about 2079",
+  "est_note": "NASA's raw-image feed shows frames through sol 2078 (24 December 2026) when checked on 25 December, and the traverse file ends at sol 2072 (18 December). 25 December is about one sol after sol 2078, about sol 2079 (our own arithmetic, one sol is about 1.0275 Earth days).",
+  "note": "The distance comes from NASA's public traverse file (a list of the rover's stopping points), because no NASA blog gives a newer figure. That file lags and does not update every day. Its newest point is sol 2072 (18 Dec): 45,279.7 meters in total (45.28 km, 28.14 miles). The record figure NASA announced was 45.22 km for sol 2006 (11 Oct). The route map on this page is drawn from an older copy of that file, which ends at sol 2022. If NASA's blog is newer, the check uses the blog's numbers.",
   "links": [
    [
     "NASA traverse file (JSON)",
@@ -6176,6 +6615,39 @@
  },
  "curiosity": [
   {
+   "t": "New on 25 December: on 23 December 2026 (sol 5112) Curiosity became the longest-operating mission on the surface of Mars, one sol more than Opportunity's 5,111 (NASA JPL, 23 December). NASA released a selfie taken on 11 and 17 December, the rover's first in five years, showing it in a valley nicknamed \"Valle Grande\" with a butte nicknamed \"Cordillera\" behind; NASA says the rover recently drilled a rock sample there, where scientists noticed rice-grain-size flakes made from crystallized sediment. The holiday team blog (sols 5111 to 5124, posted 23 December, by Lucy Thompson) says the rover is studying a darker, harder bedrock layer that forms a ridge, with a 14-sol holiday plan that includes a drive on sol 5123. Earlier blogs: sols 5104 to 5110 (posted 21 December) describe drives and imaging of sedimentary features in Valle Grande; sols 5097 to 5103 (posted 17 December) describe flaky, layered bedrock and dark pebbles, and note the end of Odyssey as a relay partner; sols 5077 to 5083 (posted 3 December) describe imaging of layered buttes such as \"Tolhuaca\". NASA's raw-image feed runs to sol 5112 (23 December): right Navcam frames on sol 5112, and a large Mastcam set on sol 5111 (22 December). 25 December is about sol 5114 (our own arithmetic). No NASA page gives a drive distance. The picture above is the sol 5112 Navcam view.",
+   "links": [
+    [
+     "NASA JPL: longest surface mission, 23 Dec",
+     "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    ],
+    [
+     "blog, sols 5111-5124, 23 Dec",
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+    ],
+    [
+     "blog, sols 5104-5110, 21 Dec",
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+    ],
+    [
+     "blog, sols 5097-5103, 17 Dec",
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
+    ],
+    [
+     "blog, sols 5077-5083, 3 Dec",
+     "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+    ],
+    [
+     "raw image, sol 5112 (Navcam)",
+     "https://mars.nasa.gov/msl/multimedia/raw-images/NRB_851311888EDR_S1271740NCAM00591M_"
+    ],
+    [
+     "NASA latest raw-image summary (sol 5112)",
+     "https://mars.nasa.gov/api/v1/raw_image_items/msl/latest/"
+    ]
+   ]
+  },
+  {
    "t": "New on 22 November: NASA's raw-image feed now runs to sol 5081 (21 November 2026). Sol 5077 (17 November) is a large Mastcam set (340 frames, the makings of a picture mosaic); sol 5078 (18 November) has more Mastcam, MAHLI and Navcam frames; from sol 5079 (19 November) the frame names carry a new position number (1260000, up from 1252490), a hint that the rover drove to a new spot [our own reading of the file names, unconfirmed]. 22 November is about sol 5082 (our own arithmetic). The new team blog (sols 5070 to 5076, posted 17 November, by Abigail Fraeman, NASA JPL) says the Basque Lakes and Nazca drilling work is done and the rover is heading up Mount Sharp toward the \"Yardang unit\", past rocks crossed by small polygon-shaped ridges. On 20 November NASA published navigation-camera pictures of twilight clouds (thin clouds after sunset) taken on sol 5061 (31 October). No NASA page gives a drive distance. The picture above is the sol 5081 Navcam view.",
    "links": [
     [
@@ -6342,17 +6814,25 @@
  ],
  "curiosity_image": {
   "image": "img/curiosity-latest.jpg",
-  "image_alt": "Black-and-white view of bright, cracked flat rock patches between bands of dark sand ripples, with the rover's arm, labeled CURIOSITY, across the bottom",
-  "image_caption": "Latest view: raw image from the left navigation camera (Navcam), sol 5081 (21 November 2026, about noon Mars local time), bright broken bedrock and dark sand at the rover's new spot, with the rover's robotic arm in front; resized. Raw image, not processed or checked",
+  "image_alt": "Black-and-white view of a steep slope of layered rock rising from left to right, with pale sand dunes and scattered rocks in the foreground and the edge of the rover at the bottom",
+  "image_caption": "Latest view: raw image from the right navigation camera (Navcam), sol 5112 (23 December 2026, about 13:41 Mars local time), a layered slope above pale sand dunes near the rover; resized. Raw image, not processed or checked",
   "image_credit": "NASA/JPL-Caltech, NASA raw image (generally not copyrighted), from NASA's public raw-image feed",
-  "image_url": "https://mars.nasa.gov/msl/multimedia/raw-images/NLB_848553598EDR_F1260000CCAM01081M_"
+  "image_url": "https://mars.nasa.gov/msl/multimedia/raw-images/NRB_851311888EDR_S1271740NCAM00591M_"
  },
  "plans": [
   {
    "who": "SpaceX (company)",
-   "t": "Says Starship cargo flights to the Martian surface start no earlier than 2028 and prices cargo at $100 million per metric ton. In February 2026 Elon Musk said the company would for now give priority to a city on the Moon (The Guardian, as cited in the course; I did not open it). Flight 14 reached orbit on 28 September (Space.com). Flight 15, an Earth-orbit test with the first try at catching both stages, launched at 00:47 Israel time on 14 November; the ship reached orbit, but the booster catch was called off and it came down in the Gulf of Mexico; on 14 November, after 14 trips around Earth, the ship was caught by the launch tower, a first for a Starship upper stage (SpaceX; SpacePolicyOnline). Refueling in orbit, needed for Mars trips, has not yet been shown (SpacePolicyOnline).",
+   "t": "Says Starship cargo flights to the Martian surface start no earlier than 2028 and prices cargo at $100 million per metric ton. In February 2026 Elon Musk said the company would for now give priority to a city on the Moon (The Guardian, as cited in the course; I did not open it). Flight 14 reached orbit on 28 September (Space.com). Flight 15, an Earth-orbit test with the first try at catching both stages, launched at 00:47 Israel time on 14 November; the ship reached orbit, but the booster catch was called off and it came down in the Gulf of Mexico; on 14 November, after 14 trips around Earth, the ship was caught by the launch tower, a first for a Starship upper stage (SpaceX; SpacePolicyOnline). Refueling in orbit, needed for Mars trips, has not yet been shown (SpacePolicyOnline). New: Starship Flight 16, an Earth-orbit test and not a Mars flight, launched at 4:13 PM U.S. Eastern on 21 December (23:13 Israel time); the launch tower caught the booster, and on 22 December it caught the ship. SpaceX says this was the first time an orbital rocket was recovered in its entirety (SpaceX; Space.com, 21 December). SpaceX's Mars page still says cargo flights to the Martian surface start no earlier than 2028.",
    "label": "aspirational",
    "links": [
+    [
+     "SpaceX: Starship Flight 16",
+     "https://www.spacex.com/launches/starship-flight-16"
+    ],
+    [
+     "Space.com: Flight 16, 21 Dec",
+     "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    ],
     [
      "SpacePolicyOnline: SpaceX catches a Starship, 14 Nov",
      "https://spacepolicyonline.com/news/spacex-catches-a-starship/"
@@ -6377,7 +6857,7 @@
   },
   {
    "who": "NASA SR-1 Freedom",
-   "t": "NASA's April slides say a nuclear-electric spacecraft, SR-1 Freedom, targets Mars in 2028 and would release \"SkyFall\" helicopters (a NASA article of 20 Oct says SkyFall is \"scheduled for launch in 2028\"). The House committee bill supports it, and the Planetary Society repeats NASA's plan to fly it \"before the end of 2028\". The Senate committee's draft bill (13 Nov) gives the requested $110 million for Mars Future Missions \"including Skyfall\" and at least $50 million for nuclear electric propulsion (SpacePolicyOnline). Funding is not final.",
+   "t": "NASA's April slides say a nuclear-electric spacecraft, SR-1 Freedom, targets Mars in 2028 and would release \"SkyFall\" helicopters (a NASA article of 20 Oct says SkyFall is \"scheduled for launch in 2028\"). The House committee bill supports it, and the Planetary Society repeats NASA's plan to fly it \"before the end of 2028\". The Senate committee's draft bill (13 Nov) gives the requested $110 million for Mars Future Missions \"including Skyfall\" and at least $50 million for nuclear electric propulsion (SpacePolicyOnline). Funding is not final. New on 16 December: NASA says SkyFall finished a first series of wind-tunnel tests of its rotor design in October and November at NASA's Langley Research Center; the three helicopters are to be released while falling through the Martian atmosphere and fly themselves down, and a second series of tests is planned for 2027 (NASA blog, 16 December). Launch in 2028 remains a goal [aspirational].",
    "label": "aspirational",
    "links": [
     [
@@ -6392,7 +6872,7 @@
   },
   {
    "who": "China (CNSA): Tianwen-3, Mars sample return",
-   "t": "Launch about 2028, samples back about 2031. Eight candidate landing zones; final site expected by end of 2026; at the engineering prototype stage (Xinhua, April and September 2026). Two launches, one lander with a drill and a helicopter (CNN, citing the mission team's 2025 paper). A rumor on X (27 Oct) says the lander may slip two years, pushing samples to about 2033 [unconfirmed; China has said nothing]. A Chinese slide shown on 9 Nov (posted by SpaceNews's Andrew Jones; presenter not named) still lists launch in 2028 and return in 2031.",
+   "t": "Launch about 2028, samples back about 2031. Eight candidate landing zones; final site expected by end of 2026; at the engineering prototype stage (Xinhua, April and September 2026). Two launches, one lander with a drill and a helicopter (CNN, citing the mission team's 2025 paper). A rumor on X (27 Oct) says the lander may slip two years, pushing samples to about 2033 [unconfirmed; China has said nothing]. A Chinese slide shown on 9 Nov (posted by SpaceNews's Andrew Jones; presenter not named) still lists launch in 2028 and return in 2031. Checked 25 December: no announcement found that the final landing site has been chosen; CNSA's Chinese news list (newest items 22 and 24 December) has no Mars item [unconfirmed].",
    "label": "aspirational",
    "links": [
     [
@@ -6411,7 +6891,7 @@
   },
   {
    "who": "NASA: a new look at returning Perseverance's samples",
-   "t": "Mars Sample Return was cancelled. Aviation Week's Irene Klotz reported on 9 Nov that NASA's Mars program head, Tiffany Morgan, told MEPAG (NASA's Mars science forum) that a one-year study of how to return the samples begins in January 2027 [unconfirmed; no NASA page]. A LinkedIn post by Douglas Isbell from about a month earlier describes an internal \"Perseverance Sample Retrieval Architecture\" team running through 2027. On 10 Nov the space reporter Leonard David reported the same team (PSRA), starting January 2027 with a final report due in winter 2027-2028 [unconfirmed; no NASA page]. He repeated it on Space.com on 11 Nov, adding that the scientist Bruce Jakosky urged at the same meeting that samples come back before astronauts go, to check risks from dust and soil chemicals. On 12 Nov NASA confirmed it on the record: George Tahu, NASA's Mars program executive, said the PSRA team starts in January and aims for recommendations by the end of 2027, and a NASA statement says the team is three NASA civil servants on year-long assignments (SpacePolicyOnline). The Senate committee's draft 2027 bill (13 Nov) supports Mars Sample Return only as part of the Moon-to-Mars human program, \"rather than as a standalone science mission\" (SpacePolicyOnline). No money or mission is approved.",
+   "t": "Mars Sample Return was cancelled. Aviation Week's Irene Klotz reported on 9 Nov that NASA's Mars program head, Tiffany Morgan, told MEPAG (NASA's Mars science forum) that a one-year study of how to return the samples begins in January 2027 [unconfirmed; no NASA page]. A LinkedIn post by Douglas Isbell from about a month earlier describes an internal \"Perseverance Sample Retrieval Architecture\" team running through 2027. On 10 Nov the space reporter Leonard David reported the same team (PSRA), starting January 2027 with a final report due in winter 2027-2028 [unconfirmed; no NASA page]. He repeated it on Space.com on 11 Nov, adding that the scientist Bruce Jakosky urged at the same meeting that samples come back before astronauts go, to check risks from dust and soil chemicals. On 12 Nov NASA confirmed it on the record: George Tahu, NASA's Mars program executive, said the PSRA team starts in January and aims for recommendations by the end of 2027, and a NASA statement says the team is three NASA civil servants on year-long assignments (SpacePolicyOnline). The Senate committee's draft 2027 bill (13 Nov) supports Mars Sample Return only as part of the Moon-to-Mars human program, \"rather than as a standalone science mission\" (SpacePolicyOnline). No money or mission is approved. New: Congress passed the NASA Authorization Act of 2026 (H.R. 7273): the House 413 to 10 on 16 December, the Senate by unanimous consent on 18 December; Congress.gov lists it as presented to the President on 22 December, and no signature was listed when checked on 25 December. An authorization bill sets policy but does not provide money. SpacePolicyOnline reports that the bill directs NASA to establish a Mars Sample Return mission and submit a plan and timeline, but that funding cannot be obligated until Congress approves the cost estimate. The Planetary Society (an advocacy group that supports the bill) says the plan is due within 180 days. A new stopgap funding law, signed on 12 December, keeps NASA funded through 19 March 2027; no full-year 2027 spending bill for NASA has been enacted.",
    "label": "aspirational",
    "links": [
     [
@@ -6438,7 +6918,7 @@
   },
   {
    "who": "ESA with NASA: Rosalind Franklin rover (ExoMars)",
-   "t": "NASA began implementation of its part in April 2026. NASA's April slides say \"scheduled to launch in 2028\"; the course says no earlier than late 2028. ESA's 12 October story says the rover's journey on the surface begins in 2030 (ESA's own date; no exact month given). The 2027 U.S. budget request does not mention the U.S. contribution; the Senate committee's draft 2027 bill (13 Nov) gives $98.6 million for it (SpacePolicyOnline).",
+   "t": "NASA began implementation of its part in April 2026. NASA's April slides say \"scheduled to launch in 2028\"; the course says no earlier than late 2028. ESA's 12 October story says the rover's journey on the surface begins in 2030 (ESA's own date; no exact month given). The 2027 U.S. budget request does not mention the U.S. contribution; the Senate committee's draft 2027 bill (13 Nov) gives $98.6 million for it (SpacePolicyOnline). New: ESA (4 December) describes the descent module's front heat shield, almost 100 tiles, and says final assembly is planned in Turin at the beginning of 2027 and the descent comes in 2030. At the Rome ministerial meeting on 15 December, ESA's member states said ESA \"will prioritise the Rosalind Franklin mission, scheduled for launch in 2028\" (ESA).",
    "label": "aspirational",
    "links": [
     [
@@ -6577,38 +7057,38 @@
    ""
   ],
   [
-   "23 Nov 2026",
+   "23 Nov 2026 (passed)",
    "MMX talk at JAXA's Tanegashima Space Center open day, 14:50 to 15:40 Japan time (07:50 to 08:40 Israel time), streamed online, with project manager Yasuhiro Kawakatsu (JAXA MMX team on X, 20 Nov).",
    ""
   ],
   [
-   "Last week of Nov 2026",
-   "NASA's goal for Mars Odyssey to return to science and relay work, if tests on its stopped reaction wheel go well (NASA, 19 Nov).",
+   "Last week of Nov 2026 (did not happen)",
+   "NASA's goal for Mars Odyssey to return to science and relay work, if tests on its stopped reaction wheel go well (NASA, 19 Nov). Outcome: the wheel could not be recovered, and Odyssey ended its mission on 7 December (NASA, 8 December).",
    "aspirational"
   ],
   [
-   "End of Nov 2026",
-   "The Perseverance team is \"hopeful the rover could return to science\" after its radio problem (NASA, 19 Nov).",
+   "End of Nov 2026 (done)",
+   "The Perseverance team is \"hopeful the rover could return to science\" after its radio problem (NASA, 19 Nov). Outcome: science resumed on 1 December, and normal use of the main radio began on 9 December (NASA, 8 and 11 December).",
    "aspirational"
   ],
   [
-   "11 Dec 2026",
-   "The stopgap spending law (P.L. 119-103) runs out; Congress.gov's status table (17 Nov) shows no 2027 spending bill enacted.",
+   "11 Dec 2026 (done)",
+   "The stopgap spending law (P.L. 119-103) runs out; Congress.gov's status table (17 Nov) shows no 2027 spending bill enacted. Outcome: a new stopgap was signed on 12 December and runs through 19 March 2027 (SpacePolicyOnline).",
    ""
   ],
   [
-   "15 Dec 2026",
-   "ESA's ministers meet in Rome (an \"intermediate\" ministerial meeting) to consider exploration options, including Mars goals (ESA, 22 Sep).",
+   "15 Dec 2026 (done)",
+   "ESA's ministers meet in Rome (an \"intermediate\" ministerial meeting) to consider exploration options, including Mars goals (ESA, 22 Sep). Outcome: they said ESA will give priority to the Rosalind Franklin mission, scheduled for launch in 2028, and prepare studies for a future Mars orbiter and, later, a precision lander (ESA, 15 December).",
    "aspirational"
   ],
   [
-   "17-18 Dec 2026",
+   "17-18 Dec 2026 (passed)",
    "The House plans to stop work for the year on 17 December and the Senate on 18 December; these plans could change (SpacePolicyOnline, 8 Nov).",
    ""
   ],
   [
-   "21 Dec 2026",
-   "GAO decision due on the first MTN protest (B-424825.1).",
+   "18 Dec 2026 (done)",
+   "GAO decision due on the first MTN protest (B-424825.1) by 21 December. Outcome: GAO denied both Rocket Lab protests, B-424825.1 and B-424825.2, on 18 December; a redacted decision is to be posted later (GAO dockets).",
    ""
   ],
   [
@@ -6627,8 +7107,13 @@
    "aspirational"
   ],
   [
-   "1 Feb 2027",
-   "Date shown on GAO's page for the second MTN protest (B-424825.2).",
+   "1 Feb 2027 (no longer needed)",
+   "Date shown on GAO's page for the second MTN protest (B-424825.2). GAO decided it early, denying it on 18 December 2026 (GAO docket).",
+   ""
+  ],
+  [
+   "19 Mar 2027",
+   "The new stopgap funding law, signed on 12 December 2026, runs out; no full-year 2027 spending bill for NASA has been enacted (SpacePolicyOnline).",
    ""
   ],
   [
@@ -7269,6 +7754,7 @@
   ]
  ],
  "not_read": [
+  "25 Dec 2026 one-off check: SpaceNews refused the plain reader (403); a second try opened the page, but the article body was behind a paywall, so SpaceNews is not cited for December news. JAXA's English and Japanese press-release lists came back empty because they need JavaScript; the MMX blog was read instead. Congress.gov's full list of actions for H.R. 7273 could not be read (timed out, then 403); the bill page itself opened and shows \"Presented to President\" on 22 December. China's lunar and deep-space exploration site (clep.org.cn) did not respond. JPL's news listing refused the plain reader (403); the individual JPL articles were opened. GAO's protest decisions are under a protective order, so only the docket outcomes (\"Denied\", 18 December) were available, not the reasons.",
   "22 Nov: SpacePolicyOnline's week-ahead page for 22 to 28 November showed a \"verifying your request\" page, so its calendar was read from the home page instead. The GAO dockets refused my plain reader (403) and were read through the web reader (both still open). Blue Origin's news page answered 429 (too many requests) and was read through the web reader. SpaceX's Mars page needs a full browser and was read through the web reader. JAXA's English and Japanese press index pages are script-only stubs; the 2026 press lists were opened directly. The UAE Space Agency, Emirates Mars Mission and WAM websites were not re-read (they refused or timed out on recent runs); the UAE was checked on X only. The Register's 21 November story on the Perseverance and Odyssey problems opened but its text could not be extracted, so it is not cited; Space.com was used. ESA's Mars Express picture page shows no license text, so its picture is not used. NASA's raw-image query for Curiosity sols 5074 to 5076 returned the same 100 frames for each sol, so those sols are not described. No Perseverance or Curiosity drive distance is given on any NASA page opened.",
   "17 Nov: the PNAS page for the Franz paper refused my plain reader (403, a bot check), so the paper is reported from its abstract in the Crossref record and from Gizmodo's report; the full paper was not read. The JPL data-archive link for the paper's data gave a server error (500). GAO's site search refused my reader (403), so no new protest of solicitation 80GSFC26R0011 could be ruled out; the two known dockets were read with a second plain reader (both still open). The UAE Space Agency and Emirates Mars Mission sites refused my reader (403), the Mohammed bin Rashid Space Centre's news page gave \"not found\" (404) and WAM's search page loaded without results; UAE was checked through X instead (no Hope posts from either agency). Blue Origin's news page answered 429 (too many requests) and was read through the web reader. SpaceX's updates page needs a full browser and came back empty through the web reader; its Mars page was read through the web reader. ESA's Newsroom page gave 404, so ESA was checked through its top-news feed. NASA's raw-image page for one sol 5073 Mastcam frame gave 404 to my reader, so the raw-image list is linked instead. No new picture files were added this run (the run could write only the data files).",
   "16 Nov: CNSA's Chinese news list page did not answer (no response to my plain reader; the web reader timed out with error 504), so CNSA was checked through its home page, which loaded. GAO's dockets refused my plain reader (403) and were read through the web reader (both still open). Blue Origin's news page answered 429 (too many requests) and was read through the web reader. The UAE Space Agency site refused my plain reader (403) and the WAM page loaded only a blank shell, so UAE and Hope were checked on X (UAE Space Agency, Mohammed bin Rashid Space Centre) and by a web search: nothing new. A Chinese trade site, spacenews.com.cn (not the U.S. SpaceNews), has a story on 3.5 TB of Tianwen-1 data opened to scientists worldwide; it timed out in both readers, so it is not reported. An Italian story (Hardware Upgrade) on a possible Tianwen-3 delay showed a bot check page and was not read; the delay rumor stays [unconfirmed]. Pictures were not refreshed: this run was told to write only make_data.py and data.json, and there was nothing newer to use anyway (Perseverance raw images still end at sol 2031, SuperCam only; Curiosity's sol 5073 Mastcam and Navcam frames are linked in the Curiosity section).",
